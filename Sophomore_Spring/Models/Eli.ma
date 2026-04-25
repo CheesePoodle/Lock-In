@@ -1,6 +1,6 @@
 //Maya ASCII 2025ff03 scene
 //Name: Eli.ma
-//Last modified: Thu, Apr 23, 2026 07:28:00 PM
+//Last modified: Fri, Apr 24, 2026 07:51:22 PM
 //Codeset: UTF-8
 requires maya "2025ff03";
 requires -nodeType "materialxStack" -nodeType "MaterialXSurfaceShader" -dataType "MxDocumentStackData"
@@ -13,22 +13,22 @@ fileInfo "product" "Maya 2025";
 fileInfo "version" "2025";
 fileInfo "cutIdentifier" "202505300603-a12e894a3d";
 fileInfo "osv" "Mac OS X 15.7.4";
-fileInfo "UUID" "8CC97BE8-4449-7070-6AF6-7D9D8F70AEB4";
+fileInfo "UUID" "69EC8E92-5C4E-4D50-FB9F-E292C17C4D2F";
 createNode transform -s -n "persp";
 	rename -uid "0AFB819C-EC44-2CD6-60D5-11AE43F0E21A";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -1.3530952880698806 3.1286358011829596 5.1230808453474559 ;
-	setAttr ".r" -type "double3" -21.60000155514307 4306.3999999999833 0 ;
+	setAttr ".t" -type "double3" -3.2346170461095283 1.5620571004981212 -0.24938160876691146 ;
+	setAttr ".r" -type "double3" -1.5525949775022266e-06 3511.1999999996342 4.5261205030505013e-21 ;
 	setAttr ".rpt" -type "double3" -1.9492512090847506e-17 -1.6535881133813147e-17 -3.0873750087232521e-18 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "F7BBBBFD-BD48-3223-4BCE-CD910901EC6C";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999986;
-	setAttr ".coi" 6.6344781288248882;
+	setAttr ".coi" 3.4782762670546328;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
-	setAttr ".tp" -type "double3" 0.70336967346274126 1.3272872514199539 0.22972358426686845 ;
+	setAttr ".tp" -type "double3" 0 1.507809917050956 0.042769119143486023 ;
 	setAttr ".hc" -type "string" "viewSet -p %camera";
 createNode transform -s -n "top";
 	rename -uid "07318A95-5646-3D2A-43D5-3FAB3315B829";
@@ -88,27 +88,34 @@ createNode materialxStack -n "materialXStackShape1" -p "materialXStack1";
 	setAttr ".docs" -type "string" "[\n    {\n        \"document\": \"AAABcnicdZDBCsIwDIbve4qSB7AOLx7aDcTzFH2AUl2Gg60tXSfz7S2zEw3smOTP//2JKKe+Y0/0Q2uNhHyzhbLIRK8D+lZ30+9ot4ciY0xYh0a5m1fD6Bt9R2Z0jxJoOwcWXi4OUj08dI0emLE11thIqI6K7iii5TMwNZdQiXeKu+fDRV0JbpH9k4jHfEm0bo0bQzIk7NXwq+d+0nKCiu/k338W2RtVmYEt\",\n        \"name\": \"document1\"\n    },\n    {\n        \"document\": \"AAABcnicdZDBCsIwDIbve4qSB7AOLx7aDcTzFH2AUl2Gg60tXSfz7S2zEw3smOTP//2JKKe+Y0/0Q2uNhHyzhbLIRK8D+lZ30+9ot4ciY0xYh0a5m1fD6Bt9R2Z0jxJoOwcWXi4OUj08dI0emLE11thIqI6K7iii5TMwNZdQiXeKu+fDRV0JbpH9k4jHfEm0bo0bQzIk7NXwq+d+0nKCiu/k338W2RtVmYEt\",\n        \"name\": \"document2\"\n    }\n]\n";
 createNode transform -n "Eli";
 	rename -uid "6F81F170-EF4A-3BA4-E623-8C8FAA17529D";
-	setAttr ".t" -type "double3" 0 1.57319734485781 0 ;
-	setAttr ".rp" -type "double3" 0 -1.5517727136611938 0 ;
-	setAttr ".sp" -type "double3" 0 -1.5517727136611938 0 ;
 createNode transform -n "EliGeo" -p "Eli";
 	rename -uid "09A5F828-D24F-D2F4-D237-87A6F5AA38EB";
 createNode transform -n "EliBase" -p "EliGeo";
 	rename -uid "FB521EAB-8F46-D15A-C1D2-A9BAA379CEB6";
+	setAttr -l on ".tx";
+	setAttr -l on ".ty";
+	setAttr -l on ".tz";
+	setAttr -l on ".rx";
+	setAttr -l on ".ry";
+	setAttr -l on ".rz";
+	setAttr -l on ".sx";
+	setAttr -l on ".sy";
+	setAttr -l on ".sz";
 	setAttr ".rp" -type "double3" 0 -0.065387427806854248 0.042769119143486023 ;
 	setAttr ".sp" -type "double3" 0 -0.065387427806854248 0.042769119143486023 ;
 createNode mesh -n "EliBaseShape" -p "EliBase";
 	rename -uid "B6602D59-514E-8581-3023-329EADBE9BCD";
 	setAttr -k off ".v";
-	setAttr -s 4 ".iog[0].og";
+	setAttr -s 8 ".iog[0].og";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr ".pv" -type "double2" 0.52897506952285767 0.52218109369277954 ;
+	setAttr ".pv" -type "double2" 0.55377665162086487 0.2437305748462677 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
 	setAttr ".cuvs" -type "string" "map1";
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
+	setAttr ".vcs" 2;
 createNode mesh -n "EliBaseShapeOrig" -p "EliBase";
 	rename -uid "0A20A5D5-4944-A834-6824-9AAA49BCE263";
 	setAttr -k off ".v";
@@ -26256,6 +26263,15 @@ createNode mesh -n "EliBaseShapeOrig" -p "EliBase";
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode transform -n "Eyes" -p "EliGeo";
 	rename -uid "A3CA59B0-7F48-84BE-983B-47A37267B8C2";
+	setAttr -l on ".tx";
+	setAttr -l on ".ty";
+	setAttr -l on ".tz";
+	setAttr -l on ".rx";
+	setAttr -l on ".ry";
+	setAttr -l on ".rz";
+	setAttr -l on ".sx";
+	setAttr -l on ".sy";
+	setAttr -l on ".sz";
 createNode mesh -n "EyesShape" -p "Eyes";
 	rename -uid "E3876F4A-2C4B-8771-A4FD-76A42332337F";
 	setAttr -k off ".v";
@@ -26265,6 +26281,7 @@ createNode mesh -n "EyesShape" -p "Eyes";
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
 	setAttr ".cuvs" -type "string" "map1";
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".vcs" 2;
 createNode mesh -n "polySurfaceShape6" -p "Eyes";
 	rename -uid "99ED8C95-6742-BAF1-5DEF-E8BE61A1A9CD";
 	setAttr -k off ".v";
@@ -26642,20 +26659,41 @@ createNode mesh -n "polySurfaceShape6" -p "Eyes";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
-createNode transform -n "HoodUp" -p "EliGeo";
-	rename -uid "F599944A-734A-0E2A-1569-6DBDDD36A079";
-createNode mesh -n "HoodUpShape" -p "HoodUp";
-	rename -uid "62341AAF-D448-E9E1-179D-78AFC4AF9405";
+createNode mesh -n "EyesShapeOrig" -p "Eyes";
+	rename -uid "AAD70922-3E4A-4345-135E-6D9519CDA573";
 	setAttr -k off ".v";
-	setAttr -s 2 ".iog[0].og";
+	setAttr ".io" yes;
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr ".pv" -type "double2" 0.49585554003715515 0.17581009864807129 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
 	setAttr ".cuvs" -type "string" "map1";
 	setAttr ".dcc" -type "string" "Ambient+Diffuse";
 	setAttr ".covm[0]"  0 1 1;
 	setAttr ".cdvm[0]"  0 1 1;
+createNode transform -n "HoodUp" -p "EliGeo";
+	rename -uid "F599944A-734A-0E2A-1569-6DBDDD36A079";
+	setAttr ".v" no;
+	setAttr -l on ".tx";
+	setAttr -l on ".ty";
+	setAttr -l on ".tz";
+	setAttr -l on ".rx";
+	setAttr -l on ".ry";
+	setAttr -l on ".rz";
+	setAttr -l on ".sx";
+	setAttr -l on ".sy";
+	setAttr -l on ".sz";
+createNode mesh -n "HoodUpShape" -p "HoodUp";
+	rename -uid "62341AAF-D448-E9E1-179D-78AFC4AF9405";
+	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0.54337549209594727 0.14217273890972137 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+	setAttr ".vcs" 2;
 createNode mesh -n "polySurfaceShape2" -p "HoodUp";
 	rename -uid "AB82FB49-034F-54F8-30EF-6AB8925DCD63";
 	setAttr -k off ".v";
@@ -29318,43 +29356,77 @@ createNode mesh -n "polySurfaceShape2" -p "HoodUp";
 		3619 0 
 		3657 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+createNode mesh -n "HoodUpShapeOrig" -p "HoodUp";
+	rename -uid "B8703B3F-C848-DC77-D776-4DBEC8BA1D83";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
 createNode transform -n "Skeleton" -p "Eli";
 	rename -uid "B7762C0C-5144-4D61-120C-E6844DCFB045";
+	setAttr ".v" no;
 createNode joint -n "ROOT_jnt" -p "Skeleton";
 	rename -uid "8E71F119-F148-1A02-079C-0A949CF8E1C0";
 	setAttr ".t" -type "double3" 0 -1.57319734485781 0 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".bps" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1;
 	setAttr ".radi" 0.5;
 createNode joint -n "COG_jnt" -p "ROOT_jnt";
 	rename -uid "7CADCD63-6D49-B770-8190-B2AE78C561DC";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
+	setAttr ".bps" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 1.7134033540073614 0.068055003881454468 1;
 	setAttr ".radi" 0.2667;
 createNode joint -n "Spine_01_FK_jnt" -p "COG_jnt";
 	rename -uid "659987AF-B043-281C-A883-5491D2895577";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 89.999999999999972 1.0719585838790164 89.999999999999943 ;
+	setAttr ".bps" -type "matrix" 8.8817841970012484e-16 0.99982498789680818 -0.018708115275096519 0
+		 -4.9960036108132025e-16 0.018708115275096519 0.99982498789680818 0 1 -8.3266726846886741e-16 4.4408920985006262e-16 0
+		 -6.56858655152258e-47 1.7134033540073617 0.068055003881454468 1;
 	setAttr ".radi" 0.1;
+	setAttr ".liw" yes;
 createNode joint -n "Spine_02_FK_jnt" -p "Spine_01_FK_jnt";
 	rename -uid "821641E3-9743-7F06-F148-6C976CF5660F";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 1;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 0 0 -7.8655181727595647 ;
+	setAttr ".bps" -type "matrix" 9.481919536883288e-16 0.98785845948433593 -0.15535657058919128 0
+		 -3.7335431559620071e-16 0.15535657058919131 0.98785845948433604 0 1.0000000000000002 -8.326672684688676e-16 4.4408920985006271e-16 0
+		 4.0140597566724911e-16 2.1652672091308816 0.059600003063678693 1;
 	setAttr ".radi" 0.1;
 createNode joint -n "neck_01_FK_jnt" -p "Spine_02_FK_jnt";
 	rename -uid "75EE660C-CE4F-CD09-A869-02B84510CBE3";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 2;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 0 0 19.914452671693891 ;
+	setAttr ".bps" -type "matrix" 7.643214725581135e-16 0.98170378003752712 0.1904145169361581 0
+		 -6.7399859985032179e-16 -0.19041451693615813 0.98170378003752679 0 1.0000000000000002 -8.326672684688676e-16 4.4408920985006271e-16 0
+		 1.1276949462699307e-15 2.5053391257110813 0.0061182454228399866 1;
 	setAttr ".radi" 0.1;
 createNode joint -n "neck_02_FK_jnt" -p "neck_01_FK_jnt";
 	rename -uid "D35234F2-394B-33DF-62A3-5CB73294B9C3";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 3;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
@@ -29411,6 +29483,7 @@ createNode parentConstraint -n "neck_01_FK_jnt_parentConstraint1" -p "neck_01_FK
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" -1.3322676295501878e-15 3.8857805861880479e-16 
 		-1.1775874194781905e-16 ;
+	setAttr ".lr" -type "double3" 0 0 33.570933230600922 ;
 	setAttr ".rst" -type "double3" 0.34425166208296476 -1.1102230246251565e-16 3.9987231457178077e-16 ;
 	setAttr ".rsrr" -type "double3" 0 0 -3.180554681463516e-15 ;
 	setAttr -k on ".w0";
@@ -29433,716 +29506,29 @@ createNode scaleConstraint -n "neck_01_FK_jnt_scaleConstraint1" -p "neck_01_FK_j
 createNode joint -n "l_arm_01_FK_jnt" -p "Spine_02_FK_jnt";
 	rename -uid "9818484B-5349-0971-037D-439D84C27761";
 	setAttr ".v" no;
+	setAttr ".uoc" 1;
+	setAttr ".oc" 2;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jo" -type "double3" 1.2078259809045402 208.41015720883942 6.2225707985535728 ;
 	setAttr ".radi" 0.1;
 createNode joint -n "l_arm_02_FK_jnt" -p "l_arm_01_FK_jnt";
 	rename -uid "4CD93F9D-9D44-BD9C-9FB4-5AB485459096";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 3;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
 	setAttr ".radi" 0.1;
 createNode joint -n "l_arm_03_FK_jnt" -p "l_arm_02_FK_jnt";
 	rename -uid "444E79A4-D34D-0156-7BDD-29AB552BB0B3";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 4;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 103.50522420365505 0 11.208631905137839 ;
 	setAttr ".radi" 0.05;
-createNode joint -n "l_finger_01_knuckle_01_FK_jnt" -p "l_arm_03_FK_jnt";
-	rename -uid "EE9CF67F-2E47-1E76-D6C2-39979C6DA0B0";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jo" -type "double3" 49.872874440354956 56.928257934474125 36.314926016064355 ;
-	setAttr ".radi" 0.02;
-createNode joint -n "l_finger_01_knuckle_02_FK_jnt" -p "l_finger_01_knuckle_01_FK_jnt";
-	rename -uid "DBDDC379-B24B-21E9-AE42-919FC3EDF980";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" 49.491216306676598 -10.608130808251687 8.9381041190933921 ;
-	setAttr ".radi" 0.02;
-createNode joint -n "l_finger_01_knuckle_03_FK_jnt" -p "l_finger_01_knuckle_02_FK_jnt";
-	rename -uid "05388207-694E-BCA2-FAC1-ECB24084D3CD";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "none";
-	setAttr ".radi" 0.02;
-createNode parentConstraint -n "l_finger_01_knuckle_03_FK_jnt_parentConstraint1" 
-		-p "l_finger_01_knuckle_03_FK_jnt";
-	rename -uid "6E576A26-6247-F6CB-4379-02B2D69AC55E";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" 1.4432899320127035e-15 1.3322676295501878e-15 
-		-3.3306690738754696e-16 ;
-	setAttr ".rst" -type "double3" 0.023808040956412091 -2.2204460492503131e-16 2.2204460492503131e-16 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1" -p
-		 "l_finger_01_knuckle_03_FK_jnt";
-	rename -uid "540F3879-DC47-600D-CB34-7CA57CFB6150";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
-createNode parentConstraint -n "l_finger_01_knuckle_02_FK_jnt_parentConstraint1" 
-		-p "l_finger_01_knuckle_02_FK_jnt";
-	rename -uid "B25AE24E-CA40-93A5-B9DA-5CA804D37B17";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" 1.2212453270876722e-15 1.1102230246251565e-15 
-		-5.5511151231257827e-16 ;
-	setAttr ".tg[0].tor" -type "double3" 3.4986101496098688e-14 2.4649298781342254e-14 
-		3.3395824155366928e-14 ;
-	setAttr ".lr" -type "double3" -4.2440526530778806e-14 -3.1010408144269288e-14 -6.7586786981099617e-15 ;
-	setAttr ".rst" -type "double3" 0.02378097260597134 0 4.4408920985006262e-16 ;
-	setAttr ".rsrr" -type "double3" -4.1744780194208655e-14 -2.4649298781342267e-14 
-		-3.1010408144269275e-14 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1" -p
-		 "l_finger_01_knuckle_02_FK_jnt";
-	rename -uid "FB158CED-204E-9A66-7B8A-6B96B78B10DD";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
-createNode parentConstraint -n "l_finger_01_knuckle_01_FK_jnt_parentConstraint1" 
-		-p "l_finger_01_knuckle_01_FK_jnt";
-	rename -uid "B4B22841-D645-BA8D-3AE7-C2B41AC7093C";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" 8.8817841970012523e-16 1.1102230246251565e-15 
-		7.2164496600635175e-16 ;
-	setAttr ".tg[0].tor" -type "double3" -4.7708320221952767e-15 -6.3611093629270335e-15 
-		8.587497639951495e-14 ;
-	setAttr ".lr" -type "double3" 3.9756933518294031e-15 -1.2722218725854061e-14 -7.4743035014392617e-14 ;
-	setAttr ".rst" -type "double3" 0.064971935679204229 0.025077574019767068 -0.074980297536188262 ;
-	setAttr ".rsrr" -type "double3" 1.2722218725854056e-14 8.9453100416161498e-15 -1.0018747246610075e-13 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1" -p
-		 "l_finger_01_knuckle_01_FK_jnt";
-	rename -uid "BCEC3B0B-A743-0F8D-9C05-CC80DC083ACF";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
-createNode joint -n "l_finger_02_knuckle_01_FK_jnt" -p "l_arm_03_FK_jnt";
-	rename -uid "CD7EEE25-8A45-A913-F523-3DA2E893B322";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" 8.2646471261624832 6.5828608773736832 45.258507597788252 ;
-	setAttr ".radi" 0.02;
-createNode joint -n "l_finger_02_knuckle_02_FK_jnt" -p "l_finger_02_knuckle_01_FK_jnt";
-	rename -uid "757322F2-4D4A-ED2D-52F4-6480D42CB307";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" -0.0033656715239688962 -0.066905855642836645 5.7596254798695874 ;
-	setAttr ".radi" 0.02;
-createNode joint -n "l_finger_02_knuckle_03_FK_jnt" -p "l_finger_02_knuckle_02_FK_jnt";
-	rename -uid "AD047896-8246-7553-908B-B6877E314EB5";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "none";
-	setAttr ".radi" 0.02;
-createNode parentConstraint -n "l_finger_02_knuckle_03_FK_jnt_parentConstraint1" 
-		-p "l_finger_02_knuckle_03_FK_jnt";
-	rename -uid "04F3501B-5A4A-1D6D-0F60-35867DF299AA";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" 0 -5.5511151231257827e-16 8.3266726846886741e-16 ;
-	setAttr ".rst" -type "double3" 0.023988808470543521 -1.6653345369377348e-16 2.7755575615628914e-17 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1" -p
-		 "l_finger_02_knuckle_03_FK_jnt";
-	rename -uid "0B67F10F-EF4B-EC4B-67E3-22921395A533";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
-createNode parentConstraint -n "l_finger_02_knuckle_02_FK_jnt_parentConstraint1" 
-		-p "l_finger_02_knuckle_02_FK_jnt";
-	rename -uid "FEFAD908-D34B-BED3-9750-2F8B055E9C6D";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" 6.6613381477509392e-16 -5.5511151231257827e-16 
-		7.7715611723760958e-16 ;
-	setAttr ".tg[0].tor" -type "double3" 2.7721143097716685e-16 -5.5349105882499871e-14 
-		-2.3325734162012758e-14 ;
-	setAttr ".lr" -type "double3" 5.6967725568415576e-14 2.7077959088994215e-14 2.4616841035467187e-14 ;
-	setAttr ".rst" -type "double3" 0.028078371644397082 -1.1102230246251565e-16 1.3877787807814457e-16 ;
-	setAttr ".rsrr" -type "double3" -2.7643492836937569e-16 5.5354349999009606e-14 2.4651094587621582e-14 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1" -p
-		 "l_finger_02_knuckle_02_FK_jnt";
-	rename -uid "64FB5156-D34F-F911-69A8-EC8B59DD9F2C";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
-createNode parentConstraint -n "l_finger_02_knuckle_01_FK_jnt_parentConstraint1" 
-		-p "l_finger_02_knuckle_01_FK_jnt";
-	rename -uid "9828F294-D249-DB53-3B87-FB92EE09D918";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" 1.3322676295501878e-15 -5.5511151231257827e-17 
-		7.7715611723760958e-16 ;
-	setAttr ".tg[0].tor" -type "double3" 1.2722218725854064e-14 -5.5659706925611554e-14 
-		-1.093315671753084e-14 ;
-	setAttr ".lr" -type "double3" 4.8503458892318635e-14 4.1744780194208655e-14 1.9033631921883249e-14 ;
-	setAttr ".rst" -type "double3" 0.1548641586130719 0.048604402999895546 -0.027645080359430751 ;
-	setAttr ".rsrr" -type "double3" -1.5902773407317578e-14 5.5659706925611542e-14 1.426279989968795e-14 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1" -p
-		 "l_finger_02_knuckle_01_FK_jnt";
-	rename -uid "FFA6D689-F741-7818-8743-5F84A32F5263";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
-createNode joint -n "l_finger_03_knuckle_01_FK_jnt" -p "l_arm_03_FK_jnt";
-	rename -uid "45D5DD33-5544-3277-169F-16BF47BDCBAA";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" -11.483431641290673 -0.76115887952814465 40.74731389495048 ;
-	setAttr ".radi" 0.02;
-createNode joint -n "l_finger_03_knuckle_02_FK_jnt" -p "l_finger_03_knuckle_01_FK_jnt";
-	rename -uid "9E6F2BC8-EC4E-7AE4-73A3-7D8A4494BE45";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" 21.628826297135376 -4.7780762567207429 11.863850057601155 ;
-	setAttr ".radi" 0.02;
-createNode joint -n "l_finger_03_knuckle_03_FK_jnt" -p "l_finger_03_knuckle_02_FK_jnt";
-	rename -uid "BCDE46C4-5A4B-4687-FA3A-DDB3B24F0C74";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "none";
-	setAttr ".radi" 0.02;
-createNode parentConstraint -n "l_finger_03_knuckle_03_FK_jnt_parentConstraint1" 
-		-p "l_finger_03_knuckle_03_FK_jnt";
-	rename -uid "EF20FC33-5647-DACE-AEB6-69A2E9E2DDC1";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" 6.6613381477509392e-16 -8.0491169285323849e-16 
-		7.1817551905439814e-16 ;
-	setAttr ".rst" -type "double3" 0.019303509825047138 1.1102230246251565e-16 -1.0755285551056204e-16 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1" -p
-		 "l_finger_03_knuckle_03_FK_jnt";
-	rename -uid "1366E434-BC48-C978-21C2-CAA63AD8BAA8";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
-createNode parentConstraint -n "l_finger_03_knuckle_02_FK_jnt_parentConstraint1" 
-		-p "l_finger_03_knuckle_02_FK_jnt";
-	rename -uid "25DB9F47-824C-029B-157A-C68B3EC71C6F";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" 8.8817841970012523e-16 -4.9960036108132044e-16 
-		5.9674487573602164e-16 ;
-	setAttr ".tg[0].tor" -type "double3" 3.1805546814635168e-15 -5.8840261607075043e-14 
-		-4.6316827548812452e-14 ;
-	setAttr ".lr" -type "double3" -6.1325069951968374e-14 8.5079837729149095e-14 6.559894030518496e-14 ;
-	setAttr ".rst" -type "double3" 0.034059425487121153 0 -2.7755575615628914e-17 ;
-	setAttr ".rsrr" -type "double3" 1.4908850069362621e-16 5.8840261607075043e-14 4.6515612216403922e-14 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1" -p
-		 "l_finger_03_knuckle_02_FK_jnt";
-	rename -uid "C2C6E148-3A46-2CBB-2B43-72A7D273BA6F";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
-createNode parentConstraint -n "l_finger_03_knuckle_01_FK_jnt_parentConstraint1" 
-		-p "l_finger_03_knuckle_01_FK_jnt";
-	rename -uid "F980DA73-D148-5C11-4047-58846A541E26";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" 1.1102230246251565e-15 -3.3306690738754696e-16 
-		4.9960036108132044e-16 ;
-	setAttr ".tg[0].tor" -type "double3" -6.3611093629270335e-15 -3.1904939148430909e-14 
-		-3.1060104311167165e-14 ;
-	setAttr ".lr" -type "double3" -6.2617170291312973e-14 3.339582415536694e-14 3.5930328667158148e-14 ;
-	setAttr ".rst" -type "double3" 0.15366244899501358 0.050228007692277865 0.0054173116045248132 ;
-	setAttr ".rsrr" -type "double3" 4.969616689786753e-15 3.2600685485001048e-14 2.8923169134558853e-14 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1" -p
-		 "l_finger_03_knuckle_01_FK_jnt";
-	rename -uid "BF6E7033-3F42-9280-BB66-89B8A48B1C91";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
-createNode joint -n "l_finger_04_knuckle_01_FK_jnt" -p "l_arm_03_FK_jnt";
-	rename -uid "F67CD1F2-3B4A-7048-8B7D-5FBE10325343";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" -12.099823229215087 -10.554871076106787 42.287664239119387 ;
-	setAttr ".radi" 0.02;
-createNode joint -n "l_finger_04_knuckle_02_FK_jnt" -p "l_finger_04_knuckle_01_FK_jnt";
-	rename -uid "BC678F59-AF46-80EC-9472-49B60599A513";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" -23.205767156973042 6.9920285819393539 15.851437006940293 ;
-	setAttr ".radi" 0.02;
-createNode joint -n "l_finger_04_knuckle_03_FK_jnt" -p "l_finger_04_knuckle_02_FK_jnt";
-	rename -uid "ED6F5A98-9C4C-E004-9149-AFB7035862A6";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "none";
-	setAttr ".radi" 0.02;
-createNode parentConstraint -n "l_finger_04_knuckle_03_FK_jnt_parentConstraint1" 
-		-p "l_finger_04_knuckle_03_FK_jnt";
-	rename -uid "2C23B709-1A49-7BBC-C9CA-E5B272FA5AB8";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" 1.3322676295501878e-15 -6.9388939039072284e-16 
-		1.3877787807814457e-16 ;
-	setAttr ".rst" -type "double3" 0.025807086208523122 -2.0816681711721685e-17 0 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1" -p
-		 "l_finger_04_knuckle_03_FK_jnt";
-	rename -uid "776EC1E8-0D4E-129B-C4FF-F495A07D6700";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
-createNode parentConstraint -n "l_finger_04_knuckle_02_FK_jnt_parentConstraint1" 
-		-p "l_finger_04_knuckle_02_FK_jnt";
-	rename -uid "141698DA-414C-DC28-266D-ADAD294094C7";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" 1.1102230246251565e-15 -5.7592819402429996e-16 
-		1.6653345369377348e-16 ;
-	setAttr ".tg[0].tor" -type "double3" -4.1347210859025721e-14 -1.590277340731758e-15 
-		-4.0949641523842769e-14 ;
-	setAttr ".lr" -type "double3" 4.1148426191434251e-14 -7.5538173684758598e-15 2.0872390097104327e-14 ;
-	setAttr ".rst" -type "double3" 0.029136404797134308 1.1102230246251565e-16 8.3266726846886741e-17 ;
-	setAttr ".rsrr" -type "double3" 4.2440526530778806e-14 1.1927080055488056e-15 3.6079417167851779e-14 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1" -p
-		 "l_finger_04_knuckle_02_FK_jnt";
-	rename -uid "F16CE7DD-E84E-5775-2657-F98D290AF93E";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
-createNode parentConstraint -n "l_finger_04_knuckle_01_FK_jnt_parentConstraint1" 
-		-p "l_finger_04_knuckle_01_FK_jnt";
-	rename -uid "F00C8FA3-F448-B758-DF18-4FB9FDF0D9A8";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" 1.5543122344752192e-15 -5.5511151231257827e-17 
-		2.6367796834847468e-16 ;
-	setAttr ".tg[0].tor" -type "double3" -7.9513867036587935e-15 -4.4527765540489235e-14 
-		-8.2296852382868502e-14 ;
-	setAttr ".lr" -type "double3" 1.5902773407317803e-15 3.9756933518293967e-14 6.2418385623721528e-14 ;
-	setAttr ".rst" -type "double3" 0.14505079334353921 0.05734594844739993 0.039215589223029007 ;
-	setAttr ".rsrr" -type "double3" 6.3611093629270659e-15 4.6913181551586881e-14 7.5736958352350018e-14 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1" -p
-		 "l_finger_04_knuckle_01_FK_jnt";
-	rename -uid "0ED899E4-C849-A6F0-0771-428AC04CEA52";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
-createNode joint -n "l_finger_05_knuckle_01_FK_jnt" -p "l_arm_03_FK_jnt";
-	rename -uid "E18A20A3-5C4C-BA14-AC92-258E73304F9B";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" -32.349758355471046 -18.230789434353898 44.170394915887087 ;
-	setAttr ".radi" 0.02;
-createNode joint -n "l_finger_05_knuckle_02_FK_jnt" -p "l_finger_05_knuckle_01_FK_jnt";
-	rename -uid "0AF5CA41-EE43-E89C-4404-F08FBCDFD48F";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" -29.4213152714613 5.8118981101599161 10.179356547374157 ;
-	setAttr ".radi" 0.02;
-createNode joint -n "l_finger_05_knuckle_03_FK_jnt" -p "l_finger_05_knuckle_02_FK_jnt";
-	rename -uid "E72497D7-8E4A-ABFB-9659-6E937DDE264E";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "none";
-	setAttr ".radi" 0.02;
-createNode parentConstraint -n "l_finger_05_knuckle_03_FK_jnt_parentConstraint1" 
-		-p "l_finger_05_knuckle_03_FK_jnt";
-	rename -uid "293867BD-F249-F1BB-F2D6-7BB71C3A953A";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" 1.7763568394002505e-15 -7.2164496600635175e-16 
-		-2.2204460492503131e-16 ;
-	setAttr ".rst" -type "double3" 0.016927191394984886 -5.5511151231257827e-17 -8.3266726846886741e-17 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1" -p
-		 "l_finger_05_knuckle_03_FK_jnt";
-	rename -uid "0AA422AB-AC43-5674-A466-1E86399FABBE";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
-createNode parentConstraint -n "l_finger_05_knuckle_02_FK_jnt_parentConstraint1" 
-		-p "l_finger_05_knuckle_02_FK_jnt";
-	rename -uid "39D54EB4-AF41-1E4F-B274-71AF9163B59A";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" 1.7763568394002505e-15 -7.7715611723760958e-16 
-		-5.5511151231257827e-17 ;
-	setAttr ".tg[0].tor" -type "double3" -2.2263882770244617e-14 -1.9083328088781101e-14 
-		-5.2081582908965088e-14 ;
-	setAttr ".lr" -type "double3" -4.1247818525229974e-14 3.657637883683046e-14 4.1247818525229974e-14 ;
-	setAttr ".rst" -type "double3" 0.023162072981386395 1.1102230246251565e-16 1.1102230246251565e-16 ;
-	setAttr ".rsrr" -type "double3" 1.4759761568666641e-14 1.9083328088781094e-14 4.8304674224727158e-14 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1" -p
-		 "l_finger_05_knuckle_02_FK_jnt";
-	rename -uid "3E5C5297-A946-B6D0-A26E-8C9697CF1814";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
-createNode parentConstraint -n "l_finger_05_knuckle_01_FK_jnt_parentConstraint1" 
-		-p "l_finger_05_knuckle_01_FK_jnt";
-	rename -uid "6523D950-B340-A2C8-A548-A68C461F596D";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" 1.1102230246251565e-15 0 1.1102230246251565e-16 ;
-	setAttr ".tg[0].tor" -type "double3" -1.2722218725854064e-14 -5.4069429584879788e-14 
-		-5.0888874903416268e-14 ;
-	setAttr ".lr" -type "double3" -4.7708320221952723e-14 5.6454845595977447e-14 5.8840261607075043e-14 ;
-	setAttr ".rst" -type "double3" 0.120432545824954 0.060373554498611703 0.069391991289809135 ;
-	setAttr ".rsrr" -type "double3" 9.5416640443905771e-15 5.4864568255245662e-14 5.4864568255245662e-14 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1" -p
-		 "l_finger_05_knuckle_01_FK_jnt";
-	rename -uid "93B67D6D-764D-76ED-D93D-42945527B265";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
 createNode parentConstraint -n "l_arm_03_FK_jnt_parentConstraint1" -p "l_arm_03_FK_jnt";
 	rename -uid "7806ADA6-4242-4FFB-43A0-18A0ACC27A86";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
@@ -30162,7 +29548,7 @@ createNode parentConstraint -n "l_arm_03_FK_jnt_parentConstraint1" -p "l_arm_03_
 		4.5796699765787707e-16 ;
 	setAttr ".tg[0].tor" -type "double3" 2.2263882770244611e-14 -2.8439300200525637e-14 
 		8.7245387011737743e-15 ;
-	setAttr ".lr" -type "double3" -3.8564225512745135e-14 3.2600685485001035e-14 -7.9513867036587998e-15 ;
+	setAttr ".lr" -type "double3" -3.8464833178949406e-14 3.8166656177562189e-14 -9.5416640443905613e-15 ;
 	setAttr ".rst" -type "double3" 0.45916358095321619 0.080309940453535456 0.033685690979755156 ;
 	setAttr ".rsrr" -type "double3" -3.84648331789494e-14 2.9420130803537521e-14 -8.7465253740246782e-15 ;
 	setAttr -k on ".w0";
@@ -30236,7 +29622,7 @@ createNode parentConstraint -n "l_arm_01_FK_jnt_parentConstraint1" -p "l_arm_01_
 		6.6613381477509392e-16 ;
 	setAttr ".tg[0].tor" -type "double3" 1.2921003393445537e-14 2.2263882770244621e-14 
 		-2.2860236773019031e-14 ;
-	setAttr ".lr" -type "double3" -1.1927080055488195e-14 -2.5270500867565599e-14 2.3059021440610504e-14 ;
+	setAttr ".lr" -type "double3" -1.2324649390671138e-14 -5.0789482569620533e-14 2.385416011097638e-14 ;
 	setAttr ".rst" -type "double3" 0.13400738060694106 0.02111403823033231 0.27529335021972651 ;
 	setAttr ".rsrr" -type "double3" -1.1927080055488195e-14 -2.5270500867565599e-14 
 		2.3059021440610504e-14 ;
@@ -30260,43 +29646,1403 @@ createNode scaleConstraint -n "l_arm_01_FK_jnt_scaleConstraint1" -p "l_arm_01_FK
 createNode joint -n "r_arm_01_FK_jnt" -p "Spine_02_FK_jnt";
 	rename -uid "437C97BD-A24B-F760-5257-0FA73D1491BC";
 	setAttr ".v" no;
+	setAttr ".uoc" 1;
+	setAttr ".oc" 2;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jo" -type "double3" -178.79217401909537 -28.410157208839333 6.2225707985535523 ;
 	setAttr ".radi" 0.1;
 createNode joint -n "r_arm_02_FK_jnt" -p "r_arm_01_FK_jnt";
 	rename -uid "B8720D8A-D44C-4F63-768D-07859B0356BB";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 3;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
 	setAttr ".radi" 0.1;
 createNode joint -n "r_arm_03_FK_jnt" -p "r_arm_02_FK_jnt";
 	rename -uid "B05359E1-CD4B-77ED-39F7-76A50C5C7D09";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 4;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 103.50522420365498 -2.0673605429512845e-14 11.208631905137841 ;
 	setAttr ".radi" 0.05;
-createNode joint -n "r_finger_01_knuckle_01_FK_jnt" -p "r_arm_03_FK_jnt";
-	rename -uid "4281A06B-9A46-7880-4606-D29004D5BA44";
+createNode parentConstraint -n "r_arm_03_FK_jnt_parentConstraint1" -p "r_arm_03_FK_jnt";
+	rename -uid "91D4D02B-3649-9D37-0472-5D888B53397A";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle7W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" -3.0556299758233152e-06 1.2480101523326681e-06 
+		-9.3278419539821744e-07 ;
+	setAttr ".tg[0].tor" -type "double3" -1.5902773407317588e-15 -1.7759692733777701e-15 
+		8.1712534321677576e-16 ;
+	setAttr ".lr" -type "double3" -1.2821611059649796e-14 7.951386703658787e-16 -7.9513867036587899e-16 ;
+	setAttr ".rst" -type "double3" -0.45916277908159941 -0.080309796969518149 -0.03368502850551347 ;
+	setAttr ".rsrr" -type "double3" -1.2821611059649796e-14 4.7708320221952728e-15 -2.3854160110976372e-15 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "r_arm_03_FK_jnt_scaleConstraint1" -p "r_arm_03_FK_jnt";
+	rename -uid "FB75A956-F444-9D7A-E7EE-89AA41329C60";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle7W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode parentConstraint -n "r_arm_02_FK_jnt_parentConstraint1" -p "r_arm_02_FK_jnt";
+	rename -uid "34A50D0A-CE45-8059-AAFD-CD87C1B76E26";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle14W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" -3.9188678528923049e-06 -1.3364614848132561e-07 
+		7.6886356747962736e-07 ;
+	setAttr ".rst" -type "double3" -0.45812534385327552 -5.5511151231257827e-17 4.4408920985006262e-16 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "r_arm_02_FK_jnt_scaleConstraint1" -p "r_arm_02_FK_jnt";
+	rename -uid "2CF2E4A1-E144-0065-79DA-008423847263";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle14W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode parentConstraint -n "r_arm_01_FK_jnt_parentConstraint1" -p "r_arm_01_FK_jnt";
+	rename -uid "110EDB87-B343-7E8F-E819-01B0B4386083";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle9W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 2.1519530499780615e-06 -1.3364614859234791e-07 
+		7.6886356770167197e-07 ;
+	setAttr ".tg[0].tor" -type "double3" -5.9635400277440949e-16 -9.5416640443905503e-15 
+		5.3671860249696843e-15 ;
+	setAttr ".lr" -type "double3" 1.7890620083232284e-15 3.1805546814635168e-15 -3.975693351829396e-15 ;
+	setAttr ".rst" -type "double3" 0.1340096082383373 0.021114431827732205 -0.2752930000000009 ;
+	setAttr ".rsrr" -type "double3" 1.7890620083232284e-15 9.5416640443905503e-15 -4.7708320221952752e-15 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "r_arm_01_FK_jnt_scaleConstraint1" -p "r_arm_01_FK_jnt";
+	rename -uid "271BD587-894E-20DE-DA10-8B83BA86E144";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle9W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode joint -n "l_arm_01_IK_jnt" -p "Spine_02_FK_jnt";
+	rename -uid "89F8333E-7441-FA73-E2B1-36AA39FF2562";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 2;
+	setAttr ".ove" yes;
+	setAttr ".ovc" 13;
+	setAttr ".r" -type "double3" -21.823428247486451 -2.0160889935911563 -0.42283002059092128 ;
+	setAttr ".s" -type "double3" 1.0000000000000002 0.99999999999999967 0.99999999999999989 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jo" -type "double3" 49.872874440354998 56.928257934474146 36.314926016064391 ;
+	setAttr ".jo" -type "double3" 1.2078259809045402 208.41015720883942 6.2225707985535728 ;
+	setAttr ".radi" 0.07;
+createNode joint -n "l_arm_02_IK_jnt" -p "l_arm_01_IK_jnt";
+	rename -uid "231E1B7F-FE46-9407-63E1-CF88E208668D";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 3;
+	setAttr ".t" -type "double3" 0.45811927303237376 -5.5511151231257827e-17 4.4408920985006262e-16 ;
+	setAttr ".r" -type "double3" -3.5801647883759155e-20 -1.4660402282868384e-05 3.4951814854255527e-05 ;
+	setAttr ".s" -type "double3" 1.0000000000000004 1 1 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "none";
+	setAttr ".radi" 0.07;
+createNode joint -n "l_arm_03_IK_jnt" -p "l_arm_02_IK_jnt";
+	rename -uid "1CE350CF-484D-BAB4-07CB-7D93BC6917AA";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 4;
+	setAttr ".t" -type "double3" 0.45916358095321574 0.080309940453535483 0.033685690979754712 ;
+	setAttr ".s" -type "double3" 1.0000000000000002 1.0000000000000004 1.0000000000000002 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" 103.50522420365505 -7.9513867036587919e-16 11.208631905137839 ;
+	setAttr ".radi" 0.03;
+createNode orientConstraint -n "l_arm_03_IK_jnt_orientConstraint1" -p "l_arm_03_IK_jnt";
+	rename -uid "70A986E9-E64A-2880-030C-4AA31C0F1349";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle23W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".lr" -type "double3" -164.89752611749665 1.4170114305037336 -60.109344293604664 ;
+	setAttr ".o" -type "double3" 171.1347505943759 -12.356234915381977 -59.335640611058508 ;
+	setAttr ".rsrr" -type "double3" 4.3732626870123352e-15 -3.1805546814635176e-15 1.2722218725854067e-14 ;
+	setAttr -k on ".w0";
+createNode ikEffector -n "effector1" -p "l_arm_02_IK_jnt";
+	rename -uid "A6C3C8C6-394B-00A7-E76A-7591EADDB5EC";
+	setAttr ".v" no;
+	setAttr ".hd" yes;
+createNode pointConstraint -n "l_arm_01_IK_jnt_pointConstraint1" -p "l_arm_01_IK_jnt";
+	rename -uid "7F78472E-D74C-BBD9-5565-FD850AC52E58";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle23W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".rst" -type "double3" 0.13400728255213989 0.021114022809643918 0.27529335021972595 ;
+	setAttr -k on ".w0";
+createNode joint -n "r_arm_01_IK_jnt" -p "Spine_02_FK_jnt";
+	rename -uid "44770A5A-4140-AFC9-F939-1F9192F56765";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 2;
+	setAttr ".ove" yes;
+	setAttr ".ovc" 13;
+	setAttr ".r" -type "double3" -21.787348518347553 -2.0126267659992978 -0.42275196416025917 ;
+	setAttr ".s" -type "double3" 1 1.0000000000000002 1.0000000000000002 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jo" -type "double3" -178.79217401909537 -28.41015720883934 6.2225707985535559 ;
+	setAttr ".radi" 0.07;
+createNode joint -n "r_arm_02_IK_jnt" -p "r_arm_01_IK_jnt";
+	rename -uid "27FFA256-DF48-A1BB-75A6-6CA69F878E8B";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 3;
+	setAttr ".t" -type "double3" -0.45812534385327575 -8.3266726846886741e-17 0 ;
+	setAttr ".r" -type "double3" -3.8301335527369136e-08 2.4804499367218212e-05 -5.8610838353145629e-05 ;
+	setAttr ".s" -type "double3" 1 1.0000000000000002 1.0000000000000004 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "none";
+	setAttr ".radi" 0.07;
+createNode joint -n "r_arm_03_IK_jnt" -p "r_arm_02_IK_jnt";
+	rename -uid "157966FB-A346-D017-BE2F-3FAC024D30CB";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 4;
+	setAttr ".t" -type "double3" -0.45916277908159975 -0.080309796969518066 -0.033685028505513914 ;
+	setAttr ".s" -type "double3" 1 1.0000000000000004 1.0000000000000002 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" 103.50522420365498 0 11.208631905137844 ;
+	setAttr ".radi" 0.03;
+createNode orientConstraint -n "r_arm_03_IK_jnt_orientConstraint1" -p "r_arm_03_IK_jnt";
+	rename -uid "12185320-A140-5F10-86C8-ECA18DEA08CC";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle23W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".lr" -type "double3" 15.086365067461749 1.3847203325177895 -60.113186538323539 ;
+	setAttr ".o" -type "double3" -8.8285492627778819 12.358967127165666 59.338814142041677 ;
+	setAttr ".rsrr" -type "double3" -1.9878466759146988e-15 -3.975693351829396e-15 1.8685758753598161e-14 ;
+	setAttr -k on ".w0";
+createNode ikEffector -n "effector2" -p "r_arm_02_IK_jnt";
+	rename -uid "25EAB7A5-BE4B-5B68-7A12-D78B6E1DF991";
+	setAttr ".v" no;
+	setAttr ".hd" yes;
+createNode pointConstraint -n "r_arm_01_IK_jnt_pointConstraint1" -p "r_arm_01_IK_jnt";
+	rename -uid "CCB1C240-3544-A1F9-097F-C98C48F251FA";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle23W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".rst" -type "double3" 0.13400963142401023 0.021114433689227163 -0.2752929925918583 ;
+	setAttr -k on ".w0";
+createNode joint -n "l_arm_01_RK_jnt" -p "Spine_02_FK_jnt";
+	rename -uid "ABF08018-3449-9E80-B028-8699AC40AFAD";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 2;
+	setAttr ".ove" yes;
+	setAttr ".ovc" 14;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jo" -type "double3" 1.2078259809045402 208.41015720883942 6.2225707985535728 ;
+	setAttr ".bps" -type "matrix" 0.47578014282448439 -0.87857700674976846 0.041661719894055468 0
+		 -0.018540316066463586 0.037338091270717633 0.99913068395501436 0 -0.87936881476094486 -0.47613896096714992 0.0014756270037075395 0
+		 0.27529335021972706 2.3009277382675393 0.05963875725865328 1;
+	setAttr ".radi" 0.08;
+	setAttr ".liw" yes;
+createNode joint -n "l_arm_02_RK_jnt" -p "l_arm_01_RK_jnt";
+	rename -uid "E72B9873-EE4D-EBB6-BAF1-3AA45700CB46";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 3;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "none";
+	setAttr ".bps" -type "matrix" 0.47578014282448461 -0.87857700674976891 0.041661719894055489 0
+		 -0.018540316066463582 0.037338091270717626 0.99913068395501425 0 -0.87936881476094453 -0.47613896096714975 0.001475627003707539 0
+		 0.49325740337371859 1.8984346786323762 0.078724794089796157 1;
+	setAttr ".radi" 0.08;
+	setAttr ".liw" yes;
+createNode joint -n "l_arm_03_RK_jnt" -p "l_arm_02_RK_jnt";
+	rename -uid "B579A51F-A34C-A2C5-EC46-6CA5A3AAFBE7";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 4;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" 103.50522420365505 -7.9513867036587919e-16 11.208631905137839 ;
+	setAttr ".bps" -type "matrix" 0.4631011499270129 -0.85456106718566915 0.23508021479224875 0
+		 -0.82920789109764714 -0.51140932503579573 -0.2255543739496654 0 0.31297220048699526 -0.090475879199504783 -0.94544302684265757 0
+		 0.68060719966888361 1.481983664054034 0.17814417183399628 1;
+	setAttr ".radi" 0.04;
+	setAttr ".liw" yes;
+createNode parentConstraint -n "l_arm_03_RK_jnt_parentConstraint1" -p "l_arm_03_RK_jnt";
+	rename -uid "969BE937-634C-6DDB-23F5-338290689B52";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "l_arm_03_FK_jntW0" -dv 1 -min 0 -at "double";
+	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "l_arm_03_IK_jntW1" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -s 2 ".tg";
+	setAttr ".tg[0].tot" -type "double3" 1.1102230246251565e-16 -4.4408920985006262e-16 
+		2.3592239273284576e-16 ;
+	setAttr ".tg[0].tor" -type "double3" 6.3611093629270304e-15 1.1317633317768329e-14 
+		-2.4074026839485363e-15 ;
+	setAttr ".tg[1].tot" -type "double3" -7.0786031702851915e-08 -2.0435821102005036e-07 
+		2.4008176635614831e-07 ;
+	setAttr ".tg[1].tor" -type "double3" 21.805323207008747 0.90299332052941284 2.3155936093073577 ;
+	setAttr ".lr" -type "double3" 1.3119788061037007e-14 1.113194138512231e-14 -4.7708320221952736e-15 ;
+	setAttr ".rst" -type "double3" 0.45916358095321608 0.080309940453535539 0.033685690979754712 ;
+	setAttr ".rsrr" -type "double3" 6.3611093629270335e-15 7.1562480332929135e-15 -7.951386703658788e-16 ;
+	setAttr -k on ".w0";
+	setAttr -k on ".w1";
+createNode scaleConstraint -n "l_arm_03_RK_jnt_scaleConstraint1" -p "l_arm_03_RK_jnt";
+	rename -uid "2D447046-1540-96E7-35EA-5496FE8CDAF0";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "l_arm_03_FK_jntW0" -dv 1 -min 0 -at "double";
+	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "l_arm_03_IK_jntW1" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -s 2 ".tg";
+	setAttr -k on ".w0";
+	setAttr -k on ".w1";
+createNode joint -n "l_finger_01_knuckle_01_FK_jnt" -p "l_arm_03_RK_jnt";
+	rename -uid "EE9CF67F-2E47-1E76-D6C2-39979C6DA0B0";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 5;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jo" -type "double3" 49.872874440354956 56.928257934474125 36.314926016064362 ;
+	setAttr ".bps" -type "matrix" -0.32661520060831695 -0.46520623997044286 0.82274276965778004 0
+		 -0.55234337543517309 -0.61242395430751362 -0.56555609430297071 0 0.7669676044947864 -0.639155735703681 -0.056926612165292323 0
+		 0.66643450681506045 1.4204201805021384 0.25865103137690421 1;
 	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
+createNode joint -n "l_finger_01_knuckle_02_FK_jnt" -p "l_finger_01_knuckle_01_FK_jnt";
+	rename -uid "DBDDC379-B24B-21E9-AE42-919FC3EDF980";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 6;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" 49.491216306676598 -10.608130808251687 8.9381041190933921 ;
+	setAttr ".bps" -type "matrix" -0.26029249000573085 -0.66289017044933529 0.70201455937058055 0
+		 0.30887169514959167 -0.74603802443736111 -0.58993689664998916 0 0.91479292497375386 0.063276283197205685 0.39893610566444404 0
+		 0.65866727967670013 1.4093571236532738 0.27821665464389661 1;
+	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
+createNode joint -n "l_finger_01_knuckle_03_FK_jnt" -p "l_finger_01_knuckle_02_FK_jnt";
+	rename -uid "05388207-694E-BCA2-FAC1-ECB24084D3CD";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 7;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "none";
+	setAttr ".bps" -type "matrix" -0.26029249000573085 -0.66289017044933529 0.70201455937058055 0
+		 0.30887169514959162 -0.746038024437361 -0.58993689664998905 0 0.91479292497375408 0.063276283197205699 0.39893610566444415 0
+		 0.65247022541399746 1.3935750073256132 0.29493024602538914 1;
+	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
+createNode parentConstraint -n "l_finger_01_knuckle_03_FK_jnt_parentConstraint1" 
+		-p "l_finger_01_knuckle_03_FK_jnt";
+	rename -uid "6E576A26-6247-F6CB-4379-02B2D69AC55E";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 1.4432899320127035e-15 1.3322676295501878e-15 
+		-3.3306690738754696e-16 ;
+	setAttr ".rst" -type "double3" 0.023808040956412091 -2.2204460492503131e-16 2.2204460492503131e-16 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1" -p
+		 "l_finger_01_knuckle_03_FK_jnt";
+	rename -uid "540F3879-DC47-600D-CB34-7CA57CFB6150";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode parentConstraint -n "l_finger_01_knuckle_02_FK_jnt_parentConstraint1" 
+		-p "l_finger_01_knuckle_02_FK_jnt";
+	rename -uid "B25AE24E-CA40-93A5-B9DA-5CA804D37B17";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 1.2212453270876722e-15 1.1102230246251565e-15 
+		-5.5511151231257827e-16 ;
+	setAttr ".tg[0].tor" -type "double3" 3.4986101496098688e-14 2.4649298781342254e-14 
+		3.3395824155366928e-14 ;
+	setAttr ".lr" -type "double3" -2.8923169134558853e-14 -2.6239576122074014e-14 -2.7829853462805705e-15 ;
+	setAttr ".rst" -type "double3" 0.02378097260597134 0 4.4408920985006262e-16 ;
+	setAttr ".rsrr" -type "double3" -4.1744780194208655e-14 -2.4649298781342267e-14 
+		-3.1010408144269275e-14 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1" -p
+		 "l_finger_01_knuckle_02_FK_jnt";
+	rename -uid "FB158CED-204E-9A66-7B8A-6B96B78B10DD";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode parentConstraint -n "l_finger_01_knuckle_01_FK_jnt_parentConstraint1" 
+		-p "l_finger_01_knuckle_01_FK_jnt";
+	rename -uid "B4B22841-D645-BA8D-3AE7-C2B41AC7093C";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 8.8817841970012523e-16 1.1102230246251565e-15 
+		7.2164496600635175e-16 ;
+	setAttr ".tg[0].tor" -type "double3" -4.7708320221952767e-15 -6.3611093629270335e-15 
+		8.587497639951495e-14 ;
+	setAttr ".lr" -type "double3" -2.8624992133171654e-14 7.9513867036586203e-16 -6.8381925651465615e-14 ;
+	setAttr ".rst" -type "double3" 0.064971935679204229 0.025077574019767068 -0.074980297536188262 ;
+	setAttr ".rsrr" -type "double3" 1.2722218725854056e-14 8.9453100416161498e-15 -1.0018747246610075e-13 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1" -p
+		 "l_finger_01_knuckle_01_FK_jnt";
+	rename -uid "BCEC3B0B-A743-0F8D-9C05-CC80DC083ACF";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode joint -n "l_finger_02_knuckle_01_FK_jnt" -p "l_arm_03_RK_jnt";
+	rename -uid "CD7EEE25-8A45-A913-F523-3DA2E893B322";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 5;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" 8.2646471261624797 6.5828608773736814 45.25850759778826 ;
+	setAttr ".bps" -type "matrix" -0.29714202362876418 -0.94804946751093333 0.11361700993267865 0
+		 -0.86278744316521427 0.21561674597062996 -0.457282458414351 0 0.40902866123321796 -0.23390516456306817 -0.88203397229386105 0
+		 0.7033696734627416 1.3272872514199534 0.22972358426686829 1;
+	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
+createNode joint -n "l_finger_02_knuckle_02_FK_jnt" -p "l_finger_02_knuckle_01_FK_jnt";
+	rename -uid "757322F2-4D4A-ED2D-52F4-6480D42CB307";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 6;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" -0.0033656715239688962 -0.066905855642836645 5.7596254798695874 ;
+	setAttr ".bps" -type "matrix" -0.38174927514509716 -0.92189764874926194 0.066122735551247119 0
+		 -0.82863611141225302 0.30968362301447061 -0.46632418819981231 0 0.40942604434717628 -0.23281060729102956 -0.88213918138976732 0
+		 0.69502640929212478 1.3006675661339082 0.23291376489688309 1;
+	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
+createNode joint -n "l_finger_02_knuckle_03_FK_jnt" -p "l_finger_02_knuckle_02_FK_jnt";
+	rename -uid "AD047896-8246-7553-908B-B6877E314EB5";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 7;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "none";
+	setAttr ".bps" -type "matrix" -0.38174927514509727 -0.92189764874926217 0.066122735551247133 0
+		 -0.82863611141225335 0.30968362301447072 -0.46632418819981253 0 0.40942604434717644 -0.23281060729102968 -0.88213918138976777 0
+		 0.68586869904690029 1.2785523400086178 0.23449997053557034 1;
+	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
+createNode parentConstraint -n "l_finger_02_knuckle_03_FK_jnt_parentConstraint1" 
+		-p "l_finger_02_knuckle_03_FK_jnt";
+	rename -uid "04F3501B-5A4A-1D6D-0F60-35867DF299AA";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 0 -5.5511151231257827e-16 8.3266726846886741e-16 ;
+	setAttr ".rst" -type "double3" 0.023988808470543521 -1.6653345369377348e-16 2.7755575615628914e-17 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1" -p
+		 "l_finger_02_knuckle_03_FK_jnt";
+	rename -uid "0B67F10F-EF4B-EC4B-67E3-22921395A533";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode parentConstraint -n "l_finger_02_knuckle_02_FK_jnt_parentConstraint1" 
+		-p "l_finger_02_knuckle_02_FK_jnt";
+	rename -uid "FEFAD908-D34B-BED3-9750-2F8B055E9C6D";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 6.6613381477509392e-16 -5.5511151231257827e-16 
+		7.7715611723760958e-16 ;
+	setAttr ".tg[0].tor" -type "double3" 2.7721143097716685e-16 -5.5349105882499871e-14 
+		-2.3325734162012758e-14 ;
+	setAttr ".lr" -type "double3" 5.3765817065238112e-14 4.2969793375068005e-14 7.1261206138928185e-15 ;
+	setAttr ".rst" -type "double3" 0.028078371644397082 -1.1102230246251565e-16 1.3877787807814457e-16 ;
+	setAttr ".rsrr" -type "double3" -2.7643492836937569e-16 5.5354349999009606e-14 2.4651094587621582e-14 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1" -p
+		 "l_finger_02_knuckle_02_FK_jnt";
+	rename -uid "64FB5156-D34F-F911-69A8-EC8B59DD9F2C";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode parentConstraint -n "l_finger_02_knuckle_01_FK_jnt_parentConstraint1" 
+		-p "l_finger_02_knuckle_01_FK_jnt";
+	rename -uid "9828F294-D249-DB53-3B87-FB92EE09D918";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 1.3322676295501878e-15 -5.5511151231257827e-17 
+		7.7715611723760958e-16 ;
+	setAttr ".tg[0].tor" -type "double3" 1.2722218725854064e-14 -5.5659706925611554e-14 
+		-1.093315671753084e-14 ;
+	setAttr ".lr" -type "double3" 3.8961794847928094e-14 5.8442692271892115e-14 2.3605679276487059e-14 ;
+	setAttr ".rst" -type "double3" 0.1548641586130719 0.048604402999895546 -0.027645080359430751 ;
+	setAttr ".rsrr" -type "double3" -1.5902773407317578e-14 5.5659706925611542e-14 1.426279989968795e-14 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1" -p
+		 "l_finger_02_knuckle_01_FK_jnt";
+	rename -uid "FFA6D689-F741-7818-8743-5F84A32F5263";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode joint -n "l_finger_03_knuckle_01_FK_jnt" -p "l_arm_03_RK_jnt";
+	rename -uid "45D5DD33-5544-3277-169F-16BF47BDCBAA";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 5;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" -11.483431641290672 -0.76115887952814842 40.747313894950487 ;
+	setAttr ".bps" -type "matrix" -0.18622627073772052 -0.98233628182752886 0.018308617981439346 0
+		 -0.97466148380987261 0.18235695410080685 -0.1295412415743189 0 0.12391435778254747 -0.041968687093417209 -0.99140499355157374 0
+		 0.71181446410011673 1.3244925101123748 0.19781626703874466 1;
+	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
+createNode joint -n "l_finger_03_knuckle_02_FK_jnt" -p "l_finger_03_knuckle_01_FK_jnt";
+	rename -uid "9E6F2BC8-EC4E-7AE4-73A3-7D8A4494BE45";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 6;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" 21.628826297135376 -4.7780762567207429 11.863850057601155 ;
+	setAttr ".bps" -type "matrix" -0.37097443970612087 -0.92414755797725445 -0.091264758638869736 0
+		 -0.79383003832026322 0.36658150448071519 -0.48523383108879392 0 0.48188363257656164 -0.10756064176703589 -0.86960845959402033 0
+		 0.70547170430818062 1.2910347007181744 0.19843984804865569 1;
+	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
+createNode joint -n "l_finger_03_knuckle_03_FK_jnt" -p "l_finger_03_knuckle_02_FK_jnt";
+	rename -uid "BCDE46C4-5A4B-4687-FA3A-DDB3B24F0C74";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 7;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "none";
+	setAttr ".bps" -type "matrix" -0.37097443970612093 -0.92414755797725467 -0.09126475863886975 0
+		 -0.79383003832026322 0.36658150448071519 -0.48523383108879392 0 0.48188363257656164 -0.10756064176703589 -0.86960845959402033 0
+		 0.69831059556647224 1.2731954092529671 0.19667811788358966 1;
+	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
+createNode parentConstraint -n "l_finger_03_knuckle_03_FK_jnt_parentConstraint1" 
+		-p "l_finger_03_knuckle_03_FK_jnt";
+	rename -uid "EF20FC33-5647-DACE-AEB6-69A2E9E2DDC1";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 6.6613381477509392e-16 -8.0491169285323849e-16 
+		7.1817551905439814e-16 ;
+	setAttr ".rst" -type "double3" 0.019303509825047138 1.1102230246251565e-16 -1.0755285551056204e-16 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1" -p
+		 "l_finger_03_knuckle_03_FK_jnt";
+	rename -uid "1366E434-BC48-C978-21C2-CAA63AD8BAA8";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode parentConstraint -n "l_finger_03_knuckle_02_FK_jnt_parentConstraint1" 
+		-p "l_finger_03_knuckle_02_FK_jnt";
+	rename -uid "25DB9F47-824C-029B-157A-C68B3EC71C6F";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 8.8817841970012523e-16 -4.9960036108132044e-16 
+		5.9674487573602164e-16 ;
+	setAttr ".tg[0].tor" -type "double3" 3.1805546814635168e-15 -5.8840261607075043e-14 
+		-4.6316827548812452e-14 ;
+	setAttr ".lr" -type "double3" -6.2865651125802282e-14 9.9789903130917837e-14 4.46271578742849e-14 ;
+	setAttr ".rst" -type "double3" 0.034059425487121153 0 -2.7755575615628914e-17 ;
+	setAttr ".rsrr" -type "double3" 1.4908850069362621e-16 5.8840261607075043e-14 4.6515612216403922e-14 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1" -p
+		 "l_finger_03_knuckle_02_FK_jnt";
+	rename -uid "C2C6E148-3A46-2CBB-2B43-72A7D273BA6F";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode parentConstraint -n "l_finger_03_knuckle_01_FK_jnt_parentConstraint1" 
+		-p "l_finger_03_knuckle_01_FK_jnt";
+	rename -uid "F980DA73-D148-5C11-4047-58846A541E26";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 1.1102230246251565e-15 -3.3306690738754696e-16 
+		4.9960036108132044e-16 ;
+	setAttr ".tg[0].tor" -type "double3" -6.3611093629270335e-15 -3.1904939148430909e-14 
+		-3.1060104311167165e-14 ;
+	setAttr ".lr" -type "double3" -6.957463365701441e-14 5.2479152244148047e-14 4.4328980872897733e-14 ;
+	setAttr ".rst" -type "double3" 0.15366244899501358 0.050228007692277865 0.0054173116045248132 ;
+	setAttr ".rsrr" -type "double3" 4.969616689786753e-15 3.2600685485001048e-14 2.8923169134558853e-14 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1" -p
+		 "l_finger_03_knuckle_01_FK_jnt";
+	rename -uid "BF6E7033-3F42-9280-BB66-89B8A48B1C91";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode joint -n "l_finger_04_knuckle_01_FK_jnt" -p "l_arm_03_RK_jnt";
+	rename -uid "F67CD1F2-3B4A-7048-8B7D-5FBE10325343";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 5;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" -12.099823229215081 -10.554871076106789 42.287664239119394 ;
+	setAttr ".bps" -type "matrix" -0.15437115065213244 -0.97634144150785085 -0.15141643715499895 0
+		 -0.97723901751232856 0.17345470115277872 -0.1221366828579446 0 0.1455109978588516 0.1291156700109527 -0.98089535285867735 0
+		 0.71250206514156433 1.3251535855959493 0.16223200861393974 1;
+	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
+createNode joint -n "l_finger_04_knuckle_02_FK_jnt" -p "l_finger_04_knuckle_01_FK_jnt";
+	rename -uid "BC678F59-AF46-80EC-9472-49B60599A513";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 6;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" -23.205767156973042 6.9920285819393539 15.851437006940293 ;
+	setAttr ".bps" -type "matrix" -0.43005158302606983 -0.90092107795085596 -0.058282477989910847 0
+		 -0.86225059317258468 0.39074566353191281 0.32224484635837708 0 -0.26754354881084447 0.18883600751678109 -0.94486052502727935 0
+		 0.70800424480716406 1.2967065061359588 0.15782027800805173 1;
+	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
+createNode joint -n "l_finger_04_knuckle_03_FK_jnt" -p "l_finger_04_knuckle_02_FK_jnt";
+	rename -uid "ED6F5A98-9C4C-E004-9149-AFB7035862A6";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 7;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "none";
+	setAttr ".bps" -type "matrix" -0.43005158302606999 -0.90092107795085641 -0.058282477989910875 0
+		 -0.8622505931725849 0.39074566353191292 0.32224484635837713 0 -0.26754354881084452 0.18883600751678115 -0.94486052502727957 0
+		 0.69690586652989883 1.2734563582102054 0.15631617707411979 1;
+	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
+createNode parentConstraint -n "l_finger_04_knuckle_03_FK_jnt_parentConstraint1" 
+		-p "l_finger_04_knuckle_03_FK_jnt";
+	rename -uid "2C23B709-1A49-7BBC-C9CA-E5B272FA5AB8";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 1.3322676295501878e-15 -6.9388939039072284e-16 
+		1.3877787807814457e-16 ;
+	setAttr ".rst" -type "double3" 0.025807086208523122 -2.0816681711721685e-17 0 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1" -p
+		 "l_finger_04_knuckle_03_FK_jnt";
+	rename -uid "776EC1E8-0D4E-129B-C4FF-F495A07D6700";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode parentConstraint -n "l_finger_04_knuckle_02_FK_jnt_parentConstraint1" 
+		-p "l_finger_04_knuckle_02_FK_jnt";
+	rename -uid "141698DA-414C-DC28-266D-ADAD294094C7";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 1.1102230246251565e-15 -5.7592819402429996e-16 
+		1.6653345369377348e-16 ;
+	setAttr ".tg[0].tor" -type "double3" -4.1347210859025721e-14 -1.590277340731758e-15 
+		-4.0949641523842769e-14 ;
+	setAttr ".lr" -type "double3" 4.5422296544650862e-14 2.0673605429512857e-14 1.6996089079070675e-14 ;
+	setAttr ".rst" -type "double3" 0.029136404797134308 1.1102230246251565e-16 8.3266726846886741e-17 ;
+	setAttr ".rsrr" -type "double3" 4.2440526530778806e-14 1.1927080055488056e-15 3.6079417167851779e-14 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1" -p
+		 "l_finger_04_knuckle_02_FK_jnt";
+	rename -uid "F16CE7DD-E84E-5775-2657-F98D290AF93E";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode parentConstraint -n "l_finger_04_knuckle_01_FK_jnt_parentConstraint1" 
+		-p "l_finger_04_knuckle_01_FK_jnt";
+	rename -uid "F00C8FA3-F448-B758-DF18-4FB9FDF0D9A8";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 1.5543122344752192e-15 -5.5511151231257827e-17 
+		2.6367796834847468e-16 ;
+	setAttr ".tg[0].tor" -type "double3" -7.9513867036587935e-15 -4.4527765540489235e-14 
+		-8.2296852382868502e-14 ;
+	setAttr ".lr" -type "double3" 3.1805546814635542e-15 5.9237830942258008e-14 7.0767341662563268e-14 ;
+	setAttr ".rst" -type "double3" 0.14505079334353921 0.05734594844739993 0.039215589223029007 ;
+	setAttr ".rsrr" -type "double3" 6.3611093629270659e-15 4.6913181551586881e-14 7.5736958352350018e-14 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1" -p
+		 "l_finger_04_knuckle_01_FK_jnt";
+	rename -uid "0ED899E4-C849-A6F0-0771-428AC04CEA52";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode joint -n "l_finger_05_knuckle_01_FK_jnt" -p "l_arm_03_RK_jnt";
+	rename -uid "E18A20A3-5C4C-BA14-AC92-258E73304F9B";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 5;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" -32.349758355471032 -18.230789434353902 44.170394915887087 ;
+	setAttr ".bps" -type "matrix" -0.13537769807407724 -0.9489489977206147 -0.28490117337281784 0
+		 -0.9752392218918553 0.076872295077717812 0.2073622683451759 0 -0.17487520964372394 0.30591902519217185 -0.93585907650539957 0
+		 0.70803518653534014 1.3419127989924782 0.12723178700277704 1;
+	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
+createNode joint -n "l_finger_05_knuckle_02_FK_jnt" -p "l_finger_05_knuckle_01_FK_jnt";
+	rename -uid "0AF5CA41-EE43-E89C-4404-F08FBCDFD48F";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 6;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" -29.4213152714613 5.8118981101599161 10.179356547374157 ;
+	setAttr ".bps" -type "matrix" -0.28632166666292724 -0.9466732505652683 -0.14774863743383623 0
+		 -0.71458935325477213 0.10826440420032171 0.69111567410823416 0 -0.63826480352146409 0.30346099493566042 -0.70748107051593223 0
+		 0.70489955841249641 1.319933173051659 0.12063288523263312 1;
+	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
+createNode joint -n "l_finger_05_knuckle_03_FK_jnt" -p "l_finger_05_knuckle_02_FK_jnt";
+	rename -uid "E72497D7-8E4A-ABFB-9659-6E937DDE264E";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 7;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "none";
+	setAttr ".bps" -type "matrix" -0.28632166666292735 -0.94667325056526874 -0.14774863743383629 0
+		 -0.71458935325477213 0.10826440420032171 0.69111567410823416 0 -0.63826480352146409 0.30346099493566042 -0.70748107051593223 0
+		 0.70005293676036207 1.3039086537508282 0.11813191576844247 1;
+	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
+createNode parentConstraint -n "l_finger_05_knuckle_03_FK_jnt_parentConstraint1" 
+		-p "l_finger_05_knuckle_03_FK_jnt";
+	rename -uid "293867BD-F249-F1BB-F2D6-7BB71C3A953A";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 1.7763568394002505e-15 -7.2164496600635175e-16 
+		-2.2204460492503131e-16 ;
+	setAttr ".rst" -type "double3" 0.016927191394984886 -5.5511151231257827e-17 -8.3266726846886741e-17 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1" -p
+		 "l_finger_05_knuckle_03_FK_jnt";
+	rename -uid "0AA422AB-AC43-5674-A466-1E86399FABBE";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode parentConstraint -n "l_finger_05_knuckle_02_FK_jnt_parentConstraint1" 
+		-p "l_finger_05_knuckle_02_FK_jnt";
+	rename -uid "39D54EB4-AF41-1E4F-B274-71AF9163B59A";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 1.7763568394002505e-15 -7.7715611723760958e-16 
+		-5.5511151231257827e-17 ;
+	setAttr ".tg[0].tor" -type "double3" -2.2263882770244617e-14 -1.9083328088781101e-14 
+		-5.2081582908965088e-14 ;
+	setAttr ".lr" -type "double3" -5.2479152244148003e-14 5.2081582908965107e-14 5.8542084605687832e-14 ;
+	setAttr ".rst" -type "double3" 0.023162072981386395 1.1102230246251565e-16 1.1102230246251565e-16 ;
+	setAttr ".rsrr" -type "double3" 1.4759761568666641e-14 1.9083328088781094e-14 4.8304674224727158e-14 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1" -p
+		 "l_finger_05_knuckle_02_FK_jnt";
+	rename -uid "3E5C5297-A946-B6D0-A26E-8C9697CF1814";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode parentConstraint -n "l_finger_05_knuckle_01_FK_jnt_parentConstraint1" 
+		-p "l_finger_05_knuckle_01_FK_jnt";
+	rename -uid "6523D950-B340-A2C8-A548-A68C461F596D";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 1.1102230246251565e-15 0 1.1102230246251565e-16 ;
+	setAttr ".tg[0].tor" -type "double3" -1.2722218725854064e-14 -5.4069429584879788e-14 
+		-5.0888874903416268e-14 ;
+	setAttr ".lr" -type "double3" -5.2479152244147984e-14 7.79235896958562e-14 7.3152757673660857e-14 ;
+	setAttr ".rst" -type "double3" 0.120432545824954 0.060373554498611703 0.069391991289809135 ;
+	setAttr ".rsrr" -type "double3" 9.5416640443905771e-15 5.4864568255245662e-14 5.4864568255245662e-14 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1" -p
+		 "l_finger_05_knuckle_01_FK_jnt";
+	rename -uid "93B67D6D-764D-76ED-D93D-42945527B265";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode parentConstraint -n "l_arm_02_RK_jnt_parentConstraint1" -p "l_arm_02_RK_jnt";
+	rename -uid "102FBF4A-6045-0418-0214-CB81DB8D8577";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "l_arm_02_FK_jntW0" -dv 1 -min 0 -at "double";
+	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "l_arm_02_IK_jntW1" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -s 2 ".tg";
+	setAttr ".tg[0].tot" -type "double3" 8.8817841970012523e-16 -1.3877787807814457e-16 
+		2.2204460492503131e-16 ;
+	setAttr ".tg[1].tot" -type "double3" -0.00029613533415107085 0.0091296961286243539 
+		-0.013704508292164075 ;
+	setAttr ".tg[1].tor" -type "double3" 21.847960286614054 1.71425243626172 1.1423767848193487 ;
+	setAttr ".lr" -type "double3" -2.6456996852252319e-14 5.3398531331758506e-14 -2.9340616936500941e-13 ;
+	setAttr ".rst" -type "double3" 0.45811927303237376 -1.1102230246251565e-16 4.4408920985006262e-16 ;
+	setAttr ".rsrr" -type "double3" 4.770055519587496e-15 1.8636062586700292e-16 1.987846675914698e-16 ;
+	setAttr -k on ".w0";
+	setAttr -k on ".w1";
+createNode scaleConstraint -n "l_arm_02_RK_jnt_scaleConstraint1" -p "l_arm_02_RK_jnt";
+	rename -uid "05250E2E-2A49-5FF9-6EC0-CBA47361ECDC";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "l_arm_02_FK_jntW0" -dv 1 -min 0 -at "double";
+	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "l_arm_02_IK_jntW1" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -s 2 ".tg";
+	setAttr -k on ".w0";
+	setAttr -k on ".w1";
+createNode parentConstraint -n "l_arm_01_RK_jnt_parentConstraint1" -p "l_arm_01_RK_jnt";
+	rename -uid "9E651208-6145-EB08-CDC2-63A08D55035F";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "l_arm_01_FK_jntW0" -dv 1 -min 0 -at "double";
+	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "l_arm_01_IK_jntW1" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -s 2 ".tg";
+	setAttr ".tg[0].tot" -type "double3" 4.4408920985006262e-16 8.3266726846886741e-17 
+		2.2204460492503131e-16 ;
+	setAttr ".tg[0].tor" -type "double3" 3.975693351829395e-16 -1.2722218725854067e-14 
+		6.9574633657014429e-16 ;
+	setAttr ".tg[1].tot" -type "double3" -8.8841172418696601e-08 1.926067716429003e-08 
+		-3.9859931577623797e-08 ;
+	setAttr ".tg[1].tor" -type "double3" 21.847959994199986 1.7142377787732141 1.142411727886987 ;
+	setAttr ".lr" -type "double3" -5.4069429584879776e-14 4.5670777379140178e-14 1.0336802714756407e-14 ;
+	setAttr ".rst" -type "double3" 0.13400738060694195 0.02111403823033231 0.2752933502197264 ;
+	setAttr ".rsrr" -type "double3" 1.1927080055488188e-15 -3.1308585145656493e-15 -3.2587042591073436e-32 ;
+	setAttr -k on ".w0";
+	setAttr -k on ".w1";
+createNode scaleConstraint -n "l_arm_01_RK_jnt_scaleConstraint1" -p "l_arm_01_RK_jnt";
+	rename -uid "17B5E486-854E-5599-C9B4-EB99AAD1BB5F";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "l_arm_01_FK_jntW0" -dv 1 -min 0 -at "double";
+	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "l_arm_01_IK_jntW1" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -s 2 ".tg";
+	setAttr -k on ".w0";
+	setAttr -k on ".w1";
+createNode joint -n "r_arm_01_RK_jnt" -p "Spine_02_FK_jnt";
+	rename -uid "AD87282B-8548-BA52-3EE6-D9BED69350CE";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 2;
+	setAttr ".ove" yes;
+	setAttr ".ovc" 14;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jo" -type "double3" -178.79217401909537 -28.41015720883934 6.2225707985535577 ;
+	setAttr ".bps" -type "matrix" 0.47578014282448483 0.87857700674976813 -0.041661719894055288 0
+		 -0.018540316066463915 -0.037338091270717216 -0.9991306839550147 0 -0.87936881476094486 0.47613896096715058 -0.0014756270037069466 0
+		 -0.27529300000000034 2.300930000000001 0.059638799999999895 1;
+	setAttr ".radi" 0.08;
+	setAttr ".liw" yes;
+createNode joint -n "r_arm_02_RK_jnt" -p "r_arm_01_RK_jnt";
+	rename -uid "7C35661C-1946-81F9-FE88-4C9A4A749A23";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 3;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "none";
+	setAttr ".bps" -type "matrix" 0.47578014282448505 0.87857700674976857 -0.041661719894055309 0
+		 -0.018540316066463915 -0.037338091270717216 -0.9991306839550147 0 -0.87936881476094486 0.47613896096715058 -0.0014756270037069466 0
+		 -0.49325994153002828 1.8984316066811817 0.078725089751983057 1;
+	setAttr ".radi" 0.08;
+	setAttr ".liw" yes;
+createNode joint -n "r_arm_03_RK_jnt" -p "r_arm_02_RK_jnt";
+	rename -uid "C7F32BC4-444C-DD0B-A922-7A9710867354";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 4;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" 103.50522420365498 0 11.208631905137844 ;
+	setAttr ".bps" -type "matrix" 0.46310114992701318 0.85456106718566871 -0.23508021479224842 0
+		 -0.82920789109764692 0.51140932503579595 0.22555437394966485 0 0.31297220048699459 0.090475879199505033 0.94544302684265757 0
+		 -0.6806099415300283 1.4819816066811813 0.17814428975198288 1;
+	setAttr ".radi" 0.04;
+	setAttr ".liw" yes;
+createNode parentConstraint -n "r_arm_03_RK_jnt_parentConstraint1" -p "r_arm_03_RK_jnt";
+	rename -uid "F2C8E9D0-F540-A333-EFDA-32A9440AD8F8";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "r_arm_03_FK_jntW0" -dv 1 -min 0 -at "double";
+	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "r_arm_03_IK_jntW1" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -s 2 ".tg";
+	setAttr ".tg[0].tot" -type "double3" 6.6613381477509392e-16 -2.2204460492503131e-16 
+		8.3266726846886741e-17 ;
+	setAttr ".tg[0].tor" -type "double3" 3.1805546814635176e-15 1.5902773407317584e-15 
+		7.9513867036587919e-16 ;
+	setAttr ".tg[1].tot" -type "double3" -2.2376591690687064e-09 -2.6986702517106664e-07 
+		4.4170623658690289e-07 ;
+	setAttr ".tg[1].tor" -type "double3" 21.769237387273016 0.90222629923398268 2.3115418326208985 ;
+	setAttr ".lr" -type "double3" 3.5582455498873091e-14 -1.3517357396219958e-14 3.3395824155366921e-14 ;
+	setAttr ".rst" -type "double3" -0.45916277908159975 -0.080309796969517983 -0.033685028505514136 ;
+	setAttr ".rsrr" -type "double3" 1.9182720422576832e-14 1.590277340731758e-15 7.9513867036587939e-16 ;
+	setAttr -k on ".w0";
+	setAttr -k on ".w1";
+createNode scaleConstraint -n "r_arm_03_RK_jnt_scaleConstraint1" -p "r_arm_03_RK_jnt";
+	rename -uid "2FA7D826-CE49-3024-485C-0F8A612A9B84";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "r_arm_03_FK_jntW0" -dv 1 -min 0 -at "double";
+	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "r_arm_03_IK_jntW1" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -s 2 ".tg";
+	setAttr -k on ".w0";
+	setAttr -k on ".w1";
+createNode joint -n "r_finger_01_knuckle_01_FK_jnt" -p "r_arm_03_RK_jnt";
+	rename -uid "4281A06B-9A46-7880-4606-D29004D5BA44";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 5;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jo" -type "double3" 49.872874440354991 56.928257934474118 36.314926016064433 ;
+	setAttr ".bps" -type "matrix" -0.32661520060831672 0.46520623997044269 -0.82274276965777959 0
+		 -0.55234337543517287 0.61242395430751329 0.56555609430297038 0 0.76696760449478629 0.63915573570368178 0.056926612165292156 0
+		 -0.66643794153002878 1.4204216066811803 0.25865128975198309 1;
+	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
 createNode joint -n "r_finger_01_knuckle_02_FK_jnt" -p "r_finger_01_knuckle_01_FK_jnt";
 	rename -uid "0BA8D6A0-524E-3D54-9616-C1B333894C95";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 6;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 49.491216306676598 -10.608130808251666 8.9381041190933903 ;
+	setAttr ".bps" -type "matrix" -0.26029249000573085 0.66289017044933496 -0.7020145593705801 0
+		 0.30887169514959151 0.74603802443736167 0.5899368966499885 0 0.91479292497375408 -0.063276283197205019 -0.39893610566444437 0
+		 -0.65866994153002845 1.4093616066811803 0.27821728975198351 1;
 	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
 createNode joint -n "r_finger_01_knuckle_03_FK_jnt" -p "r_finger_01_knuckle_02_FK_jnt";
 	rename -uid "E596C141-154F-82AE-A717-4DA432BC32FF";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 7;
 	setAttr ".t" -type "double3" -0.023806208781016691 1.2132229316730303e-06 5.2370944692015087e-08 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
+	setAttr ".bps" -type "matrix" -0.26029249000573085 0.66289017044933496 -0.7020145593705801 0
+		 0.30887169514959145 0.74603802443736156 0.58993689664998838 0 0.91479292497375431 -0.063276283197205033 -0.39893610566444448 0
+		 -0.65247294153002811 1.3935816066811801 0.29493028975198349 1;
 	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
 createNode scaleConstraint -n "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1" -p
 		 "r_finger_01_knuckle_03_FK_jnt";
 	rename -uid "18E191A4-9545-2D99-F42C-C09360C1CC9B";
@@ -30334,7 +31080,7 @@ createNode parentConstraint -n "r_finger_01_knuckle_02_FK_jnt_parentConstraint1"
 		-2.9720814817002505e-06 ;
 	setAttr ".tg[0].tor" -type "double3" 7.3152757673660895e-14 -3.9756933518293949e-14 
 		4.7708320221952742e-14 ;
-	setAttr ".lr" -type "double3" -7.0866733996359034e-14 5.4069429584879776e-14 -3.7769086842379305e-14 ;
+	setAttr ".lr" -type "double3" -7.9116297701405008e-14 3.9756933518293917e-14 -7.0767341662563268e-14 ;
 	setAttr ".rst" -type "double3" -0.023780112923522667 1.6582661108710539e-06 2.568008458991855e-06 ;
 	setAttr ".rsrr" -type "double3" -7.2655796004682239e-14 3.975693351829393e-14 -5.2081582908965107e-14 ;
 	setAttr -k on ".w0";
@@ -30375,7 +31121,7 @@ createNode parentConstraint -n "r_finger_01_knuckle_01_FK_jnt_parentConstraint1"
 		-1.7080561782178982e-06 ;
 	setAttr ".tg[0].tor" -type "double3" 2.862499213317166e-14 -3.1805546814635187e-14 
 		9.541664044390555e-15 ;
-	setAttr ".lr" -type "double3" -4.2937488199757481e-14 2.1071174764695801e-14 1.5902773407317509e-15 ;
+	setAttr ".lr" -type "double3" -9.9789903130917811e-14 3.4787316828507192e-14 -1.5902773407317609e-14 ;
 	setAttr ".rst" -type "double3" -0.064969312651463884 -0.025075186298273655 0.07498052866380199 ;
 	setAttr ".rsrr" -type "double3" -2.1866313435061684e-14 1.5902773407317584e-14 -1.1131941385122315e-14 ;
 	setAttr -k on ".w0";
@@ -30396,26 +31142,47 @@ createNode scaleConstraint -n "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1" -
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -k on ".w0";
-createNode joint -n "r_finger_02_knuckle_01_FK_jnt" -p "r_arm_03_FK_jnt";
+createNode joint -n "r_finger_02_knuckle_01_FK_jnt" -p "r_arm_03_RK_jnt";
 	rename -uid "375D1FC9-9E43-66D5-59B4-109C50AAFFA5";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 5;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" 8.2646471261622985 6.582860877373701 45.258507597788267 ;
+	setAttr ".jo" -type "double3" 8.264647126162302 6.5828608773737116 45.258507597788274 ;
+	setAttr ".bps" -type "matrix" -0.29714202362876346 0.948049467510932 -0.1136170099326792 0
+		 -0.86278744316521516 -0.21561674597063066 0.45728245841434734 0 0.40902866123321457 0.2339051645630684 0.88203397229386238 0
+		 -0.70337294153002849 1.3272916066811811 0.22972428975198311 1;
 	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
 createNode joint -n "r_finger_02_knuckle_02_FK_jnt" -p "r_finger_02_knuckle_01_FK_jnt";
 	rename -uid "FF679A65-0F4F-427F-8F45-7985C8CC2346";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 6;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -0.0033656715239698118 -0.066905855642854895 5.759625479869583 ;
+	setAttr ".bps" -type "matrix" -0.38174927514509621 0.92189764874926028 -0.066122735551247799 0
+		 -0.82863611141225457 -0.30968362301447139 0.46632418819980903 0 0.409426044347173 0.23281060729102951 0.88213918138976866 0
+		 -0.69502950200166147 1.3006714666153159 0.23291458680527038 1;
 	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
 createNode joint -n "r_finger_02_knuckle_03_FK_jnt" -p "r_finger_02_knuckle_02_FK_jnt";
 	rename -uid "A6CB6E61-0644-D67A-E179-62ACAA179F05";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 7;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
+	setAttr ".bps" -type "matrix" -0.38174927514509638 0.92189764874926072 -0.066122735551247827 0
+		 -0.82863611141225457 -0.30968362301447139 0.46632418819980903 0 0.409426044347173 0.23281060729102951 0.88213918138976866 0
+		 -0.68587022036537737 1.2785524456911428 0.2345010646243707 1;
 	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
 createNode parentConstraint -n "r_finger_02_knuckle_03_FK_jnt_parentConstraint1" 
 		-p "r_finger_02_knuckle_03_FK_jnt";
 	rename -uid "95C62130-D948-F229-E4EE-888FFDB14F7D";
@@ -30473,7 +31240,7 @@ createNode parentConstraint -n "r_finger_02_knuckle_02_FK_jnt_parentConstraint1"
 		3.6687520563183362e-07 ;
 	setAttr ".tg[0].tor" -type "double3" -6.7478076616010649e-16 -1.5952469574215451e-14 
 		-5.3542076635125158e-14 ;
-	setAttr ".lr" -type "double3" 7.0599617099283061e-15 1.9077696885802511e-14 7.7920054599445545e-14 ;
+	setAttr ".lr" -type "double3" -1.1988035510198815e-14 3.7374832385910998e-14 1.0973727075030917e-13 ;
 	setAttr ".rst" -type "double3" -0.028078868131984569 5.5511151231257827e-17 6.8040278522474296e-08 ;
 	setAttr ".rsrr" -type "double3" 6.7439251485622442e-16 1.5935599503966231e-14 5.4864661086990878e-14 ;
 	setAttr -k on ".w0";
@@ -30514,7 +31281,7 @@ createNode parentConstraint -n "r_finger_02_knuckle_01_FK_jnt_parentConstraint1"
 		3.0424674563045428e-07 ;
 	setAttr ".tg[0].tor" -type "double3" 1.1131941385122309e-14 -2.7034714792439888e-14 
 		-5.4069429584879776e-14 ;
-	setAttr ".lr" -type "double3" -1.5902773407317527e-15 2.1468744099878737e-14 3.0513446475290613e-14 ;
+	setAttr ".lr" -type "double3" -3.1805546814635142e-14 3.4588532160915748e-14 5.3423379415207489e-14 ;
 	setAttr ".rst" -type "double3" -0.15485906043772402 -0.048600554656407891 0.027646051371487429 ;
 	setAttr ".rsrr" -type "double3" -1.1131941385122298e-14 2.584200678689108e-14 5.5162745256632867e-14 ;
 	setAttr -k on ".w0";
@@ -30535,26 +31302,47 @@ createNode scaleConstraint -n "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1" -
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -k on ".w0";
-createNode joint -n "r_finger_03_knuckle_01_FK_jnt" -p "r_arm_03_FK_jnt";
+createNode joint -n "r_finger_03_knuckle_01_FK_jnt" -p "r_arm_03_RK_jnt";
 	rename -uid "7EA7D014-744A-6DF7-99C9-688FA1960E2B";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 5;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" -11.483431641290629 -0.76115887952812444 40.747313894950508 ;
+	setAttr ".jo" -type "double3" -11.483431641290625 -0.76115887952811345 40.747313894950523 ;
+	setAttr ".bps" -type "matrix" -0.18622627073772027 0.98233628182752786 -0.018308617981439991 0
+		 -0.97466148380987261 -0.18235695410080743 0.1295412415743192 0 0.12391435778254739 0.041968687093418111 0.99140499355157341 0
+		 -0.7118169415300285 1.3244916066811816 0.19781628975198312 1;
 	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
 createNode joint -n "r_finger_03_knuckle_02_FK_jnt" -p "r_finger_03_knuckle_01_FK_jnt";
 	rename -uid "77A73F58-2C4E-E3E0-B777-FD8791E8C8EE";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 6;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 21.628826297135305 -4.7780762567207304 11.863850057601157 ;
+	setAttr ".bps" -type "matrix" -0.37097443970612037 0.92414755797725323 0.091264758638868751 0
+		 -0.79383003832026311 -0.36658150448071508 0.48523383108879264 0 0.48188363257655997 0.10756064176703657 0.86960845959401956 0
+		 -0.70547494153002865 1.2910316066811811 0.19844028975198313 1;
 	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
 createNode joint -n "r_finger_03_knuckle_03_FK_jnt" -p "r_finger_03_knuckle_02_FK_jnt";
 	rename -uid "4C8F6B3E-384D-C274-D6F6-C2A6DE348AEF";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 7;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
+	setAttr ".bps" -type "matrix" -0.37097443970612032 0.92414755797725301 0.091264758638868737 0
+		 -0.79383003832026333 -0.36658150448071514 0.48523383108879276 0 0.48188363257656019 0.10756064176703661 0.86960845959401989 0
+		 -0.69831668079132292 1.2732003417220874 0.19667996414346248 1;
 	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
 createNode parentConstraint -n "r_finger_03_knuckle_03_FK_jnt_parentConstraint1" 
 		-p "r_finger_03_knuckle_03_FK_jnt";
 	rename -uid "AB49980E-6C4A-4ED0-D301-2AB7E6BA934B";
@@ -30612,7 +31400,7 @@ createNode parentConstraint -n "r_finger_03_knuckle_02_FK_jnt_parentConstraint1"
 		-1.5086518776082081e-06 ;
 	setAttr ".tg[0].tor" -type "double3" 1.2722218725854067e-14 -1.5107634736951704e-14 
 		-1.3914926731402885e-14 ;
-	setAttr ".lr" -type "double3" -1.3914926731402846e-15 1.6697912077683464e-14 2.6637145457256954e-14 ;
+	setAttr ".lr" -type "double3" -1.6350038909398382e-14 2.6637145457256957e-14 4.0154502853476895e-14 ;
 	setAttr ".rst" -type "double3" -0.034061443576588024 1.1942886331550717e-06 2.2930288737232907e-07 ;
 	setAttr ".rsrr" -type "double3" -7.8519943698630538e-15 1.5902773407317584e-14 1.5405811738338909e-14 ;
 	setAttr -k on ".w0";
@@ -30653,7 +31441,7 @@ createNode parentConstraint -n "r_finger_03_knuckle_01_FK_jnt_parentConstraint1"
 		-3.2238693925545903e-07 ;
 	setAttr ".tg[0].tor" -type "double3" 1.2722218725854067e-14 -8.8459177078204053e-15 
 		5.1435532739292814e-15 ;
-	setAttr ".lr" -type "double3" -2.9817700138720468e-15 2.3854160110976376e-15 2.484808344893372e-16 ;
+	setAttr ".lr" -type "double3" -3.2600685485001035e-14 6.3611093629270367e-15 1.3716142063811411e-14 ;
 	setAttr ".rst" -type "double3" -0.15366131804223604 -0.050227658298065414 -0.0054172144516788229 ;
 	setAttr ".rsrr" -type "double3" -1.3517357396219947e-14 7.9513867036587919e-15 8.448348372637458e-16 ;
 	setAttr -k on ".w0";
@@ -30674,26 +31462,47 @@ createNode scaleConstraint -n "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1" -
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -k on ".w0";
-createNode joint -n "r_finger_04_knuckle_01_FK_jnt" -p "r_arm_03_FK_jnt";
+createNode joint -n "r_finger_04_knuckle_01_FK_jnt" -p "r_arm_03_RK_jnt";
 	rename -uid "9F4E4B35-634D-94FE-C223-3584CBF1F90D";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 5;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" -12.099823229215128 -10.554871076106762 42.287664239119401 ;
+	setAttr ".jo" -type "double3" -12.09982322921512 -10.554871076106746 42.287664239119415 ;
+	setAttr ".bps" -type "matrix" -0.15437115065213233 0.97634144150784907 0.15141643715499775 0
+		 -0.97723901751232833 -0.17345470115277906 0.12213668285794343 0 0.14551099785884988 -0.12911567001095181 0.98089535285867613 0
+		 -0.71250494153002841 1.3251516066811808 0.16223228975198301 1;
 	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
 createNode joint -n "r_finger_04_knuckle_02_FK_jnt" -p "r_finger_04_knuckle_01_FK_jnt";
 	rename -uid "5896771F-4D42-5056-200C-EAA88E84A38C";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 6;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -23.205767156972989 6.9920285819393184 15.851437006940287 ;
+	setAttr ".bps" -type "matrix" -0.43005158302606877 0.90092107795085397 0.058282477989910195 0
+		 -0.86225059317258412 -0.39074566353191337 -0.32224484635837691 0 -0.26754354881084463 -0.18883600751678045 0.94486052502727791 0
+		 -0.70800817762599788 1.2967112087594539 0.15782159535604737 1;
 	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
 createNode joint -n "r_finger_04_knuckle_03_FK_jnt" -p "r_finger_04_knuckle_02_FK_jnt";
 	rename -uid "C2709D2F-6E4F-631A-25D6-59A6693183A0";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 7;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
+	setAttr ".bps" -type "matrix" -0.43005158302606894 0.90092107795085441 0.058282477989910222 0
+		 -0.8622505931725839 -0.39074566353191326 -0.32224484635837686 0 -0.26754354881084458 -0.1888360075167804 0.94486052502727769 0
+		 -0.69691017762599805 1.2734612087594528 0.1563175953560472 1;
 	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
 createNode parentConstraint -n "r_finger_04_knuckle_03_FK_jnt_parentConstraint1" 
 		-p "r_finger_04_knuckle_03_FK_jnt";
 	rename -uid "FBD39CF3-DB43-2F2C-BC69-3FAF4E207A2F";
@@ -30792,7 +31601,7 @@ createNode parentConstraint -n "r_finger_04_knuckle_01_FK_jnt_parentConstraint1"
 		1.127297507425018e-07 ;
 	setAttr ".tg[0].tor" -type "double3" 6.3611093629270335e-15 -3.1805546814635168e-15 
 		-4.5322904210855115e-14 ;
-	setAttr ".lr" -type "double3" -6.3611093629270367e-15 -7.1562480332929104e-15 3.8763010180336611e-14 ;
+	setAttr ".lr" -type "double3" -2.8624992133171654e-14 -1.073437204993935e-14 7.9315082368996452e-14 ;
 	setAttr ".rst" -type "double3" -0.14505082696587634 -0.057345759957091458 -0.039215469912511444 ;
 	setAttr ".rsrr" -type "double3" -5.5659706925611512e-15 6.7586786981099759e-15 4.6714396883995411e-14 ;
 	setAttr -k on ".w0";
@@ -30813,26 +31622,47 @@ createNode scaleConstraint -n "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1" -
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -k on ".w0";
-createNode joint -n "r_finger_05_knuckle_01_FK_jnt" -p "r_arm_03_FK_jnt";
+createNode joint -n "r_finger_05_knuckle_01_FK_jnt" -p "r_arm_03_RK_jnt";
 	rename -uid "E599A417-E94D-12FF-03E4-2ABF9619ABFC";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 5;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" -32.34975835547101 -18.230789434353877 44.170394915887073 ;
+	setAttr ".jo" -type "double3" -32.349758355470996 -18.230789434353852 44.170394915887087 ;
+	setAttr ".bps" -type "matrix" -0.13537769807407712 0.94894899772061359 0.2849011733728164 0
+		 -0.9752392218918543 -0.076872295077718589 -0.20736226834517585 0 -0.17487520964372422 -0.30591902519217062 0.93585907650539835 0
+		 -0.70803794153002819 1.3419116066811818 0.12723228975198303 1;
 	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
 createNode joint -n "r_finger_05_knuckle_02_FK_jnt" -p "r_finger_05_knuckle_01_FK_jnt";
 	rename -uid "F5EAA56F-CB40-66BA-F9E8-8C9D744638D8";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 6;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -29.4213152714613 5.8118981101598983 10.179356547374161 ;
+	setAttr ".bps" -type "matrix" -0.28632166666292713 0.94667325056526752 0.14774863743383537 0
+		 -0.71458935325477158 -0.10826440420032288 -0.69111567410823382 0 -0.63826480352146375 -0.30346099493566009 0.70748107051593134 0
+		 -0.70490294153002808 1.3199316066811813 0.12063328975198315 1;
 	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
 createNode joint -n "r_finger_05_knuckle_03_FK_jnt" -p "r_finger_05_knuckle_02_FK_jnt";
 	rename -uid "53000E1D-964D-1060-B721-F7B804BA30D3";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".uoc" 1;
+	setAttr ".oc" 7;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
+	setAttr ".bps" -type "matrix" -0.28632166666292713 0.94667325056526752 0.14774863743383537 0
+		 -0.71458935325477169 -0.10826440420032291 -0.69111567410823393 0 -0.63826480352146375 -0.30346099493566009 0.70748107051593134 0
+		 -0.7000575125394557 1.3039110307102797 0.11813293572888942 1;
 	setAttr ".radi" 0.02;
+	setAttr ".liw" yes;
 createNode parentConstraint -n "r_finger_05_knuckle_03_FK_jnt_parentConstraint1" 
 		-p "r_finger_05_knuckle_03_FK_jnt";
 	rename -uid "D3CE8235-374B-C317-07B2-619341FEE4B4";
@@ -30890,7 +31720,7 @@ createNode parentConstraint -n "r_finger_05_knuckle_02_FK_jnt_parentConstraint1"
 		2.9208469725650055e-06 ;
 	setAttr ".tg[0].tor" -type "double3" 2.2263882770244617e-14 2.0673605429512854e-14 
 		-2.4251729446159311e-14 ;
-	setAttr ".lr" -type "double3" -1.4014319065198617e-14 -1.1529510720305244e-14 9.8398410457777553e-15 ;
+	setAttr ".lr" -type "double3" -7.0071595325993079e-14 -2.5842006786891062e-14 1.0038625713369239e-14 ;
 	setAttr ".rst" -type "double3" -0.023162370896448792 6.616939868253624e-07 1.3234563173147862e-07 ;
 	setAttr ".rsrr" -type "double3" -2.4649298781342251e-14 -2.1468744099878731e-14 
 		2.0474820761921391e-14 ;
@@ -30931,7 +31761,7 @@ createNode parentConstraint -n "r_finger_05_knuckle_01_FK_jnt_parentConstraint1"
 	setAttr ".tg[0].tot" -type "double3" -6.1524393180079073e-07 2.6741833650811841e-06 
 		1.317033390568767e-06 ;
 	setAttr ".tg[0].tor" -type "double3" 0 3.180554681463516e-15 -3.6576378836830435e-14 ;
-	setAttr ".lr" -type "double3" -9.6554200269847228e-31 -5.5659706925611543e-15 1.9878466759146981e-14 ;
+	setAttr ".lr" -type "double3" -3.1805546814635168e-14 -9.541664044390544e-15 2.3059021440610501e-14 ;
 	setAttr ".rst" -type "double3" -0.12043190312539154 -0.060373014407262948 -0.069391553297045175 ;
 	setAttr ".rsrr" -type "double3" -2.8138652650069761e-30 -7.9513867036587919e-15 
 		4.0552072188659847e-14 ;
@@ -30953,487 +31783,6 @@ createNode scaleConstraint -n "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1" -
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -k on ".w0";
-createNode parentConstraint -n "r_arm_03_FK_jnt_parentConstraint1" -p "r_arm_03_FK_jnt";
-	rename -uid "91D4D02B-3649-9D37-0472-5D888B53397A";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle7W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" -3.0556299758233152e-06 1.2480101523326681e-06 
-		-9.3278419539821744e-07 ;
-	setAttr ".tg[0].tor" -type "double3" -1.5902773407317588e-15 -1.7759692733777701e-15 
-		8.1712534321677576e-16 ;
-	setAttr ".lr" -type "double3" -1.2921003393445531e-14 5.565970692561152e-15 -1.5902773407317584e-15 ;
-	setAttr ".rst" -type "double3" -0.45916277908159941 -0.080309796969518149 -0.03368502850551347 ;
-	setAttr ".rsrr" -type "double3" -1.2821611059649796e-14 4.7708320221952728e-15 -2.3854160110976372e-15 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "r_arm_03_FK_jnt_scaleConstraint1" -p "r_arm_03_FK_jnt";
-	rename -uid "FB75A956-F444-9D7A-E7EE-89AA41329C60";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle7W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
-createNode parentConstraint -n "r_arm_02_FK_jnt_parentConstraint1" -p "r_arm_02_FK_jnt";
-	rename -uid "34A50D0A-CE45-8059-AAFD-CD87C1B76E26";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle14W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" -3.9188678528923049e-06 -1.3364614848132561e-07 
-		7.6886356747962736e-07 ;
-	setAttr ".rst" -type "double3" -0.45812534385327552 -5.5511151231257827e-17 4.4408920985006262e-16 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "r_arm_02_FK_jnt_scaleConstraint1" -p "r_arm_02_FK_jnt";
-	rename -uid "2CF2E4A1-E144-0065-79DA-008423847263";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle14W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
-createNode parentConstraint -n "r_arm_01_FK_jnt_parentConstraint1" -p "r_arm_01_FK_jnt";
-	rename -uid "110EDB87-B343-7E8F-E819-01B0B4386083";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle9W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" 2.1519530499780615e-06 -1.3364614859234791e-07 
-		7.6886356770167197e-07 ;
-	setAttr ".tg[0].tor" -type "double3" -5.9635400277440949e-16 -9.5416640443905503e-15 
-		5.3671860249696843e-15 ;
-	setAttr ".lr" -type "double3" 3.9756933518293955e-16 6.3611093629270335e-15 -7.9513867036587919e-16 ;
-	setAttr ".rst" -type "double3" 0.1340096082383373 0.021114431827732205 -0.2752930000000009 ;
-	setAttr ".rsrr" -type "double3" 1.7890620083232284e-15 9.5416640443905503e-15 -4.7708320221952752e-15 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "r_arm_01_FK_jnt_scaleConstraint1" -p "r_arm_01_FK_jnt";
-	rename -uid "271BD587-894E-20DE-DA10-8B83BA86E144";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle9W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
-createNode joint -n "l_arm_01_IK_jnt" -p "Spine_02_FK_jnt";
-	rename -uid "89F8333E-7441-FA73-E2B1-36AA39FF2562";
-	setAttr ".ove" yes;
-	setAttr ".ovc" 13;
-	setAttr ".r" -type "double3" -21.823428247486394 -2.0160889935912087 -0.42283002059093333 ;
-	setAttr ".s" -type "double3" 1.0000000000000002 0.99999999999999967 0.99999999999999989 ;
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jo" -type "double3" 1.2078259809045402 208.41015720883942 6.2225707985535728 ;
-	setAttr ".radi" 0.07;
-createNode joint -n "l_arm_02_IK_jnt" -p "l_arm_01_IK_jnt";
-	rename -uid "231E1B7F-FE46-9407-63E1-CF88E208668D";
-	setAttr ".t" -type "double3" 0.45811927303237376 -5.5511151231257827e-17 4.4408920985006262e-16 ;
-	setAttr ".r" -type "double3" -3.5274581182877381e-20 -1.4660402400506937e-05 3.4951815134717183e-05 ;
-	setAttr ".s" -type "double3" 1.0000000000000004 1 1 ;
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "none";
-	setAttr ".radi" 0.07;
-createNode joint -n "l_arm_03_IK_jnt" -p "l_arm_02_IK_jnt";
-	rename -uid "1CE350CF-484D-BAB4-07CB-7D93BC6917AA";
-	setAttr ".t" -type "double3" 0.45916358095321574 0.080309940453535483 0.033685690979754712 ;
-	setAttr ".s" -type "double3" 1.0000000000000002 1.0000000000000004 1.0000000000000002 ;
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" 103.50522420365505 -7.9513867036587919e-16 11.208631905137839 ;
-	setAttr ".radi" 0.03;
-createNode orientConstraint -n "l_arm_03_IK_jnt_orientConstraint1" -p "l_arm_03_IK_jnt";
-	rename -uid "70A986E9-E64A-2880-030C-4AA31C0F1349";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle23W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -164.89752611749643 1.4170114305035613 -60.109344293604757 ;
-	setAttr ".o" -type "double3" 171.1347505943759 -12.356234915381977 -59.335640611058508 ;
-	setAttr ".rsrr" -type "double3" 4.3732626870123352e-15 -3.1805546814635176e-15 1.2722218725854067e-14 ;
-	setAttr -k on ".w0";
-createNode ikEffector -n "effector1" -p "l_arm_02_IK_jnt";
-	rename -uid "A6C3C8C6-394B-00A7-E76A-7591EADDB5EC";
-	setAttr ".v" no;
-	setAttr ".hd" yes;
-createNode pointConstraint -n "l_arm_01_IK_jnt_pointConstraint1" -p "l_arm_01_IK_jnt";
-	rename -uid "7F78472E-D74C-BBD9-5565-FD850AC52E58";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle23W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".rst" -type "double3" 0.13400728255213989 0.021114022809643918 0.27529335021972595 ;
-	setAttr -k on ".w0";
-createNode joint -n "r_arm_01_IK_jnt" -p "Spine_02_FK_jnt";
-	rename -uid "44770A5A-4140-AFC9-F939-1F9192F56765";
-	setAttr ".ove" yes;
-	setAttr ".ovc" 13;
-	setAttr ".r" -type "double3" -21.787348518347343 -2.0126267659997281 -0.42275196416035499 ;
-	setAttr ".s" -type "double3" 1 1.0000000000000002 1.0000000000000002 ;
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jo" -type "double3" -178.79217401909537 -28.41015720883934 6.2225707985535559 ;
-	setAttr ".radi" 0.07;
-createNode joint -n "r_arm_02_IK_jnt" -p "r_arm_01_IK_jnt";
-	rename -uid "27FFA256-DF48-A1BB-75A6-6CA69F878E8B";
-	setAttr ".t" -type "double3" -0.45812534385327575 -8.3266726846886741e-17 0 ;
-	setAttr ".r" -type "double3" -3.830133409115271e-08 2.4804498437103665e-05 -5.8610836155367211e-05 ;
-	setAttr ".s" -type "double3" 1 1.0000000000000002 1.0000000000000004 ;
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "none";
-	setAttr ".radi" 0.07;
-createNode joint -n "r_arm_03_IK_jnt" -p "r_arm_02_IK_jnt";
-	rename -uid "157966FB-A346-D017-BE2F-3FAC024D30CB";
-	setAttr ".t" -type "double3" -0.45916277908159975 -0.080309796969518066 -0.033685028505513914 ;
-	setAttr ".s" -type "double3" 1 1.0000000000000004 1.0000000000000002 ;
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" 103.50522420365498 0 11.208631905137842 ;
-	setAttr ".radi" 0.03;
-createNode orientConstraint -n "r_arm_03_IK_jnt_orientConstraint1" -p "r_arm_03_IK_jnt";
-	rename -uid "12185320-A140-5F10-86C8-ECA18DEA08CC";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle23W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 15.086365067463648 1.3847203325167219 -60.113186538324356 ;
-	setAttr ".o" -type "double3" -8.8285492627778819 12.358967127165666 59.338814142041677 ;
-	setAttr ".rsrr" -type "double3" -1.9878466759146988e-15 -3.975693351829396e-15 1.8685758753598161e-14 ;
-	setAttr -k on ".w0";
-createNode ikEffector -n "effector2" -p "r_arm_02_IK_jnt";
-	rename -uid "25EAB7A5-BE4B-5B68-7A12-D78B6E1DF991";
-	setAttr ".v" no;
-	setAttr ".hd" yes;
-createNode pointConstraint -n "r_arm_01_IK_jnt_pointConstraint1" -p "r_arm_01_IK_jnt";
-	rename -uid "CCB1C240-3544-A1F9-097F-C98C48F251FA";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle23W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".rst" -type "double3" 0.13400963142401023 0.021114433689227163 -0.2752929925918583 ;
-	setAttr -k on ".w0";
-createNode joint -n "l_arm_01_RK_jnt" -p "Spine_02_FK_jnt";
-	rename -uid "ABF08018-3449-9E80-B028-8699AC40AFAD";
-	setAttr ".ove" yes;
-	setAttr ".ovc" 14;
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jo" -type "double3" 1.2078259809045402 208.41015720883942 6.2225707985535728 ;
-	setAttr ".radi" 0.08;
-createNode joint -n "l_arm_02_RK_jnt" -p "l_arm_01_RK_jnt";
-	rename -uid "E72B9873-EE4D-EBB6-BAF1-3AA45700CB46";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "none";
-	setAttr ".radi" 0.08;
-createNode joint -n "l_arm_03_RK_jnt" -p "l_arm_02_RK_jnt";
-	rename -uid "B579A51F-A34C-A2C5-EC46-6CA5A3AAFBE7";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" 103.50522420365505 -7.9513867036587919e-16 11.208631905137839 ;
-	setAttr ".radi" 0.04;
-createNode parentConstraint -n "l_arm_03_RK_jnt_parentConstraint1" -p "l_arm_03_RK_jnt";
-	rename -uid "969BE937-634C-6DDB-23F5-338290689B52";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "l_arm_03_FK_jntW0" -dv 1 -min 0 -at "double";
-	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "l_arm_03_IK_jntW1" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -s 2 ".tg";
-	setAttr ".tg[0].tot" -type "double3" 1.1102230246251565e-16 -4.4408920985006262e-16 
-		2.3592239273284576e-16 ;
-	setAttr ".tg[0].tor" -type "double3" 6.3611093629270304e-15 1.1317633317768328e-14 
-		-2.4074026839485363e-15 ;
-	setAttr ".tg[1].tot" -type "double3" -7.0786031702851915e-08 -2.0435821102005036e-07 
-		2.4008176635614831e-07 ;
-	setAttr ".tg[1].tor" -type "double3" 21.805323207008744 0.90299332052941284 2.3155936093073577 ;
-	setAttr ".lr" -type "double3" -6.3611093629270351e-15 1.272221872585407e-14 -3.9756933518293975e-15 ;
-	setAttr ".rst" -type "double3" 0.45916358095321608 0.080309940453535539 0.033685690979754712 ;
-	setAttr ".rsrr" -type "double3" 6.3611093629270335e-15 7.1562480332929135e-15 -7.951386703658788e-16 ;
-	setAttr -k on ".w0";
-	setAttr -k on ".w1";
-createNode scaleConstraint -n "l_arm_03_RK_jnt_scaleConstraint1" -p "l_arm_03_RK_jnt";
-	rename -uid "2D447046-1540-96E7-35EA-5496FE8CDAF0";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "l_arm_03_FK_jntW0" -dv 1 -min 0 -at "double";
-	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "l_arm_03_IK_jntW1" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -s 2 ".tg";
-	setAttr -k on ".w0";
-	setAttr -k on ".w1";
-createNode parentConstraint -n "l_arm_02_RK_jnt_parentConstraint1" -p "l_arm_02_RK_jnt";
-	rename -uid "102FBF4A-6045-0418-0214-CB81DB8D8577";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "l_arm_02_FK_jntW0" -dv 1 -min 0 -at "double";
-	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "l_arm_02_IK_jntW1" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -s 2 ".tg";
-	setAttr ".tg[0].tot" -type "double3" 8.8817841970012523e-16 -1.3877787807814457e-16 
-		2.2204460492503131e-16 ;
-	setAttr ".tg[1].tot" -type "double3" -0.00029613533415107085 0.0091296961286243539 
-		-0.013704508292164075 ;
-	setAttr ".tg[1].tor" -type "double3" 21.847960286614054 1.71425243626172 1.1423767848193487 ;
-	setAttr ".lr" -type "double3" 9.540111039174992e-15 3.7272125173400585e-16 3.975693351829396e-16 ;
-	setAttr ".rst" -type "double3" 0.45811927303237376 -1.1102230246251565e-16 4.4408920985006262e-16 ;
-	setAttr ".rsrr" -type "double3" 4.770055519587496e-15 1.8636062586700292e-16 1.987846675914698e-16 ;
-	setAttr -k on ".w0";
-	setAttr -k on ".w1";
-createNode scaleConstraint -n "l_arm_02_RK_jnt_scaleConstraint1" -p "l_arm_02_RK_jnt";
-	rename -uid "05250E2E-2A49-5FF9-6EC0-CBA47361ECDC";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "l_arm_02_FK_jntW0" -dv 1 -min 0 -at "double";
-	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "l_arm_02_IK_jntW1" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -s 2 ".tg";
-	setAttr -k on ".w0";
-	setAttr -k on ".w1";
-createNode parentConstraint -n "l_arm_01_RK_jnt_parentConstraint1" -p "l_arm_01_RK_jnt";
-	rename -uid "9E651208-6145-EB08-CDC2-63A08D55035F";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "l_arm_01_FK_jntW0" -dv 1 -min 0 -at "double";
-	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "l_arm_01_IK_jntW1" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -s 2 ".tg";
-	setAttr ".tg[0].tot" -type "double3" 4.4408920985006262e-16 8.3266726846886741e-17 
-		2.2204460492503131e-16 ;
-	setAttr ".tg[0].tor" -type "double3" 3.975693351829395e-16 -1.2722218725854067e-14 
-		6.9574633657014429e-16 ;
-	setAttr ".tg[1].tot" -type "double3" -8.8841172418696601e-08 1.926067716429003e-08 
-		-3.9859931577623797e-08 ;
-	setAttr ".tg[1].tor" -type "double3" 21.847959994199986 1.7142377787732141 1.142411727886987 ;
-	setAttr ".lr" -type "double3" 3.180554681463516e-15 -6.2120208622334295e-15 -1.7241821476758425e-31 ;
-	setAttr ".rst" -type "double3" 0.13400738060694195 0.02111403823033231 0.2752933502197264 ;
-	setAttr ".rsrr" -type "double3" 1.1927080055488188e-15 -3.1308585145656493e-15 -3.2587042591073436e-32 ;
-	setAttr -k on ".w0";
-	setAttr -k on ".w1";
-createNode scaleConstraint -n "l_arm_01_RK_jnt_scaleConstraint1" -p "l_arm_01_RK_jnt";
-	rename -uid "17B5E486-854E-5599-C9B4-EB99AAD1BB5F";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "l_arm_01_FK_jntW0" -dv 1 -min 0 -at "double";
-	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "l_arm_01_IK_jntW1" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -s 2 ".tg";
-	setAttr -k on ".w0";
-	setAttr -k on ".w1";
-createNode joint -n "r_arm_01_RK_jnt" -p "Spine_02_FK_jnt";
-	rename -uid "AD87282B-8548-BA52-3EE6-D9BED69350CE";
-	setAttr ".ove" yes;
-	setAttr ".ovc" 14;
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jo" -type "double3" -178.79217401909537 -28.41015720883934 6.2225707985535577 ;
-	setAttr ".radi" 0.08;
-createNode joint -n "r_arm_02_RK_jnt" -p "r_arm_01_RK_jnt";
-	rename -uid "7C35661C-1946-81F9-FE88-4C9A4A749A23";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "none";
-	setAttr ".radi" 0.08;
-createNode joint -n "r_arm_03_RK_jnt" -p "r_arm_02_RK_jnt";
-	rename -uid "C7F32BC4-444C-DD0B-A922-7A9710867354";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "xzy";
-	setAttr ".jo" -type "double3" 103.50522420365498 0 11.208631905137842 ;
-	setAttr ".radi" 0.04;
-createNode parentConstraint -n "r_arm_03_RK_jnt_parentConstraint1" -p "r_arm_03_RK_jnt";
-	rename -uid "F2C8E9D0-F540-A333-EFDA-32A9440AD8F8";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "r_arm_03_FK_jntW0" -dv 1 -min 0 -at "double";
-	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "r_arm_03_IK_jntW1" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -s 2 ".tg";
-	setAttr ".tg[0].tot" -type "double3" 6.6613381477509392e-16 -2.2204460492503131e-16 
-		8.3266726846886741e-17 ;
-	setAttr ".tg[0].tor" -type "double3" 3.1805546814635176e-15 1.5902773407317584e-15 
-		7.9513867036587919e-16 ;
-	setAttr ".tg[1].tot" -type "double3" -2.2376591690687064e-09 -2.6986702517106664e-07 
-		4.4170623658690289e-07 ;
-	setAttr ".tg[1].tor" -type "double3" 21.769237387273016 0.90222629923398268 2.3115418326208985 ;
-	setAttr ".lr" -type "double3" -6.1623246953355635e-15 3.1805546814635168e-15 -2.3854160110976376e-15 ;
-	setAttr ".rst" -type "double3" -0.45916277908159975 -0.080309796969517983 -0.033685028505514136 ;
-	setAttr ".rsrr" -type "double3" 1.9182720422576832e-14 1.590277340731758e-15 7.9513867036587939e-16 ;
-	setAttr -k on ".w0";
-	setAttr -k on ".w1";
-createNode scaleConstraint -n "r_arm_03_RK_jnt_scaleConstraint1" -p "r_arm_03_RK_jnt";
-	rename -uid "2FA7D826-CE49-3024-485C-0F8A612A9B84";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "r_arm_03_FK_jntW0" -dv 1 -min 0 -at "double";
-	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "r_arm_03_IK_jntW1" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -s 2 ".tg";
-	setAttr -k on ".w0";
-	setAttr -k on ".w1";
 createNode parentConstraint -n "r_arm_02_RK_jnt_parentConstraint1" -p "r_arm_02_RK_jnt";
 	rename -uid "FE4A54ED-DE4F-0783-C3D0-3FA0540A19E4";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "r_arm_02_FK_jntW0" -dv 1 -min 0 -at "double";
@@ -31456,7 +31805,7 @@ createNode parentConstraint -n "r_arm_02_RK_jnt_parentConstraint1" -p "r_arm_02_
 	setAttr ".tg[1].tot" -type "double3" 0.00029505411937402748 -0.0091103172686938239 
 		0.013684935471204085 ;
 	setAttr ".tg[1].tor" -type "double3" 21.811804583129813 1.7117467064047129 1.1400310516276131 ;
-	setAttr ".lr" -type "double3" -1.5530052155583541e-18 -1.6896696745274934e-15 -2.4848083448933725e-16 ;
+	setAttr ".lr" -type "double3" -1.1052738119129805e-13 4.8354370391624803e-13 -2.3003361733684889e-12 ;
 	setAttr ".rst" -type "double3" -0.45812534385327552 -1.3877787807814457e-16 0 ;
 	setAttr ".rsrr" -type "double3" 3.1758956658168416e-15 -6.2120208622334314e-16 1.7393658414253605e-16 ;
 	setAttr -k on ".w0";
@@ -31504,9 +31853,9 @@ createNode parentConstraint -n "r_arm_01_RK_jnt_parentConstraint1" -p "r_arm_01_
 	setAttr ".tg[1].tot" -type "double3" -2.4113361529742861e-08 5.0004733687103453e-10 
 		-3.7705312205815744e-09 ;
 	setAttr ".tg[1].tor" -type "double3" 21.811805076860015 1.7117715059932177 1.1399724555398627 ;
-	setAttr ".lr" -type "double3" 2.5842006786891072e-15 -9.5416640443905487e-15 7.951386703658788e-16 ;
+	setAttr ".lr" -type "double3" -2.0415185361643917e-13 4.1983321795318438e-13 8.9055531080977737e-14 ;
 	setAttr ".rst" -type "double3" 0.13400960823833774 0.021114431827732205 -0.27529300000000079 ;
-	setAttr ".rsrr" -type "double3" 1.9878466759146967e-16 -6.3611093629270335e-15 2.3854160110976376e-15 ;
+	setAttr ".rsrr" -type "double3" 1.987846675914697e-16 -6.3611093629270335e-15 2.3854160110976376e-15 ;
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
 createNode scaleConstraint -n "r_arm_01_RK_jnt_scaleConstraint1" -p "r_arm_01_RK_jnt";
@@ -31545,7 +31894,7 @@ createNode parentConstraint -n "Spine_02_FK_jnt_parentConstraint1" -p "Spine_02_
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 0 5.5511151231257827e-17 0 ;
 	setAttr ".tg[0].tor" -type "double3" 0 0 1.5902773407317584e-15 ;
-	setAttr ".lr" -type "double3" 0 0 -3.1805546814635168e-15 ;
+	setAttr ".lr" -type "double3" 0 0 7.8655181727595664 ;
 	setAttr ".rst" -type "double3" 0.4519429506098287 1.5265566588595902e-16 -1.9721522630525295e-31 ;
 	setAttr ".rsrr" -type "double3" 0 0 -3.1805546814635168e-15 ;
 	setAttr -k on ".w0";
@@ -31602,11 +31951,15 @@ createNode scaleConstraint -n "Spine_01_FK_jnt_scaleConstraint1" -p "Spine_01_FK
 	setAttr -k on ".w0";
 createNode joint -n "pelvis_01_jnt" -p "COG_jnt";
 	rename -uid "B0F9D77F-AA42-9F76-C57B-D6B9CE5C686A";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 90 0 270 ;
+	setAttr ".bps" -type "matrix" -2.2204460492503131e-16 -1 0 0 2.2204460492503131e-16 0 1 0
+		 -1 2.2204460492503131e-16 2.2204460492503131e-16 0 -4.9303806576313238e-32 1.7134033540073614 0.068055003881454468 1;
 	setAttr ".radi" 0.07;
+	setAttr ".liw" yes;
 createNode joint -n "l_leg_01_FK_jnt" -p "pelvis_01_jnt";
 	rename -uid "D1B7CF0C-9049-BD09-7315-7BB245BA1EBE";
 	setAttr ".v" no;
@@ -31628,47 +31981,6 @@ createNode joint -n "l_leg_03_FK_jnt" -p "l_leg_02_FK_jnt";
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 180 0 -64.96219270246479 ;
 	setAttr ".radi" 0.1;
-createNode joint -n "l_foot_01_FK_jnt" -p "l_leg_03_FK_jnt";
-	rename -uid "37C99910-3647-B302-5AFE-63B5C83F9E1A";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "none";
-	setAttr ".radi" 0.1;
-createNode parentConstraint -n "l_foot_01_FK_jnt_parentConstraint1" -p "l_foot_01_FK_jnt";
-	rename -uid "6260A34D-1E4B-B3C3-AF1A-5ABCD8EFA60E";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" -5.5511151231257827e-17 2.2204460492503131e-16 
-		-1.1102230246251565e-16 ;
-	setAttr ".rst" -type "double3" 0.22528500664653162 2.4980018054066022e-16 -5.5511151231257827e-17 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "l_foot_01_FK_jnt_scaleConstraint1" -p "l_foot_01_FK_jnt";
-	rename -uid "13A8EA2C-1746-4B49-A310-2D8D906E7DBC";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
 createNode parentConstraint -n "l_leg_03_FK_jnt_parentConstraint1" -p "l_leg_03_FK_jnt";
 	rename -uid "159C7F48-2148-EB3C-D235-6FB86ABDF6AE";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
@@ -31763,7 +32075,7 @@ createNode parentConstraint -n "l_leg_01_FK_jnt_parentConstraint1" -p "l_leg_01_
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 2.2204460492503131e-16 0 5.5511151231257827e-17 ;
-	setAttr ".tg[0].tor" -type "double3" 1.172829538789672e-14 -7.9513867036587919e-15 
+	setAttr ".tg[0].tor" -type "double3" 1.1728295387896722e-14 -7.9513867036587919e-15 
 		-1.3927350773127353e-14 ;
 	setAttr ".lr" -type "double3" -1.1082245218224441e-14 7.249428346226417e-15 1.359190164656675e-14 ;
 	setAttr ".rst" -type "double3" 0.17715313658118292 0.0057223662734032094 -0.14098224043846116 ;
@@ -31807,48 +32119,6 @@ createNode joint -n "r_leg_03_FK_jnt" -p "r_leg_02_FK_jnt";
 	setAttr ".jo" -type "double3" 180 2.2065098102653144e-14 -64.962192702464833 ;
 	setAttr ".pa" -type "double3" 6.4922293500486011e-14 7.2078225055711707e-30 -1.2722218725854064e-14 ;
 	setAttr ".radi" 0.1;
-createNode joint -n "r_foot_01_FK_jnt" -p "r_leg_03_FK_jnt";
-	rename -uid "EF4A8CA3-C446-6AE4-F9B5-538DE334175F";
-	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
-	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".jot" -type "string" "none";
-	setAttr ".jo" -type "double3" 1.2074182697257331e-06 -2.6810071757995135e-22 4.6498717073036881e-22 ;
-	setAttr ".radi" 0.1;
-createNode parentConstraint -n "r_foot_01_FK_jnt_parentConstraint1" -p "r_foot_01_FK_jnt";
-	rename -uid "E39239CA-394E-1965-9C5C-5D8407920FB8";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr ".tg[0].tot" -type "double3" -2.2436442220774566e-07 -2.3119532954751776e-08 
-		-2.5740859960210472e-07 ;
-	setAttr ".rst" -type "double3" -0.22528525111884182 5.5511151231257827e-17 0 ;
-	setAttr -k on ".w0";
-createNode scaleConstraint -n "r_foot_01_FK_jnt_scaleConstraint1" -p "r_foot_01_FK_jnt";
-	rename -uid "1BCB6D6C-C14D-80C8-9F05-858565D570B2";
-	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
-	setAttr -k on ".nds";
-	setAttr -k off ".v";
-	setAttr -k off ".tx";
-	setAttr -k off ".ty";
-	setAttr -k off ".tz";
-	setAttr -k off ".rx";
-	setAttr -k off ".ry";
-	setAttr -k off ".rz";
-	setAttr -k off ".sx";
-	setAttr -k off ".sy";
-	setAttr -k off ".sz";
-	setAttr ".erp" yes;
-	setAttr -k on ".w0";
 createNode parentConstraint -n "r_leg_03_FK_jnt_parentConstraint1" -p "r_leg_03_FK_jnt";
 	rename -uid "3DD76710-1440-7322-5495-D6AB9741939B";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle13W0" -dv 1 -min 0 -at "double";
@@ -31979,7 +32249,7 @@ createNode joint -n "l_leg_01_IK_jnt" -p "pelvis_01_jnt";
 createNode joint -n "l_leg_02_IK_jnt" -p "l_leg_01_IK_jnt";
 	rename -uid "03E01004-DA4B-7C22-781F-A8A670B31B94";
 	setAttr ".t" -type "double3" 0.61266183616522618 3.8857805861880479e-16 0 ;
-	setAttr ".r" -type "double3" 5.2264121812749301e-37 -3.8511847443536201e-21 -3.2011450292279269e-05 ;
+	setAttr ".r" -type "double3" 5.257776985253816e-37 -3.8511847271291326e-21 -3.2011450292340147e-05 ;
 	setAttr ".s" -type "double3" 0.99999999999999989 1 0.99999999999999967 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
@@ -32010,7 +32280,7 @@ createNode orientConstraint -n "l_leg_03_IK_jnt_orientConstraint1" -p "l_leg_03_
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -88.134873738366466 85.589555552112216 -56.160497430975965 ;
+	setAttr ".lr" -type "double3" -88.134873738366466 85.589555552112202 -56.160497430975994 ;
 	setAttr ".o" -type "double3" 89.729232893000102 -58.019785043355753 -85.362209834622348 ;
 	setAttr ".rsrr" -type "double3" 3.1805546814635168e-14 -3.9756933518293967e-15 3.1805546814635156e-15 ;
 	setAttr -k on ".w0";
@@ -32048,7 +32318,7 @@ createNode joint -n "r_leg_01_IK_jnt" -p "pelvis_01_jnt";
 createNode joint -n "r_leg_02_IK_jnt" -p "r_leg_01_IK_jnt";
 	rename -uid "27025F07-B141-846A-602E-04830634F871";
 	setAttr ".t" -type "double3" -0.61266151372606736 -2.7755575615628914e-17 -5.5511151231257827e-17 ;
-	setAttr ".r" -type "double3" -3.4690468805641099e-22 -2.6592557949672625e-21 1.5750426924003881e-06 ;
+	setAttr ".r" -type "double3" -3.4690468805640982e-22 -2.6592557949672535e-21 1.5750426924003832e-06 ;
 	setAttr ".s" -type "double3" 0.99999999999999978 0.99999999999999989 0.99999999999999989 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
@@ -32063,7 +32333,7 @@ createNode joint -n "r_leg_03_IK_jnt" -p "r_leg_02_IK_jnt";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 180 0 -64.962192702464847 ;
-	setAttr ".pa" -type "double3" 9.8597194863071769e-14 -1.9083329443983479e-14 1.5750423120575952e-06 ;
+	setAttr ".pa" -type "double3" 9.8597194863071781e-14 -1.9083329443983479e-14 1.5750423120575952e-06 ;
 	setAttr ".radi" 0.07;
 createNode orientConstraint -n "r_leg_03_IK_jnt_orientConstraint1" -p "r_leg_03_IK_jnt";
 	rename -uid "F52E34A4-2D46-A5E9-BB85-D986CDCE5122";
@@ -32082,7 +32352,7 @@ createNode orientConstraint -n "r_leg_03_IK_jnt_orientConstraint1" -p "r_leg_03_
 	setAttr ".erp" yes;
 	setAttr ".lr" -type "double3" 109.92656550979942 85.24205523460023 -38.155774650634093 ;
 	setAttr ".o" -type "double3" -93.056485428369385 57.982400157874928 82.933479217976284 ;
-	setAttr ".rsrr" -type "double3" 4.1347210859025715e-14 6.3611093629270351e-15 -6.3611093629270304e-15 ;
+	setAttr ".rsrr" -type "double3" 4.1347210859025721e-14 6.3611093629270351e-15 -6.3611093629270304e-15 ;
 	setAttr -k on ".w0";
 createNode ikEffector -n "effector3" -p "r_leg_02_IK_jnt";
 	rename -uid "CE35BF7B-7E4A-3576-CC21-BFACD4A042E3";
@@ -32107,26 +32377,41 @@ createNode pointConstraint -n "r_leg_01_IK_jnt_pointConstraint1" -p "r_leg_01_IK
 	setAttr -k on ".w0";
 createNode joint -n "l_leg_01_RK_jnt" -p "pelvis_01_jnt";
 	rename -uid "0CB8B66A-3442-ACA4-162C-1C99CA413DAD";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
 	setAttr ".ove" yes;
 	setAttr ".ovc" 14;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jo" -type "double3" -1.3959754161932778 4.5489985268964777 2.8465309767753864 ;
+	setAttr ".bps" -type "matrix" 0.079311616304793942 -0.99561989509274595 0.049504464592909768 0
+		 0.024285213542292832 0.051575965722396873 0.99837375173980203 0 -0.99655401053948189 -0.077980409432829051 0.028269414963206452 0
+		 0.14098224043846119 1.5362502174261783 0.073777370154857663 1;
 	setAttr ".radi" 0.08;
+	setAttr ".liw" yes;
 createNode joint -n "l_leg_02_RK_jnt" -p "l_leg_01_RK_jnt";
 	rename -uid "CE598075-1B49-D70A-932A-ECAEEF51D79A";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -180 8.8278125961003172e-32 -9.7818305464966677 ;
+	setAttr ".bps" -type "matrix" 0.07403258521023165 -0.98990800095925924 -0.12083594648916726 0
+		 -0.037406956635944059 0.11832668921900695 -0.99226987972713654 0 0.99655401053948156 0.077980409432829009 -0.02826941496320632 0
+		 0.18957344091298794 0.92627190437602702 0.10410686633072659 1;
 	setAttr ".radi" 0.08;
+	setAttr ".liw" yes;
 createNode joint -n "l_leg_03_RK_jnt" -p "l_leg_02_RK_jnt";
 	rename -uid "54910C77-E94B-E7E9-D76A-0D90D120F7E9";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 180 3.5311250384401278e-31 -64.96219270246479 ;
+	setAttr ".bps" -type "matrix" 0.065223566994665944 -0.52615248882273391 0.84788527809729908 0
+		 -0.051244418097641728 0.84680730644600022 0.5294255333505391 0 -0.99655401053948145 -0.077980409432828898 0.028269414963206382 0
+		 0.24555004025505781 0.17779495469431439 0.012741890441581347 1;
 	setAttr ".radi" 0.08;
+	setAttr ".liw" yes;
 createNode parentConstraint -n "l_leg_03_RK_jnt_parentConstraint1" -p "l_leg_03_RK_jnt";
 	rename -uid "3FB907C8-8045-61AD-1488-9D9AE54F1EFA";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "l_leg_03_FK_jntW0" -dv 1 -min 0 -at "double";
@@ -32150,8 +32435,8 @@ createNode parentConstraint -n "l_leg_03_RK_jnt_parentConstraint1" -p "l_leg_03_
 		-9.5416640443905535e-15 ;
 	setAttr ".tg[1].tot" -type "double3" -3.7405723941896785e-07 -1.9243797436119259e-07 
 		1.211135070011693e-08 ;
-	setAttr ".tg[1].tor" -type "double3" -0.72601899586951124 1.2874396511778101 -0.0081573037428098825 ;
-	setAttr ".lr" -type "double3" 9.8881401484718922e-16 1.5540861639742595e-16 -6.3611093629270335e-15 ;
+	setAttr ".tg[1].tor" -type "double3" -0.72601899586951124 1.2874396511778101 -0.0081573037428098842 ;
+	setAttr ".lr" -type "double3" 2.2658286994560451e-15 1.0508955591101235e-15 -4.4527765540489235e-14 ;
 	setAttr ".rst" -type "double3" 0.75610758672160383 1.0603497246908233e-16 0 ;
 	setAttr ".rsrr" -type "double3" 4.9440700742359412e-16 7.770430819871391e-17 -1.9083328088781101e-14 ;
 	setAttr -k on ".w0";
@@ -32175,6 +32460,53 @@ createNode scaleConstraint -n "l_leg_03_RK_jnt_scaleConstraint1" -p "l_leg_03_RK
 	setAttr -s 2 ".tg";
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
+createNode joint -n "l_foot_01_FK_jnt" -p "l_leg_03_RK_jnt";
+	rename -uid "37C99910-3647-B302-5AFE-63B5C83F9E1A";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "none";
+	setAttr ".jo" -type "double3" 3.3793393490549872e-15 4.5720473546038059e-15 -2.2263882770244624e-14 ;
+	setAttr ".bps" -type "matrix" 0.065223566994665944 -0.52615248882273391 0.84788527809729908 0
+		 -0.051244418097641742 0.84680730644600044 0.52942553335053921 0 -0.99655401053948078 -0.077980409432828843 0.028269414963206365 0
+		 0.26024393197896184 0.059260687752795721 0.20375773095322791 1;
+	setAttr ".radi" 0.1;
+	setAttr ".liw" yes;
+createNode parentConstraint -n "l_foot_01_FK_jnt_parentConstraint1" -p "l_foot_01_FK_jnt";
+	rename -uid "6260A34D-1E4B-B3C3-AF1A-5ABCD8EFA60E";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" -5.5511151231257827e-17 2.2204460492503131e-16 
+		-1.1102230246251565e-16 ;
+	setAttr ".rst" -type "double3" 0.22528500664653162 2.4980018054066022e-16 -5.5511151231257827e-17 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "l_foot_01_FK_jnt_scaleConstraint1" -p "l_foot_01_FK_jnt";
+	rename -uid "13A8EA2C-1746-4B49-A310-2D8D906E7DBC";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
 createNode parentConstraint -n "l_leg_02_RK_jnt_parentConstraint1" -p "l_leg_02_RK_jnt";
 	rename -uid "75DF0585-EC4F-81F5-EB66-4AAA89D795A3";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "l_leg_02_FK_jntW0" -dv 1 -min 0 -at "double";
@@ -32199,7 +32531,7 @@ createNode parentConstraint -n "l_leg_02_RK_jnt_parentConstraint1" -p "l_leg_02_
 	setAttr ".tg[1].tot" -type "double3" 1.4813445470274189e-06 1.9141157172359625e-05 
 		0.0014884409624893458 ;
 	setAttr ".tg[1].tor" -type "double3" -1.473701705418462 0.11279100449999956 -0.0014186147145272654 ;
-	setAttr ".lr" -type "double3" 3.6874253363003002e-16 4.1373081728405788e-17 -3.1805546814635168e-15 ;
+	setAttr ".lr" -type "double3" -9.5171865614959451e-17 -7.1697401001928613e-16 -3.1805546814635168e-15 ;
 	setAttr ".rst" -type "double3" 0.61266183616522585 4.163336342344337e-16 1.1102230246251565e-16 ;
 	setAttr ".rsrr" -type "double3" 1.8437126681501501e-16 2.0686540864203106e-17 3.3283461518163414e-35 ;
 	setAttr -k on ".w0";
@@ -32247,7 +32579,7 @@ createNode parentConstraint -n "l_leg_01_RK_jnt_parentConstraint1" -p "l_leg_01_
 	setAttr ".tg[1].tot" -type "double3" 1.615601830096125e-08 -8.0451026396310965e-10 
 		1.2469805188430882e-09 ;
 	setAttr ".tg[1].tor" -type "double3" -1.4714427580397036 0.13919838891673861 -0.0017875122907075112 ;
-	setAttr ".lr" -type "double3" -3.7272125173400595e-16 8.137747329525797e-16 -1.2424041724466869e-17 ;
+	setAttr ".lr" -type "double3" -3.478731682850722e-16 1.6089134033184591e-15 -4.8842847402129772e-33 ;
 	setAttr ".rst" -type "double3" 0.17715313658118315 0.0057223662734032094 -0.14098224043846119 ;
 	setAttr ".rsrr" -type "double3" -1.1678599220998854e-15 3.1991907440502179e-15 1.192708005548819e-15 ;
 	setAttr -k on ".w0";
@@ -32273,27 +32605,42 @@ createNode scaleConstraint -n "l_leg_01_RK_jnt_scaleConstraint1" -p "l_leg_01_RK
 	setAttr -k on ".w1";
 createNode joint -n "r_leg_01_RK_jnt" -p "pelvis_01_jnt";
 	rename -uid "35F00F87-1448-429E-D5EB-1F8AD6267E70";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
 	setAttr ".ove" yes;
 	setAttr ".ovc" 14;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jo" -type "double3" -1.3959754161933071 4.5489985268964945 -177.15346902322463 ;
+	setAttr ".bps" -type "matrix" 0.079311616304794608 0.99561989509274529 -0.049504464592909449 0
+		 0.024285213542292867 -0.051575965722396561 -0.99837375173980136 0 -0.99655401053948178 0.077980409432829786 -0.028269414963206507 0
+		 -0.140982 1.5362500000000001 0.073777400000000007 1;
 	setAttr ".radi" 0.08;
+	setAttr ".liw" yes;
 createNode joint -n "r_leg_02_RK_jnt" -p "r_leg_01_RK_jnt";
 	rename -uid "687CDC45-CE4A-C601-6518-2DB3E3BF01FB";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -180 8.8278125961003194e-32 -9.7818305464967032 ;
+	setAttr ".bps" -type "matrix" 0.07403258521023226 0.98990800095925802 0.12083594648916809 0
+		 -0.037406956635944247 -0.11832668921900771 0.99226987972713576 0 0.99655401053948178 -0.077980409432829773 0.028269414963206386 0
+		 -0.18957317490135644 0.9262720079766904 0.10410688021369049 1;
 	setAttr ".radi" 0.08;
+	setAttr ".liw" yes;
 createNode joint -n "r_leg_03_RK_jnt" -p "r_leg_02_RK_jnt";
 	rename -uid "5BE5C1A7-164B-83C8-C870-BD8356CCC3D8";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 180 0 -64.962192702464847 ;
-	setAttr ".pa" -type "double3" 1.4124498494115824e-30 9.6443550701205177e-23 -1.9719439025073803e-13 ;
+	setAttr ".pa" -type "double3" 1.4124498494115826e-30 9.6443550701205177e-23 -1.9719439025073803e-13 ;
+	setAttr ".bps" -type "matrix" 0.065223566994666374 0.52615248882273347 -0.8478852780972993 0
+		 -0.051244418097642325 -0.84680730644600044 -0.52942553335053943 0 -0.99655401053948167 0.077980409432829662 -0.028269414963206448 0
+		 -0.24554978123723112 0.17779496477909296 0.012741892909261157 1;
 	setAttr ".radi" 0.1;
+	setAttr ".liw" yes;
 createNode parentConstraint -n "r_leg_03_RK_jnt_parentConstraint1" -p "r_leg_03_RK_jnt";
 	rename -uid "D473C010-D347-CAD8-B990-F18D213D43E7";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "r_leg_03_FK_jntW0" -dv 1 -min 0 -at "double";
@@ -32313,14 +32660,14 @@ createNode parentConstraint -n "r_leg_03_RK_jnt_parentConstraint1" -p "r_leg_03_
 	setAttr -s 2 ".tg";
 	setAttr ".tg[0].tot" -type "double3" 2.0816681711721685e-16 -6.6613381477509392e-16 
 		1.1102230246251565e-16 ;
-	setAttr ".tg[0].tor" -type "double3" 2.8249000307520998e-30 -3.5311250384401247e-31 
+	setAttr ".tg[0].tor" -type "double3" 2.8249000307521001e-30 -3.5311250384401251e-31 
 		0 ;
 	setAttr ".tg[1].tot" -type "double3" -4.1496573108257273e-08 -2.8738796786775822e-08 
 		-2.4847859325660693e-09 ;
-	setAttr ".tg[1].tor" -type "double3" 0 -1.928870985775102e-22 3.6894434304976771e-13 ;
+	setAttr ".tg[1].tor" -type "double3" 0 -1.9288709857751024e-22 3.6894434304976771e-13 ;
 	setAttr ".lr" -type "double3" 2.8248993776016156e-30 1.9288710069618536e-22 -3.8802767113854903e-13 ;
 	setAttr ".rst" -type "double3" -0.75610768119087379 5.2041704279304213e-18 -2.2204460492503131e-16 ;
-	setAttr ".rsrr" -type "double3" 1.4124498494115824e-30 9.6443550701205177e-23 -1.9719439025073803e-13 ;
+	setAttr ".rsrr" -type "double3" 1.4124498494115826e-30 9.6443550701205177e-23 -1.9719439025073803e-13 ;
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
 createNode scaleConstraint -n "r_leg_03_RK_jnt_scaleConstraint1" -p "r_leg_03_RK_jnt";
@@ -32342,6 +32689,53 @@ createNode scaleConstraint -n "r_leg_03_RK_jnt_scaleConstraint1" -p "r_leg_03_RK
 	setAttr -s 2 ".tg";
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
+createNode joint -n "r_foot_01_FK_jnt" -p "r_leg_03_RK_jnt";
+	rename -uid "EF4A8CA3-C446-6AE4-F9B5-538DE334175F";
+	addAttr -ci true -sn "liw" -ln "lockInfluenceWeights" -min 0 -max 1 -at "bool";
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "none";
+	setAttr ".jo" -type "double3" 1.0933156717530838e-15 1.9878466759146975e-16 -1.2722218725854064e-14 ;
+	setAttr ".bps" -type "matrix" 0.06522356699466629 0.5261524888227328 -0.8478852780972983 0
+		 -0.051244418097642304 -0.84680730644600011 -0.52942553335053921 0 -0.99655401053948134 0.077980409432829634 -0.028269414963206438 0
+		 -0.26024368890649097 0.059260569207859048 0.20375794070538011 1;
+	setAttr ".radi" 0.1;
+	setAttr ".liw" yes;
+createNode parentConstraint -n "r_foot_01_FK_jnt_parentConstraint1" -p "r_foot_01_FK_jnt";
+	rename -uid "E39239CA-394E-1965-9C5C-5D8407920FB8";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" -2.2436442220774566e-07 -2.3119532954751776e-08 
+		-2.5740859960210472e-07 ;
+	setAttr ".rst" -type "double3" -0.22528525111884182 5.5511151231257827e-17 0 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "r_foot_01_FK_jnt_scaleConstraint1" -p "r_foot_01_FK_jnt";
+	rename -uid "1BCB6D6C-C14D-80C8-9F05-858565D570B2";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "nurbsCircle1W0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
 createNode parentConstraint -n "r_leg_02_RK_jnt_parentConstraint1" -p "r_leg_02_RK_jnt";
 	rename -uid "3F221760-A14F-1382-57DD-2BAF53EF2092";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "r_leg_02_FK_jntW0" -dv 1 -min 0 -at "double";
@@ -32362,7 +32756,7 @@ createNode parentConstraint -n "r_leg_02_RK_jnt_parentConstraint1" -p "r_leg_02_
 	setAttr ".tg[0].tot" -type "double3" 4.4408920985006262e-16 -5.8113236445223038e-17 
 		0 ;
 	setAttr ".tg[0].tor" -type "double3" -1.4124500153760501e-30 -8.8278125961003172e-32 
-		-1.5902773407317574e-15 ;
+		-1.5902773407317576e-15 ;
 	setAttr ".tg[1].tot" -type "double3" 8.4761536678357174e-09 2.8974652430927179e-08 
 		2.4847859880772205e-09 ;
 	setAttr ".tg[1].tor" -type "double3" -1.4124500153760501e-30 -2.6483437788300947e-31 
@@ -32635,6 +33029,7 @@ createNode nurbsCurve -n "nurbsCircleShape23" -p "|Eli|Controls|Transform_ctrl_g
 		;
 createNode ikHandle -n "l_leg_IK_handle" -p "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|legs_IK_ctrl_grp|l_leg_IK_ctrl_grp|l_leg_Ik_handle_ctrl_grp|nurbsCircle23";
 	rename -uid "A20C0353-1841-4C25-00F5-A795FFD8EC04";
+	setAttr ".v" no;
 	setAttr ".t" -type "double3" -2.7540877078902071e-09 5.9592708545608275e-09 -1.0772115144330741e-10 ;
 	setAttr ".roc" yes;
 createNode poleVectorConstraint -n "l_leg_IK_handle_poleVectorConstraint1" -p "l_leg_IK_handle";
@@ -32746,6 +33141,7 @@ createNode nurbsCurve -n "nurbsCircleShape23" -p "|Eli|Controls|Transform_ctrl_g
 		;
 createNode ikHandle -n "r_leg_IK_handle" -p "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|legs_IK_ctrl_grp|r_leg_IK_ctrl_grp|r_leg_Ik_handle_ctrl_grp|nurbsCircle23";
 	rename -uid "ADBF0F82-5A49-E77C-3BE9-B1B58109F6DF";
+	setAttr ".v" no;
 	setAttr ".t" -type "double3" -0.24555003455697144 -0.17779494656257511 2.1733367050469354e-09 ;
 	setAttr ".roc" yes;
 createNode poleVectorConstraint -n "r_leg_IK_handle_poleVectorConstraint1" -p "r_leg_IK_handle";
@@ -33005,7 +33401,7 @@ createNode parentConstraint -n "l_foot_01_FK_ctrl_grp_parentConstraint1" -p "l_f
 		-1.1102230246251565e-16 ;
 	setAttr ".tg[0].tor" -type "double3" 7.3152757673660883e-14 2.3854160110976372e-15 
 		1.9754226341902304e-14 ;
-	setAttr ".lr" -type "double3" 2.9436489098836409 3.7396898274914538 58.178462811651052 ;
+	setAttr ".lr" -type "double3" 2.94364890988364 3.739689827491453 58.178462811651052 ;
 	setAttr ".rst" -type "double3" 1.654142666254566 0.13570272707177325 -0.26024393197896206 ;
 	setAttr ".rsrr" -type "double3" 2.9436489098836409 3.7396898274914538 58.178462811651052 ;
 	setAttr -k on ".w0";
@@ -33116,21 +33512,9 @@ createNode nurbsCurve -n "nurbsCircleShape1" -p "|Eli|Controls|Transform_ctrl_gr
 		;
 createNode transform -n "spine_02_ctrl_grp" -p "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1";
 	rename -uid "049E7345-6142-A9F1-1B17-C681BCDEAEE1";
-	setAttr -av ".v" yes;
-	setAttr ".t" -type "double3" 0.45194295060982892 9.7144514654701197e-17 -1.9721522630525295e-31 ;
-	setAttr -av ".tx";
-	setAttr -av ".ty";
-	setAttr -av ".tz";
-	setAttr ".r" -type "double3" 0 0 -7.8655181727595682 ;
-	setAttr -av ".rx";
-	setAttr -av ".ry";
-	setAttr -av ".rz";
-	setAttr ".s" -type "double3" 1.0000000000000002 1.0000000000000004 1.0000000000000002 ;
-	setAttr -av ".sx";
-	setAttr -av ".sy";
-	setAttr -av ".sz";
 createNode transform -n "nurbsCircle1" -p "spine_02_ctrl_grp";
 	rename -uid "DDE81F40-2344-7272-43A6-3BBE6156826F";
+	setAttr ".t" -type "double3" 0.47214472500052818 -0.0073210435034500275 -4.2300635169853557e-16 ;
 createNode nurbsCurve -n "nurbsCircleShape1" -p "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1";
 	rename -uid "567EDE68-E04E-EEA0-D099-A59EB9C97EB9";
 	setAttr -k off ".v";
@@ -33254,6 +33638,7 @@ createNode nurbsCurve -n "nurbsCircleShape23" -p "|Eli|Controls|Transform_ctrl_g
 		;
 createNode ikHandle -n "l_arm_IK_handle" -p "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|arms_IK_ctrl_grp|l_arm_IK_ctrl_grp|l_arm_handle_IK_ctrl_grp|nurbsCircle23";
 	rename -uid "298D9716-CB4E-0E82-79A4-E8A4F377BE7A";
+	setAttr ".v" no;
 	setAttr ".t" -type "double3" -8.8817841970012523e-16 2.4024218170382028e-09 4.4686476741162551e-15 ;
 	setAttr ".roc" yes;
 createNode poleVectorConstraint -n "l_arm_IK_handle_poleVectorConstraint1" -p "l_arm_IK_handle";
@@ -33298,7 +33683,7 @@ createNode nurbsCurve -n "nurbsCircleShape23" -p "|Eli|Controls|Transform_ctrl_g
 		-0.11312715766564452 8.0403852470983681e-17 0.18094393323934202
 		0.0049483528490587292 7.6576668434749957e-17 0.02145733866282417
 		0.18094393323934191 8.0403852470983681e-17 0.11312715766564441
-		0.021457338662823802 8.964349207695691e-17 -0.004948352849058678
+		0.021457338662823802 8.9643492076956897e-17 -0.004948352849058678
 		0.11312715766564455 9.8883131682930114e-17 -0.18094393323934199
 		-0.004948352849059116 1.0271031571916391e-16 -0.021457338662823705
 		-0.18094393323934199 9.8883131682930114e-17 -0.11312715766564435
@@ -33363,6 +33748,7 @@ createNode nurbsCurve -n "nurbsCircleShape23" -p "|Eli|Controls|Transform_ctrl_g
 		;
 createNode ikHandle -n "r_arm_IK_handle" -p "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|arms_IK_ctrl_grp|r_arm_IK_ctrl_grp|r_arm_handle_IK_ctrl_grp|nurbsCircle23";
 	rename -uid "F9999BE7-BB43-88B0-E271-E6BAE94D3496";
+	setAttr ".v" no;
 	setAttr ".t" -type "double3" -5.9214102510196653e-09 -2.5098118250355128e-08 1.5230235406171744e-09 ;
 	setAttr ".roc" yes;
 createNode poleVectorConstraint -n "r_arm_IK_handle_poleVectorConstraint1" -p "r_arm_IK_handle";
@@ -33410,7 +33796,7 @@ createNode nurbsCurve -n "nurbsCircleShape23" -p "|Eli|Controls|Transform_ctrl_g
 		-0.11312715766564452 8.0403852470983681e-17 0.18094393323934202
 		0.0049483528490587292 7.6576668434749957e-17 0.02145733866282417
 		0.18094393323934191 8.0403852470983681e-17 0.11312715766564441
-		0.021457338662823802 8.964349207695691e-17 -0.004948352849058678
+		0.021457338662823802 8.9643492076956897e-17 -0.004948352849058678
 		0.11312715766564455 9.8883131682930114e-17 -0.18094393323934199
 		-0.004948352849059116 1.0271031571916391e-16 -0.021457338662823705
 		-0.18094393323934199 9.8883131682930114e-17 -0.11312715766564435
@@ -33735,7 +34121,7 @@ createNode nurbsCurve -n "nurbsCircleShape1" -p "|Eli|Controls|Transform_ctrl_gr
 createNode transform -n "l_finger_04_knuckle_01_FK_ctrl_grp" -p "l_hand_ctrl_grp";
 	rename -uid "12556D2D-774B-6C66-0611-DDB96085D9FD";
 	setAttr ".t" -type "double3" -0.38994369426367625 0.086897101193844681 0.71250206514156478 ;
-	setAttr ".r" -type "double3" -81.530876602428265 8.8803268843444307 -170.11252254180209 ;
+	setAttr ".r" -type "double3" -81.530876602428279 8.8803268843444307 -170.11252254180209 ;
 	setAttr ".s" -type "double3" 1.0000000000000016 1.0000000000000013 1.000000000000002 ;
 createNode transform -n "nurbsCircle1" -p "l_finger_04_knuckle_01_FK_ctrl_grp";
 	rename -uid "550955CE-E94F-AD88-8BCA-1D94B0ABD59C";
@@ -33985,10 +34371,10 @@ createNode parentConstraint -n "l_hand_ctrl_grp_parentConstraint1" -p "l_hand_ct
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" -0.53883201927813984 0.47084576662046018 -0.12986599668862553 ;
-	setAttr ".tg[0].tor" -type "double3" -71.711358445835245 4.1732511662382619 -149.4394767124102 ;
-	setAttr ".lr" -type "double3" -4.5610557696734131e-15 3.2151960217805523e-15 7.8655181727595744 ;
+	setAttr ".tg[0].tor" -type "double3" -71.711358445835245 4.1732511662382628 -149.4394767124102 ;
+	setAttr ".lr" -type "double3" 3.669335078381463e-16 2.8524117057527339e-14 7.8655181727595611 ;
 	setAttr ".rst" -type "double3" 6.6613381477509392e-16 5.5511151231257827e-17 -5.9164567891575885e-31 ;
-	setAttr ".rsrr" -type "double3" -1.0237410380960695e-14 1.283248209615871e-14 1.3914926731402876e-15 ;
+	setAttr ".rsrr" -type "double3" -1.0237410380960695e-14 1.283248209615871e-14 1.3914926731402878e-15 ;
 	setAttr -k on ".w0";
 createNode scaleConstraint -n "l_hand_ctrl_grp_scaleConstraint1" -p "l_hand_ctrl_grp";
 	rename -uid "D0A141FF-6A47-5674-15F5-4E9F3A9C1161";
@@ -34455,7 +34841,7 @@ createNode parentConstraint -n "r_hand_ctrl_grp_parentConstraint1" -p "r_hand_ct
 		-5.5511151231257827e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 1.5902773407317584e-14 -3.1805546814635168e-15 
 		-2.5444437451708134e-14 ;
-	setAttr ".lr" -type "double3" -69.321730825683048 -27.587400798639333 -6.4435067947626345 ;
+	setAttr ".lr" -type "double3" -69.321730825683076 -27.58740079863934 -6.4435067947626354 ;
 	setAttr ".rst" -type "double3" -0.23344080877007634 0.10574055418692742 -0.68060994153002841 ;
 	setAttr ".rsrr" -type "double3" -69.321730825683048 -27.587400798639312 -14.309024967522197 ;
 	setAttr -k on ".w0";
@@ -34476,20 +34862,20 @@ createNode scaleConstraint -n "r_hand_ctrl_grp_scaleConstraint1" -p "r_hand_ctrl
 	setAttr ".erp" yes;
 	setAttr -k on ".w0";
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "9F9057C1-EE4A-0452-923E-DAB35384AE66";
+	rename -uid "FCBA2202-4243-A78F-0BEF-96BE248FB935";
 	setAttr -s 6 ".lnk";
 	setAttr -s 6 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "7008D360-3A4D-4BF9-6E2B-F691525A85B2";
+	rename -uid "A10FCC75-9D42-17F7-F5C7-0F8A3154FD8A";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "AAE5F9B4-934F-1F12-984B-EDA88D4E9561";
+	rename -uid "AD6D4777-B245-6871-8695-54A946E37E6C";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "3CD8A984-C748-AA72-1038-A999D9F25DA5";
+	rename -uid "F0735BAD-D74F-0595-0E4A-349104AC9B50";
 createNode displayLayer -n "defaultLayer";
 	rename -uid "B6BA10BC-8B49-9C0E-B712-D09DA32851F9";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "F63727C2-1B43-CDCA-508E-07AFF924DC44";
+	rename -uid "B770026E-E648-505B-C04F-67A0C5369932";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "BCD271E7-9D43-049A-85B1-A0B63A2A334B";
 	setAttr ".g" yes;
@@ -34512,19 +34898,19 @@ createNode script -n "uiConfigurationScriptNode";
 	rename -uid "718E9C21-AC41-89BA-CFBD-FB884C623EA8";
 	setAttr ".b" -type "string" (
 		"// Maya Mel UI Configuration File.\n//\n//  This script is machine generated.  Edit at your own risk.\n//\n//\n\nglobal string $gMainPane;\nif (`paneLayout -exists $gMainPane`) {\n\n\tglobal int $gUseScenePanelConfig;\n\tint    $useSceneConfig = $gUseScenePanelConfig;\n\tint    $nodeEditorPanelVisible = stringArrayContains(\"nodeEditorPanel1\", `getPanel -vis`);\n\tint    $nodeEditorWorkspaceControlOpen = (`workspaceControl -exists nodeEditorPanel1Window` && `workspaceControl -q -visible nodeEditorPanel1Window`);\n\tint    $menusOkayInPanels = `optionVar -q allowMenusInPanels`;\n\tint    $nVisPanes = `paneLayout -q -nvp $gMainPane`;\n\tint    $nPanes = 0;\n\tstring $editorName;\n\tstring $panelName;\n\tstring $itemFilterName;\n\tstring $panelConfig;\n\n\t//\n\t//  get current state of the UI\n\t//\n\tsceneUIReplacement -update $gMainPane;\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Top View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Top View\")) -mbv $menusOkayInPanels  $panelName;\n"
-		+ "\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|top\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 16384\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n"
+		+ "\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|top\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 16384\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n"
 		+ "            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n"
 		+ "            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n"
-		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Side View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Side View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|side\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n"
+		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Side View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Side View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|side\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n"
 		+ "            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 16384\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n"
 		+ "            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n"
 		+ "            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Front View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Front View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|front\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n"
-		+ "            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 16384\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n"
+		+ "            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 16384\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n"
 		+ "            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n"
 		+ "            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n"
-		+ "            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 16384\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n"
+		+ "            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 16384\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n"
 		+ "            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n"
-		+ "            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1548\n            -height 1372\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n"
+		+ "            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1034\n            -height 1362\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n"
 		+ "\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"ToggledOutliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"ToggledOutliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 1\n            -showReferenceMembers 1\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n"
 		+ "            -ignoreDagHierarchy 0\n            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -isSet 0\n            -isSetMember 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n"
 		+ "            -longNames 0\n            -niceNames 1\n            -selectCommand \"print(\\\"\\\")\" \n            -showNamespace 1\n            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            -renderFilterIndex 0\n            -selectionOrder \"chronological\" \n            -expandAttribute 0\n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"Outliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"Outliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 0\n            -showReferenceMembers 0\n            -showAttributes 0\n"
@@ -34546,15 +34932,15 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"UV Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"renderWindowPanel\" (localizedPanelLabel(\"Render View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Render View\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"shapePanel\" (localizedPanelLabel(\"Shape Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tshapePanel -edit -l (localizedPanelLabel(\"Shape Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"posePanel\" (localizedPanelLabel(\"Pose Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n"
 		+ "\t\tposePanel -edit -l (localizedPanelLabel(\"Pose Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynRelEdPanel\" (localizedPanelLabel(\"Dynamic Relationships\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Dynamic Relationships\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"relationshipPanel\" (localizedPanelLabel(\"Relationship Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Relationship Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"referenceEditorPanel\" (localizedPanelLabel(\"Reference Editor\")) `;\n\tif (\"\" != $panelName) {\n"
 		+ "\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Reference Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynPaintScriptedPanelType\" (localizedPanelLabel(\"Paint Effects\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Paint Effects\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"scriptEditorPanel\" (localizedPanelLabel(\"Script Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Script Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"profilerPanel\" (localizedPanelLabel(\"Profiler Tool\")) `;\n"
-		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Profiler Tool\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"contentBrowserPanel\" (localizedPanelLabel(\"Content Browser\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Content Browser\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"vacantCell.xP:/\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"single\\\" -ps 1 100 100 $gMainPane;\"\n\t\t\t\t-removeAllPanels\n\t\t\t\t-ap false\n"
-		+ "\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n\t\t\t\t\t\"modelPanel\"\n"
-		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 16384\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1548\\n    -height 1372\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 16384\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1548\\n    -height 1372\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Profiler Tool\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"contentBrowserPanel\" (localizedPanelLabel(\"Content Browser\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Content Browser\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"componentEditorPanel\" (localizedPanelLabel(\"Component Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Component Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n"
+		+ "        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"vacantCell.xP:/\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"single\\\" -ps 1 100 100 $gMainPane;\"\n\t\t\t\t-removeAllPanels\n\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n\t\t\t\t\t\"modelPanel\"\n"
+		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 1\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 16384\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1034\\n    -height 1362\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 1\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 16384\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1034\\n    -height 1362\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t$configName;\n\n            setNamedPanelLayout (localizedPanelLabel(\"Current Layout\"));\n        }\n\n        panelHistory -e -clear mainPanelHistory;\n        sceneUIReplacement -clear;\n\t}\n\n\ngrid -spacing 5 -size 12 -divisions 5 -displayAxes yes -displayGridLines yes -displayDivisionLines yes -displayPerspectiveLabels no -displayOrthographicLabels no -displayAxesBold yes -perspectiveLabelPosition axis -orthographicLabelPosition edge;\nviewManip -drawCompass 0 -compassAngle 0 -frontParameters \"\" -homeParameters \"\" -selectionLockParameters \"\";\n}\n");
 	setAttr ".st" 3;
 createNode script -n "sceneConfigurationScriptNode";
 	rename -uid "84D86C0B-F548-AE62-6A07-B8A686B1AACD";
-	setAttr ".b" -type "string" "playbackOptions -min 0 -max 24 -ast 0 -aet 48 ";
+	setAttr ".b" -type "string" "playbackOptions -min 0 -max 86 -ast 0 -aet 100 ";
 	setAttr ".st" 6;
 createNode polyPlanarProj -n "polyPlanarProj2";
 	rename -uid "CC69D04E-324A-3A79-DF08-EA82775B7A4B";
@@ -38279,13 +38665,6 @@ createNode groupParts -n "groupParts6";
 	rename -uid "09D99621-9A49-DCDE-3DD0-27B547EAABD0";
 	setAttr ".ihi" 0;
 	setAttr ".ic" -type "componentList" 1 "f[3541:5200]";
-createNode groupId -n "groupId21";
-	rename -uid "6CD3F3C2-F54C-2F1D-8ACC-B1A5C032A2D2";
-	setAttr ".ihi" 0;
-createNode groupParts -n "groupParts7";
-	rename -uid "A3CED63D-D242-60E9-E437-23AED959FE05";
-	setAttr ".ihi" 0;
-	setAttr ".ic" -type "componentList" 1 "f[0:930]";
 createNode objectSet -n "HoodUpShapeHiddenFacesSet";
 	rename -uid "692CB0BD-1542-7AF5-6437-2184BB388967";
 	setAttr ".ihi" 0;
@@ -38411,13 +38790,10069 @@ createNode nodeGraphEditorInfo -n "MayaNodeEditorSavedTabsInfo";
 	setAttr ".tgi[0].ni[13].x" -546.90472412109375;
 	setAttr ".tgi[0].ni[13].y" -169.99998474121094;
 	setAttr ".tgi[0].ni[13].nvs" 18304;
+createNode skinCluster -n "skinCluster1";
+	rename -uid "256FA245-4843-BA0C-4711-FAAE46D1ABBF";
+	setAttr -s 954 ".wl";
+	setAttr ".wl[0:499].w"
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1;
+	setAttr ".wl[500:953].w"
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1;
+	setAttr -s 48 ".pm";
+	setAttr ".pm[0]" -type "matrix" 8.4082961374925607e-16 -4.2843385361912713e-16 1 -0
+		 0.99982498789680929 0.01870811527509654 -8.7867639658029534e-16 0 -0.01870811527509654 0.99982498789680929 5.1612906923197561e-16 -0
+		 -1.7118303068251015 -0.10009764089159928 1.4704019191778672e-15 1;
+	setAttr ".pm[1]" -type "matrix" 7.3287157259924977e-16 -5.9451599167773495e-16 0.99999999999999967 -0
+		 0.98170378003752723 -0.19041451693615821 -8.7867639658029495e-16 0 0.19041451693615824 0.98170378003752756 5.1612906923197541e-16 -0
+		 -2.4606658927331688 0.47104663472473313 1.0705296046060858e-15 1;
+	setAttr ".pm[2]" -type "matrix" 0.47578014282448433 -0.018540316066463509 -0.87936881476094475 -0
+		 -0.87857700674976824 0.037338091270717674 -0.47613896096714975 0 0.041661719894055475 0.9991306839550147 0.0014756270037074512 -0
+		 1.8880784423486967 -0.14039513650475535 1.3375577250928126 1;
+	setAttr ".pm[3]" -type "matrix" 0.47578014282448411 -0.018540316066463513 -0.87936881476094508 -0
+		 -0.8785770067497678 0.037338091270717674 -0.47613896096714992 0 0.041661719894055448 0.99913068395501492 0.0014756270037074512 -0
+		 1.4299591693163223 -0.14039513650475516 1.337557725092813 1;
+	setAttr ".pm[4]" -type "matrix" 0.46310114992701251 -0.82920789109764637 0.31297220048699481 -0
+		 -0.85456106718566804 -0.51140932503579517 -0.090475879199504811 0 0.23508021479224842 -0.22555437394966532 -0.94544302684265635 -0
+		 0.90937739451175503 1.3624463232020563 0.08949780705004208 1;
+	setAttr ".pm[5]" -type "matrix" -0.32661520060831573 -0.55234337543517154 0.76696760449478452 0
+		 -0.46520623997044153 -0.61242395430751206 -0.63915573570367967 0 0.82274276965777737 -0.56555609430296916 -0.056926612165292025 -0
+		 0.66565270555536582 1.3842816958149706 0.41146015518193346 1;
+	setAttr ".pm[6]" -type "matrix" -0.2602924900057299 0.30887169514959073 0.91479292497375264 -0
+		 -0.66289017044933396 -0.74603802443735945 0.063276283197205505 0 0.70201455937057855 -0.58993689664998727 0.3989361056644436 -0
+		 0.91038298801545914 1.0121205948806575 -0.8027137165768623 1;
+	setAttr ".pm[7]" -type "matrix" -0.2602924900057299 0.30887169514959073 0.9147929249737522 -0
+		 -0.66289017044933385 -0.74603802443735945 0.063276283197205463 0 0.70201455937057855 -0.58993689664998727 0.39893610566444349 -0
+		 0.88657494705904694 1.0121205948806575 -0.8027137165768623 1;
+	setAttr ".pm[8]" -type "matrix" -0.29714202362876285 -0.86278744316521105 0.40902866123321707 0
+		 -0.94804946751092989 0.21561674597062935 -0.2339051645630679 0 0.11361700993267809 -0.45728245841434917 -0.88203397229385894 -0
+		 1.4412341533191344 0.42572172941670677 0.22538499263782491 1;
+	setAttr ".pm[9]" -type "matrix" -0.38174927514509516 -0.82863611141225113 0.40942604434717533 0
+		 -0.92189764874925761 0.30968362301447006 -0.23281060729102923 0 0.066122735551246689 -0.46632418819981097 -0.88213918138976488 -0
+		 1.4490073036947149 0.28174185924298506 0.22370965038262913 1;
+	setAttr ".pm[10]" -type "matrix" -0.38174927514509516 -0.8286361114122508 0.40942604434717522 0
+		 -0.9218976487492575 0.30968362301446994 -0.23281060729102915 0 0.066122735551246661 -0.46632418819981081 -0.88213918138976444 -0
+		 1.4250184952241711 0.28174185924298495 0.22370965038262908 1;
+	setAttr ".pm[11]" -type "matrix" -0.18622627073771966 -0.97466148380987028 0.12391435778254709 0
+		 -0.98233628182752575 0.18235695410080666 -0.041968687093417188 0 0.018308617981439228 -0.12954124157431865 -0.99140499355157141 -0
+		 1.430033858335003 0.47787308673951889 0.16349921448312962 1;
+	setAttr ".pm[12]" -type "matrix" -0.37097443970611915 -0.79383003832026067 0.48188363257655981 -0
+		 -0.92414755797725046 0.36658150448071403 -0.10756064176703564 0 -0.091264758638869389 -0.48523383108879203 -0.86960845959401656 0
+		 1.4729291010033339 0.18304491484807284 -0.02852577601558098 1;
+	setAttr ".pm[13]" -type "matrix" -0.37097443970611904 -0.79383003832026078 0.48188363257655981 -0
+		 -0.92414755797725023 0.36658150448071403 -0.10756064176703563 0 -0.091264758638869362 -0.48523383108879203 -0.86960845959401645 0
+		 1.4536255911782863 0.18304491484807275 -0.028525776015581084 1;
+	setAttr ".pm[14]" -type "matrix" -0.15437115065213153 -0.97723901751232556 0.14551099785885072 -0
+		 -0.97634144150784574 0.17345470115277831 0.12911567001095206 0 -0.1514164371549982 -0.12213668285794436 -0.98089535285867246 0
+		 1.4283567183547847 0.48624517832885539 -0.1156423562125358 1;
+	setAttr ".pm[15]" -type "matrix" -0.43005158302606744 -0.86225059317258212 -0.26754354881084347 -0
+		 -0.90092107795085119 0.39074566353191176 0.18883600751678023 0 -0.058282477989910667 0.32224484635837591 -0.94486052502727502 -0
+		 1.4819067264417523 0.052937864668500083 0.093675239427740406 1;
+	setAttr ".pm[16]" -type "matrix" -0.43005158302606733 -0.86225059317258201 -0.26754354881084347 -0
+		 -0.90092107795085075 0.39074566353191165 0.1888360075167802 0 -0.058282477989910639 0.32224484635837586 -0.94486052502727491 -0
+		 1.4560996402332285 0.052937864668500575 0.093675239427740586 1;
+	setAttr ".pm[17]" -type "matrix" -0.13537769807407657 -0.97523922189185175 -0.17487520964372355 -0
+		 -0.94894899772061148 0.076872295077717812 0.30591902519217068 0 -0.28490117337281679 0.20736226834517488 -0.93585907650539546 -0
+		 1.4055074647483876 0.56096469577755526 -0.16762783099362566 1;
+	setAttr ".pm[18]" -type "matrix" -0.28632166666292619 -0.71458935325477002 -0.63826480352146198 -0
+		 -0.94667325056526552 0.10826440420032162 0.30346099493565942 0 -0.14774863743383582 0.69111567410823183 -0.70748107051592946 -0
+		 1.4691967882791996 0.27744066319370864 0.13470982699348738 1;
+	setAttr ".pm[19]" -type "matrix" -0.28632166666292608 -0.71458935325477002 -0.63826480352146187 -0
+		 -0.94667325056526519 0.10826440420032162 0.30346099493565942 0 -0.14774863743383576 0.69111567410823183 -0.70748107051592946 -0
+		 1.4522695968842141 0.27744066319370869 0.13470982699348752 1;
+	setAttr ".pm[20]" -type "matrix" 0.47578014282448494 -0.018540316066463967 -0.8793688147609442 -0
+		 0.87857700674976802 -0.037338091270717223 0.47613896096715019 0 -0.041661719894055253 -0.99913068395501448 -0.0014756270037069856 0
+		 -1.8880805943017465 0.14039527015090256 -1.3375584939563816 1;
+	setAttr ".pm[21]" -type "matrix" 0.47578014282448472 -0.018540316066463967 -0.87936881476094431 -0
+		 0.87857700674976769 -0.037338091270717223 0.47613896096715019 0 -0.041661719894055239 -0.99913068395501459 -0.001475627003706985 0
+		 -1.4299552504484698 0.14039527015090281 -1.3375584939563816 1;
+	setAttr ".pm[22]" -type "matrix" 0.46310114992701296 -0.82920789109764637 0.31297220048699426 -0
+		 0.85456106718566804 0.51140932503579539 0.090475879199504713 0 -0.23508021479224844 0.22555437394966452 0.94544302684265646 -0
+		 -0.90937433888177932 -1.3624475712122099 -0.089496874265846904 1;
+	setAttr ".pm[23]" -type "matrix" -0.32661520060831628 -0.55234337543517209 0.76696760449478407 -0
+		 0.46520623997044142 0.61242395430751206 0.63915573570367945 -0 -0.82274276965777782 0.56555609430296938 0.056926612165292094 -0
+		 -0.66565427827664603 -1.3842846125088395 -0.41145844712575463 1;
+	setAttr ".pm[24]" -type "matrix" -0.26029249000573085 0.3088716951495904 0.91479292497375231 -0
+		 0.66289017044933363 0.74603802443735934 -0.063276283197205407 0 -0.70201455937057922 0.58993689664998727 -0.39893610566444365 0
+		 -0.91038620677589921 -1.0121234918924846 0.80271668865834434 1;
+	setAttr ".pm[25]" -type "matrix" -0.26029249000573085 0.3088716951495904 0.91479292497375198 -0
+		 0.66289017044933363 0.74603802443735945 -0.063276283197205394 0 -0.70201455937057911 0.58993689664998739 -0.39893610566444349 0
+		 -0.8865799979948823 -1.0121247051154161 0.80271663628739942 1;
+	setAttr ".pm[26]" -type "matrix" -0.29714202362876369 -0.86278744316521339 0.4090286612332138 -0
+		 0.948049467510931 -0.21561674597062983 0.23390516456306762 -0 -0.11361700993267923 0.45728245841434639 0.88203397229386082 -0
+		 -1.4412391732472418 -0.42572393260283958 -0.22538529688457243 1;
+	setAttr ".pm[27]" -type "matrix" -0.38174927514509621 -0.82863611141225257 0.409426044347172 -0
+		 0.92189764874925895 -0.30968362301447017 0.23281060729102862 -0 -0.066122735551247799 0.46632418819980787 0.88213918138976644 -0
+		 -1.4490120258321486 -0.28174359733433707 -0.22371001725783632 1;
+	setAttr ".pm[28]" -type "matrix" -0.3817492751450961 -0.82863611141225268 0.40942604434717206 -0
+		 0.92189764874925872 -0.30968362301447022 0.23281060729102868 -0 -0.066122735551247785 0.46632418819980803 0.88213918138976677 -0
+		 -1.425019101070726 -0.28174359733433668 -0.22371001725783632 1;
+	setAttr ".pm[29]" -type "matrix" -0.18622627073772052 -0.97466148380987006 0.12391435778254725 -0
+		 0.98233628182752641 -0.18235695410080649 0.041968687093417896 -0 -0.018308617981440067 0.12954124157431879 0.99140499355157163 -0
+		 -1.4300334318084509 -0.47787566908429452 -0.16349889209619098 1;
+	setAttr ".pm[30]" -type "matrix" -0.37097443970612032 -0.79383003832026178 0.48188363257655936 -0
+		 0.92414755797725168 -0.36658150448071397 0.10756064176703609 0 0.091264758638868515 0.48523383108879176 0.86960845959401833 -0
+		 -1.4729274828951135 -0.18304883319815105 0.0285272846674577 1;
+	setAttr ".pm[31]" -type "matrix" -0.37097443970612032 -0.79383003832026144 0.48188363257655914 -0
+		 0.92414755797725179 -0.36658150448071392 0.10756064176703606 0 0.091264758638868529 0.4852338310887917 0.86960845959401789 -0
+		 -1.4536325754689228 -0.18304883319815032 0.028526572323087779 1;
+	setAttr ".pm[32]" -type "matrix" -0.15437115065213247 -0.977239017512326 0.14551099785884977 -0
+		 0.97634144150784774 -0.17345470115277825 -0.12911567001095153 0 0.15141643715499759 0.12213668285794305 0.98089535285867413 -0
+		 -1.4283552728586075 -0.48624836683723005 0.11564224348278337 1;
+	setAttr ".pm[33]" -type "matrix" -0.43005158302606888 -0.86225059317258224 -0.26754354881084397 0
+		 0.90092107795085297 -0.39074566353191187 -0.18883600751677998 0 0.058282477989910021 -0.32224484635837636 0.94486052502727635 -0
+		 -1.4819127312276548 -0.052938993705531942 -0.093676648313522043 1;
+	setAttr ".pm[34]" -type "matrix" -0.43005158302606872 -0.86225059317258246 -0.26754354881084408 0
+		 0.90092107795085252 -0.39074566353191192 -0.18883600751678001 0 0.05828247798990998 -0.32224484635837641 0.94486052502727669 -0
+		 -1.4561059468499757 -0.052939229548543264 -0.093676816953943559 1;
+	setAttr ".pm[35]" -type "matrix" -0.1353776980740774 -0.97523922189185241 -0.17487520964372374 0
+		 0.94894899772061303 -0.076872295077718034 -0.30591902519217007 0 0.28490117337281623 -0.20736226834517554 0.93585907650539701 -0
+		 -1.4055068495044583 -0.56096736996092134 0.16762651396023362 1;
+	setAttr ".pm[36]" -type "matrix" -0.28632166666292724 -0.71458935325476991 -0.63826480352146253 0
+		 0.9466732505652663 -0.10826440420032214 -0.30346099493565931 0 0.14774863743383509 -0.6911156741082326 0.70748107051593034 -0
+		 -1.4691963338652028 -0.27744297074598012 -0.13471274784046125 1;
+	setAttr ".pm[37]" -type "matrix" -0.28632166666292724 -0.7145893532547698 -0.63826480352146253 0
+		 0.9466732505652663 -0.10826440420032211 -0.30346099493565926 0 0.14774863743383507 -0.69111567410823238 0.70748107051593034 -0
+		 -1.4522733079306096 -0.2774429707459804 -0.13471274784046125 1;
+	setAttr ".pm[38]" -type "matrix" -2.2204460492503131e-16 2.2204460492503131e-16 -1 0
+		 -1 -4.9303806576313238e-32 2.2204460492503131e-16 0 4.9303806576313238e-32 1 2.2204460492503131e-16 -0
+		 1.7134033540073614 -0.068055003881454468 -3.9556321726781721e-16 1;
+	setAttr ".pm[39]" -type "matrix" 0.079311616304793955 0.024285213542292825 -0.99655401053948267 -0
+		 -0.99561989509274607 0.051575965722396852 -0.077980409432829106 0 0.049504464592909782 0.9983737517398017 0.028269414963206473 -0
+		 1.5146874417420255 -0.15631476220471749 0.25820819497815445 1;
+	setAttr ".pm[40]" -type "matrix" 0.07403258521023165 -0.037406956635944025 0.99655401053948278 -0
+		 -0.98990800095925935 0.11832668921900688 0.077980409432829093 0 -0.12083594648916723 -0.99226987972713565 -0.028269414963206355 -0
+		 0.91546920901670614 0.00079078545491810559 -0.25820819497815434 1;
+	setAttr ".pm[41]" -type "matrix" 0.065223566994666013 -0.051244418097641783 -0.99655401053948289 -0
+		 -0.52615248882273435 0.84680730644600122 -0.077980409432828995 0 0.84788527809729997 0.52942553335053966 0.028269414963206417 -0
+		 0.066727947090874609 -0.14472087990058655 0.25820819497815445 1;
+	setAttr ".pm[42]" -type "matrix" 0.065223566994666013 -0.051244418097641777 -0.99655401053948367 -0
+		 -0.52615248882273447 0.84680730644600088 -0.077980409432829051 0 0.84788527809729997 0.52942553335053966 0.028269414963206438 -0
+		 -0.15855705955565719 -0.14472087990058674 0.25820819497815484 1;
+	setAttr ".pm[43]" -type "matrix" 0.074032585210232441 -0.037406956635944275 0.99655401053948256 -0
+		 0.98990800095926035 -0.11832668921900789 -0.077980409432829828 0 0.12083594648916825 0.99226987972713632 0.028269414963206407 -0
+		 -0.91546933294292232 -0.000790777021155141 0.25820793756955562 1;
+	setAttr ".pm[44]" -type "matrix" 0.065223566994666471 -0.051244418097642408 -0.99655401053948278 -0
+		 0.52615248882273447 -0.84680730644600111 0.077980409432829731 0 -0.84788527809729997 -0.5294255333505391 -0.02826941496320649 0
+		 -0.066727967198763047 0.14472090302012108 -0.25820793756955585 1;
+	setAttr ".pm[45]" -type "matrix" 0.06522356699466654 -0.051244418097642429 -0.996554010539483 -0
+		 0.52615248882273513 -0.84680730644600144 0.077980409432829731 0 -0.84788527809730097 -0.52942553335053932 -0.028269414963206493 0
+		 0.15855728392007926 0.14472090302012036 -0.25820793756955568 1;
+	setAttr ".pm[46]" -type "matrix" 0.079311616304794746 0.024285213542292881 -0.99655401053948256 -0
+		 0.99561989509274662 -0.051575965722396623 0.077980409432829828 0 -0.049504464592909511 -0.99837375173980236 -0.028269414963206542 0
+		 -1.5146872428602929 0.15631477494825943 -0.25820793756955562 1;
+	setAttr ".pm[47]" -type "matrix" 8.9154958177065484e-16 -3.0933695144490615e-16 0.99999999999999967 -0
+		 0.98785845948433604 0.15535657058919128 -8.7867639658029485e-16 0 -0.15535657058919131 0.98785845948433593 5.1612906923197531e-16 -0
+		 -2.1297182775009018 -0.3952648552315503 1.4704019191778662e-15 1;
+	setAttr ".gm" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 1.57319734485781 0 1;
+	setAttr -s 48 ".ma";
+	setAttr -s 48 ".dpf[0:47]"  4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 
+		4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4;
+	setAttr -s 48 ".lw";
+	setAttr -s 48 ".lw";
+	setAttr ".mmi" yes;
+	setAttr ".mi" 5;
+	setAttr ".bm" 3;
+	setAttr ".ucm" yes;
+	setAttr -s 48 ".ifcl";
+	setAttr -s 48 ".ifcl";
+createNode dagPose -n "bindPose1";
+	rename -uid "F1F7F07A-5640-B3AF-8412-A497880DB7D9";
+	setAttr -s 52 ".wm";
+	setAttr ".wm[0]" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 1.57319734485781 0 1;
+	setAttr ".wm[1]" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 1.57319734485781 0 1;
+	setAttr -s 52 ".xm";
+	setAttr ".xm[0]" -type "matrix" "xform" 1 1 1 0 0 0 0 0 1.57319734485781 0 0
+		 0 0 0 -1.5517727136611938 0 0 0 0 0 -1.5517727136611938 0 0 0 0 0 0 0 1 0 0 0 1 1
+		 1 1 yes;
+	setAttr ".xm[1]" -type "matrix" "xform" 1 1 1 0 0 0 0 0 -2.2204460492503131e-16
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 1 1 yes;
+	setAttr ".xm[2]" -type "matrix" "xform" 1 1 1 0 0 0 0 0 -1.57319734485781 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 1 1 yes;
+	setAttr ".xm[3]" -type "matrix" "xform" 1 1 1 0 0 0 0 0 1.7134033540073614 0.068055003881454468 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 1 1 yes;
+	setAttr ".xm[4]" -type "matrix" "xform" 0.99999999999999956 0.99999999999999956 1 0
+		 0 0 0 -6.56858655152258e-47 2.2204460492503131e-16 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 1 0.4953008895421307 0.5046553564748657 0.49530088954213053 0.50465535647486637 1
+		 1 1 yes;
+	setAttr ".xm[5]" -type "matrix" "xform" 0.99999999999999989 1 1.0000000000000002 0
+		 0 -5.5511151231257827e-17 0 0.45194295060982914 1.5265566588595902e-16 0 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 -0.068585709411608978 0.99764522775609288 1.0000000000000004
+		 1.0000000000000004 1 yes;
+	setAttr ".xm[6]" -type "matrix" "xform" 0.99999999999999989 0.99999999999999967 1.0000000000000002 0
+		 0 0 0 0.34425166208296476 -1.6653345369377348e-16 3.9987231457178096e-16 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0.172912929712873 0.98493711410328677 1.0000000000000002
+		 1 0.99999999999999978 yes;
+	setAttr ".xm[7]" -type "matrix" "xform" 1 0.99999999999999967 1 5.5511151231257815e-17
+		 -1.0798653637955622e-16 1.3877787807814451e-17 0 0.13400738060694151 0.021114038230332255
+		 0.27529335021972651 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 -0.055195670843995924 0.96780051937398415 -0.023520839192786788 -0.24446341800603799 1.0000000000000002
+		 1 0.99999999999999978 yes;
+	setAttr ".xm[8]" -type "matrix" "xform" 1.0000000000000004 0.99999999999999944 0.99999999999999967 2.2199039481640703e-16
+		 6.5052130349130258e-18 9.540979117872439e-18 0 0.45811927303237354 -1.9428902930940239e-16
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 1.0000000000000004 1 yes;
+	setAttr ".xm[9]" -type "matrix" "xform" 1.0000000000000004 1.0000000000000002 1.0000000000000002 5.2041704279304066e-18
+		 2.4980018054066027e-16 -1.2490009027033014e-16 0 0.45916358095321574 0.080309940453535594
+		 0.033685690979754712 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0.78159124108013578 0.076695133076468205 0.0604558984555153 0.61609907707375478 0.99999999999999956
+		 1.0000000000000007 1.0000000000000004 yes;
+	setAttr ".xm[10]" -type "matrix" "xform" 1.0000000000000011 1.0000000000000011 1.0000000000000009 1.7347234759768073e-16
+		 -1.4571677198205162e-16 -1.4988010832439605e-15 0 0.064971935679203674 0.025077574019765958
+		 -0.074980297536188775 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0.21751021297233503 0.5261606361073764 0.057481114755290746 0.82008549170821177 0.99999999999999956
+		 0.99999999999999978 0.99999999999999978 yes;
+	setAttr ".xm[11]" -type "matrix" "xform" 1.0000000000000009 1.0000000000000011 1.0000000000000004 -4.3021142204224801e-16
+		 -7.4940054162198076e-16 -4.2327252813834078e-16 0 0.02378097260597134 4.4408920985006262e-16
+		 3.3306690738754696e-16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0.42207219258834394 -0.051220457421007982 0.10903989870311112 0.89852202503670764 0.99999999999999889
+		 0.99999999999999889 0.99999999999999911 yes;
+	setAttr ".xm[12]" -type "matrix" "xform" 1.0000000000000009 1.0000000000000009 1.0000000000000007 0
+		 0 0 0 0.023808040956412202 -2.2204460492503131e-16 1.1102230246251565e-16 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0.99999999999999911 0.99999999999999889
+		 0.99999999999999956 yes;
+	setAttr ".xm[13]" -type "matrix" "xform" 1.0000000000000016 1.0000000000000018 1.0000000000000007 1.0477729794899913e-15
+		 8.9511731360403226e-16 1.1015494072452769e-16 0 0.15486415861307101 0.048604402999895546
+		 -0.027645080359431126 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0.044368960224523239 0.080537403149319439 0.37931450698732461 0.92068758373919735 0.99999999999999956
+		 0.99999999999999978 0.99999999999999978 yes;
+	setAttr ".xm[14]" -type "matrix" "xform" 1.000000000000002 1.0000000000000013 1.0000000000000009 1.160414808947657e-15
+		 6.3205603834128158e-16 6.8730004837137419e-17 0 0.028078371644397526 5.5511151231257827e-17
+		 1.3877787807814457e-16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 3.3881317890172014e-21 -0.00058460198316742944 0.050241028290619001 0.9987369510120383 0.99999999999999845
+		 0.99999999999999822 0.99999999999999933 yes;
+	setAttr ".xm[15]" -type "matrix" "xform" 1.0000000000000022 1.0000000000000018 1.0000000000000013 0
+		 0 0 0 0.023988808470543743 5.5511151231257827e-17 8.3266726846886741e-17 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0.999999999999998 0.99999999999999867 0.99999999999999911 yes;
+	setAttr ".xm[16]" -type "matrix" "xform" 1.0000000000000013 1.0000000000000011 1.0000000000000007 -1.0477729794899913e-15
+		 8.0491169285323879e-16 6.4791921827733706e-16 0 0.15366244899501291 0.050228007692277865
+		 0.0054173116045245218 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 -0.091482721974218625 -0.041024274151346497 0.34576385207581223 0.93294977308976235 0.99999999999999956
+		 0.99999999999999978 0.99999999999999978 yes;
+	setAttr ".xm[17]" -type "matrix" "xform" 1.0000000000000018 1.0000000000000016 1.0000000000000016 -1.0651202142497588e-15
+		 1.5265566588595904e-15 7.0256300777060599e-16 0 0.034059425487121153 2.2204460492503131e-16
+		 -8.3266726846886741e-17 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0.19069297259931622 -0.021351011120537638 0.10920242176916083 0.97532310318433324 0.99999999999999867
+		 0.99999999999999889 0.99999999999999933 yes;
+	setAttr ".xm[18]" -type "matrix" "xform" 1.000000000000002 1.0000000000000016 1.0000000000000016 0
+		 0 0 0 0.019303509825047138 0 3.1225022567582528e-17 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 1 0 0 0 1 0.99999999999999822 0.99999999999999845 0.99999999999999845 yes;
+	setAttr ".xm[19]" -type "matrix" "xform" 1.0000000000000022 1.0000000000000013 1.000000000000002 2.7755575615629419e-17
+		 8.2572837456496037e-16 1.2143064331837654e-15 0 0.14505079334353854 0.05734594844739993
+		 0.03921558922302873 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 -0.064889882066506505 -0.12316430399251077 0.34813947650587718 0.92704841422961781 0.99999999999999956
+		 0.99999999999999978 0.99999999999999978 yes;
+	setAttr ".xm[20]" -type "matrix" "xform" 1.0000000000000022 1.0000000000000011 1.0000000000000018 8.8297424927219491e-16
+		 2.1510571102112398e-16 2.7235158572835881e-16 0 0.02913640479713453 5.5511151231257827e-16
+		 5.5511151231257827e-17 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 -0.20707180615756965 0.031480765682093598 0.14696743852890568 0.96671133255949948 0.99999999999999778
+		 0.99999999999999867 0.999999999999998 yes;
+	setAttr ".xm[21]" -type "matrix" "xform" 1.0000000000000027 1.0000000000000013 1.000000000000002 0
+		 0 0 0 0.025807086208523344 -1.9428902930940239e-16 -1.3877787807814457e-16 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0.99999999999999778 0.99999999999999889
+		 0.99999999999999822 yes;
+	setAttr ".xm[22]" -type "matrix" "xform" 1.0000000000000016 1.0000000000000016 1.0000000000000018 -9.7144514654701138e-16
+		 1.0685896612017138e-15 1.2073675392798571e-15 0 0.12043254582495333 0.060373554498611925
+		 0.069391991289808844 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 -0.19766336415807401 -0.24440368541710514 0.31564775113708493 0.89530024585406542 0.99999999999999956
+		 0.99999999999999978 0.99999999999999978 yes;
+	setAttr ".xm[23]" -type "matrix" "xform" 1.0000000000000011 1.0000000000000011 1.0000000000000016 -9.3501595355149863e-16
+		 7.355227538141666e-16 8.8644369622414813e-16 0 0.023162072981387061 -3.3306690738754696e-16
+		 -1.1102230246251565e-16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 -0.25696146806883657 0.02634239434009376 0.098519530848817344 0.96102590195564874 0.99999999999999845
+		 0.99999999999999845 0.99999999999999822 yes;
+	setAttr ".xm[24]" -type "matrix" "xform" 1.0000000000000016 1.0000000000000011 1.0000000000000016 0
+		 0 0 0 0.016927191394984886 0 -1.1102230246251565e-16 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 1 0 0 0 1 0.99999999999999889 0.99999999999999889 0.99999999999999845 yes;
+	setAttr ".xm[25]" -type "matrix" "xform" 0.99999999999999989 1.0000000000000002 1.0000000000000004 3.2265856653168602e-16
+		 -1.6653345369377346e-16 2.775557561562888e-17 0 0.13400960823833774 0.02111443182773215
+		 -0.27529300000000079 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 -0.96780051937398415 -0.05519567084399598 -0.24446341800603735 0.023520839192787427 1.0000000000000002
+		 1 0.99999999999999978 yes;
+	setAttr ".xm[26]" -type "matrix" "xform" 1.0000000000000002 1.0000000000000002 1.0000000000000004 2.7823338251409258e-16
+		 -3.9898639947466557e-17 -4.1633363423443376e-17 0 -0.45812534385327552 -2.4980018054066022e-16
+		 4.4408920985006262e-16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1.0000000000000002
+		 0.99999999999999978 0.99999999999999956 yes;
+	setAttr ".xm[27]" -type "matrix" "xform" 1 1.0000000000000004 1.0000000000000007 -1.9081958235744869e-17
+		 1.8041124150158796e-16 1.6653345369377351e-16 0 -0.45916277908159908 -0.080309796969517983
+		 -0.033685028505513914 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0.78159124108013533 0.076695133076468205 0.060455898455515369 0.61609907707375522 0.99999999999999978
+		 0.99999999999999978 0.99999999999999956 yes;
+	setAttr ".xm[28]" -type "matrix" "xform" 1.0000000000000011 1.0000000000000009 1.0000000000000011 -6.3837823915946491e-16
+		 5.6551985316843862e-16 -8.0491169285323839e-16 0 -0.064969312651464772 -0.025075186298273877
+		 0.074980528663801893 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0.21751021297233497 0.52616063610737651 0.057481114755291079 0.82008549170821166 1
+		 0.99999999999999956 0.99999999999999933 yes;
+	setAttr ".xm[29]" -type "matrix" "xform" 1.0000000000000007 1.0000000000000011 1.0000000000000009 -1.3305329060742116e-15
+		 1.804112415015871e-16 -1.2836953722228378e-15 0 -0.023780112923523111 1.6582661104269647e-06
+		 2.5680084591028773e-06 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0.42207219258834394 -0.051220457421007823 0.10903989870311104 0.89852202503670764 0.99999999999999889
+		 0.99999999999999911 0.99999999999999889 yes;
+	setAttr ".xm[30]" -type "matrix" "xform" 1.0000000000000007 1.0000000000000009 1.0000000000000011 0
+		 0 0 0 -0.023806208781016802 1.2132229316730303e-06 5.2370944692015087e-08 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0.99999999999999933 0.99999999999999889
+		 0.99999999999999911 yes;
+	setAttr ".xm[31]" -type "matrix" "xform" 1.0000000000000004 1.0000000000000011 1.0000000000000011 -4.8572257327350569e-16
+		 6.3837823915946491e-16 5.9847959921199805e-16 0 -0.15485906043772402 -0.048600554656407668
+		 0.027646051371487554 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0.044368960224521727 0.08053740314931912 0.37931450698732483 0.92068758373919735 1
+		 0.99999999999999956 0.99999999999999933 yes;
+	setAttr ".xm[32]" -type "matrix" "xform" 1.0000000000000007 1.0000000000000013 1.0000000000000013 -9.9279037681781726e-17
+		 5.8306013484534158e-16 9.7152056400626004e-16 0 -0.028078868131984569 1.6653345369377348e-16
+		 6.8040278550229871e-08 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 3.3881317890172014e-21 -0.00058460198316758892 0.050241028290618966 0.9987369510120383 0.99999999999999956
+		 0.99999999999999889 0.99999999999999889 yes;
+	setAttr ".xm[33]" -type "matrix" "xform" 1.0000000000000011 1.0000000000000013 1.0000000000000013 0
+		 0 0 0 -0.023992924761422563 -3.3306690738754696e-16 2.7755575615628914e-17 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0.99999999999999933 0.99999999999999867
+		 0.99999999999999867 yes;
+	setAttr ".xm[34]" -type "matrix" "xform" 1.0000000000000004 1.0000000000000013 1.0000000000000009 -4.8225312632155237e-16
+		 3.6082248300317578e-16 -2.9490299091605721e-16 0 -0.15366131804223615 -0.05022765829806497
+		 -0.0054172144516786841 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 -0.091482721974218348 -0.041024274151346095 0.34576385207581245 0.93294977308976224 1
+		 0.99999999999999956 0.99999999999999933 yes;
+	setAttr ".xm[35]" -type "matrix" "xform" 1.0000000000000007 1.0000000000000009 1.0000000000000007 -3.9811903773667723e-16
+		 4.5102810375396984e-16 4.3368086899420085e-17 0 -0.034061443576588912 1.1942886333771163e-06
+		 2.2930288731681792e-07 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0.19069297259931561 -0.021351011120537593 0.10920242176916078 0.97532310318433335 0.99999999999999956
+		 0.99999999999999867 0.99999999999999911 yes;
+	setAttr ".xm[36]" -type "matrix" "xform" 1.0000000000000004 1.0000000000000011 1.0000000000000011 0
+		 0 0 0 -0.019294907426190777 -7.2164496600635175e-16 7.1234437003589446e-07 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0.99999999999999933 0.99999999999999911
+		 0.99999999999999933 yes;
+	setAttr ".xm[37]" -type "matrix" "xform" 1.0000000000000004 1.0000000000000013 1.0000000000000011 -5.134781488891348e-16
+		 5.5511151231258037e-17 8.5001450322863528e-16 0 -0.14505082696587657 -0.057345759957091458
+		 -0.039215469912511305 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 -0.064889882066506921 -0.12316430399251055 0.34813947650587729 0.9270484142296177 1
+		 0.99999999999999956 0.99999999999999933 yes;
+	setAttr ".xm[38]" -type "matrix" "xform" 1.0000000000000002 1.0000000000000011 1.0000000000000009 -6.0715321659188248e-17
+		 -3.4694469519536142e-17 4.8572257327350599e-17 0 -0.029129561352843725 5.5511151231257827e-17
+		 -9.7144514654701197e-17 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 -0.20707180615756918 0.031480765682093376 0.14696743852890556 0.9667113325594997 0.99999999999999956
+		 0.99999999999999867 0.99999999999999889 yes;
+	setAttr ".xm[39]" -type "matrix" "xform" 1.0000000000000007 1.0000000000000009 1.0000000000000007 0
+		 0 0 0 -0.025806784377678804 2.358430114049459e-07 1.6864042147457514e-07 0 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0.99999999999999978 0.99999999999999889
+		 0.99999999999999911 yes;
+	setAttr ".xm[40]" -type "matrix" "xform" 1.0000000000000002 1.0000000000000011 1.0000000000000009 -8.3266726846886741e-16
+		 1.665334536937736e-16 3.1918911957973246e-16 0 -0.12043190312539132 -0.060373014407262726
+		 -0.06939155329704505 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 -0.19766336415807392 -0.24440368541710469 0.31564775113708521 0.89530024585406554 1
+		 0.99999999999999956 0.99999999999999933 yes;
+	setAttr ".xm[41]" -type "matrix" "xform" 1.0000000000000004 1.0000000000000011 1.0000000000000009 -9.3761803876546404e-16
+		 1.52655665885959e-16 5.2041704279304127e-17 0 -0.023162370896449014 6.6169398704740701e-07
+		 1.3234563195352322e-07 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 -0.25696146806883657 0.026342394340093597 0.098519530848817344 0.96102590195564874 0.99999999999999978
+		 0.99999999999999889 0.99999999999999911 yes;
+	setAttr ".xm[42]" -type "matrix" "xform" 1.0000000000000004 1.0000000000000013 1.0000000000000009 0
+		 0 0 0 -0.016923025934592939 2.2204460492503131e-16 8.3266726846886741e-17 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0.99999999999999956 0.99999999999999889
+		 0.99999999999999911 yes;
+	setAttr ".xm[43]" -type "matrix" "xform" 1 1 1 -1.1102230246251565e-16 1.1102230246251565e-16
+		 1.1102230246251565e-16 0 -4.9303806576313238e-32 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+		 0 0 0 0 0 1 -0.49999999999999989 0.5 0.50000000000000011 -0.5 1 1 1 yes;
+	setAttr ".xm[44]" -type "matrix" "xform" 1 1.0000000000000002 0.99999999999999967 -6.0715321659188256e-18
+		 2.8080836267374571e-17 -8.5246850321632333e-35 0 0.17715313658118315 0.0057223662734032232
+		 -0.14098224043846122 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 -0.013154208579975211 0.039369550758084827 0.025300018314886815 0.99881775832381348 1
+		 1 1 yes;
+	setAttr ".xm[45]" -type "matrix" "xform" 0.99999999999999989 1.0000000000000002 0.99999999999999922 -1.6610624102466204e-18
+		 -1.2513557126063357e-17 -5.5511151231257827e-17 0 0.61266183616522596 4.163336342344337e-16
+		 1.6653345369377348e-16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 -0.9963588272365157 0.08525894315481003 -5.2206045916612121e-18 6.1009382428870487e-17 1
+		 0.99999999999999978 1.0000000000000004 yes;
+	setAttr ".xm[46]" -type "matrix" "xform" 0.99999999999999944 0.99999999999999933
+		 0.999999999999999 3.9546171091689035e-17 1.8341587601058345e-17 -7.7715611723760958e-16 0 0.75610758672160383
+		 1.3725999503666486e-16 1.1102230246251565e-16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+		0.84356867165583549 -0.53702131819957499 -3.288307192035009e-17 5.1653683680215177e-17 1.0000000000000002
+		 0.99999999999999978 1.0000000000000009 yes;
+	setAttr ".xm[47]" -type "matrix" "xform" 0.99999999999999944 0.99999999999999956
+		 0.99999999999999822 0 0 0 0 0.22528500664653178 1.9428902930940239e-16 -1.6653345369377348e-16 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1.0000000000000007 1.0000000000000007
+		 1.0000000000000011 yes;
+	setAttr ".xm[48]" -type "matrix" "xform" 0.99999999999999956 0.99999999999999967
+		 0.99999999999999967 3.4694469519536142e-18 -3.7615819226313209e-37 2.1684043449710089e-19 0 0.17715335400736132
+		 0.0057223961185455113 0.14098199999999997 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+		0.039369550758084973 0.013154208579975464 -0.99881775832381348 0.025300018314886655 1
+		 1 1 yes;
+	setAttr ".xm[49]" -type "matrix" "xform" 0.99999999999999911 0.99999999999999944
+		 0.99999999999999956 0 0 0 0 -0.61266151372606747 -8.3266726846886741e-17 -5.5511151231257827e-17 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 -0.99635882723651559 0.085258943154810335 -5.2206045916612306e-18 6.1009382428870475e-17 1.0000000000000004
+		 1.0000000000000004 1.0000000000000004 yes;
+	setAttr ".xm[50]" -type "matrix" "xform" 0.99999999999999922 0.99999999999999989
+		 0.99999999999999944 4.9303795176686745e-32 3.3665149917742809e-24 -6.7723604502134549e-15 0 -0.75610768119087335
+		 2.7863995832877464e-17 -2.2204460492503131e-16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+		0.84356867165583527 -0.53702131819957544 -3.2883071920350115e-17 5.1653683680215159e-17 1.0000000000000009
+		 1.0000000000000007 1.0000000000000004 yes;
+	setAttr ".xm[51]" -type "matrix" "xform" 0.99999999999999789 0.99999999999999933
+		 0.999999999999999 0 0 0 0 -0.22528525111884207 6.9388939039072284e-16 -2.7755575615628914e-16 0
+		 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1.0000000000000009 1.0000000000000002
+		 1.0000000000000007 yes;
+	setAttr -s 52 ".m";
+	setAttr -s 52 ".p";
+	setAttr -s 52 ".g[0:51]" yes yes yes yes no no no no no no no no no 
+		no no no no no no no no no no no no no no no no no no no no no no no no no no no 
+		no no no no no no no no no no no no;
+	setAttr ".bp" yes;
+createNode skinCluster -n "skinCluster2";
+	rename -uid "40778F14-6942-CDA9-C2A7-ADA86E986BE2";
+	setAttr -s 8111 ".wl";
+	setAttr ".wl[0:499].w"
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1;
+	setAttr ".wl[500:863].w"
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		2 0 4.7087669372558594e-06 47 0.99999529123306274
+		1 47 1
+		2 0 0.0028465390205383301 47 0.99715346097946167
+		2 0 6.2823295593261719e-05 47 0.99993717670440674
+		1 47 1
+		2 0 0.017307817935943604 47 0.9826921820640564
+		2 0 0.020109295845031738 47 0.97989070415496826
+		2 0 0.0076257586479187012 47 0.9923742413520813
+		2 0 0.088012516498565674 47 0.91198748350143433
+		2 0 0.0042919516563415527 47 0.99570804834365845
+		2 0 0.10569822788238525 47 0.89430177211761475
+		2 0 0.16076880693435669 47 0.83923119306564331
+		2 0 0.13289535045623779 47 0.86710464954376221
+		2 0 0.17789262533187866 47 0.82210737466812134
+		2 0 0.49454385042190552 47 0.50545614957809448
+		2 0 0.4727790355682373 47 0.5272209644317627
+		2 0 0.52538985013961792 47 0.47461014986038208
+		2 0 0.88735376298427582 47 0.11264623701572418
+		2 0 0.89593690633773804 47 0.10406309366226196
+		2 0 0.92864076048135757 47 0.071359239518642426
+		2 0 0.99997964409885753 47 2.0355901142465882e-05
+		2 0 0.99996597826248035 47 3.4021737519651651e-05
+		2 0 0.99991214176407084 47 8.785823592916131e-05
+		2 0 0.99903080676449463 47 0.00096919323550537229
+		2 0 0.99864884174894542 47 0.001351158251054585
+		2 0 0.99895327817648649 47 0.0010467218235135078
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.99999669624048693 47 3.3037595130736008e-06
+		1 0 1
+		1 0 1
+		2 0 0.99999489444280698 47 5.1055571930191945e-06
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.99990102536685299 47 9.8974633147008717e-05
+		2 0 0.99999997047786415 47 2.9522135847059872e-08
+		1 0 1
+		1 0 1
+		2 0 0.99991349042102229 47 8.6509578977711499e-05
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.99999558289755441 47 4.4171024455863517e-06
+		2 0 0.98753129411488771 47 0.012468705885112286
+		2 0 0.97094401717185974 47 0.029055982828140259
+		2 0 0.99284323444589972 47 0.007156765554100275
+		2 0 0.80562788248062134 47 0.19437211751937866
+		2 0 0.7446044385433197 47 0.2553955614566803
+		2 0 0.82885397970676422 47 0.17114602029323578
+		2 0 0.4964447021484375 47 0.5035552978515625
+		2 0 0.4498298168182373 47 0.5501701831817627
+		2 0 0.50470119714736938 47 0.49529880285263062
+		2 0 0.13127624988555908 47 0.86872375011444092
+		2 0 0.1018451452255249 47 0.8981548547744751
+		2 0 0.15202569961547852 47 0.84797430038452148
+		1 47 1
+		1 47 1
+		2 0 0.0059356689453125 47 0.9940643310546875
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		2 1 0.20000000298023224 47 0.79999999701976776
+		2 1 0.40000000596046448 47 0.59999999403953552
+		2 1 0.20000000298023224 47 0.79999999701976776
+		1 47 1
+		2 1 0.20000000298023224 47 0.79999999701976776
+		2 1 0.25600001215934753 47 0.74399998784065247
+		2 1 0.1679999977350235 47 0.8320000022649765
+		1 47 1
+		1 47 1
+		2 1 0.14399999380111694 47 0.85600000619888306
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.9999790996498632 47 2.0900350136798806e-05
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.99862535367719829 47 0.0013746463228017092
+		2 0 0.9965625531040132 47 0.0034374468959867954
+		2 0 0.99706023372709751 47 0.0029397662729024887
+		2 0 0.99765748484060168 47 0.0023425151593983173
+		2 0 0.99972328203148209 47 0.00027671796851791441
+		2 0 0.9994171696016565 47 0.00058283039834350348
+		2 0 0.99999979941429729 47 2.0058570271430654e-07
+		2 0 0.99991008926735958 47 8.9910732640419155e-05
+		2 0 0.99980785716616083 47 0.00019214283383917063
+		2 0 0.99996723572985502 47 3.2764270144980401e-05
+		2 0 0.98868080880492926 47 0.011319191195070744
+		2 0 0.99980121770931873 47 0.00019878229068126529
+		2 0 0.99601782439276576 47 0.0039821756072342396
+		2 0 0.9948828793130815 47 0.0051171206869184971
+		2 0 0.99634186294861138 47 0.0036581370513886213
+		2 0 0.98981656040996313 47 0.010183439590036869
+		2 0 0.99950459512183443 47 0.00049540487816557288
+		2 0 0.97949425131082535 47 0.020505748689174652
+		2 0 0.95759860053658485 47 0.042401399463415146
+		2 0 0.9452652595937252 47 0.054734740406274796
+		2 0 0.92372327297925949 47 0.076276727020740509
+		2 0 0.9122842401266098 47 0.087715759873390198
+		2 0 0.91702942550182343 47 0.082970574498176575
+		2 0 0.90918797254562378 47 0.090812027454376221
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.99999811113229953 47 1.8888677004724741e-06
+		1 0 1
+		2 0 0.99999667780821255 47 3.3221917874470819e-06
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.99956135585671291 47 0.00043864414328709245
+		2 0 0.99978114033001475 47 0.00021885966998524964
+		1 0 1
+		2 0 0.99789125774987042 47 0.0021087422501295805
+		1 0 1
+		2 0 0.99468950228765607 47 0.0053104977123439312
+		2 0 0.62772098183631897 47 0.37227901816368103
+		2 0 0.49405884742736816 47 0.50594115257263184
+		2 0 0.71981942653656006 47 0.28018057346343994
+		2 0 0.58154764771461487 47 0.41845235228538513
+		2 0 0.82713997364044189 47 0.17286002635955811
+		2 0 0.61950159072875977 47 0.38049840927124023
+		2 0 0.91411135345697403 47 0.08588864654302597
+		2 0 0.64999988675117493 47 0.35000011324882507
+		2 0 0.95455620810389519 47 0.045443791896104813
+		2 0 0.68856725096702576 47 0.31143274903297424
+		2 0 0.9809506144374609 47 0.019049385562539101
+		2 0 0.766513392329216 47 0.233486607670784
+		2 0 0.98024177737534046 47 0.019758222624659538
+		2 0 0.78848835825920105 47 0.21151164174079895
+		2 0 0.99067513737827539 47 0.0093248626217246056
+		2 0 0.81459738314151764 47 0.18540261685848236
+		2 0 0.97941183857619762 47 0.020588161423802376
+		2 0 0.95237500593066216 47 0.047624994069337845
+		2 0 0.94346459582448006 47 0.056535404175519943
+		2 0 0.94428646564483643 47 0.055713534355163574
+		2 0 0.92509368062019348 47 0.074906319379806519
+		2 0 0.96999991871416569 47 0.030000081285834312
+		2 0 0.91320338845252991 47 0.086796611547470093
+		2 0 0.96470226347446442 47 0.035297736525535583
+		2 0 0.99415588704869151 47 0.0058441129513084888
+		2 0 0.87762511521577835 47 0.12237488478422165
+		2 0 0.20995110273361206 47 0.79004889726638794
+		2 0 0.11194819211959839 47 0.88805180788040161
+		2 0 0.35393607616424561 47 0.64606392383575439
+		2 0 0.22397094964981079 47 0.77602905035018921
+		2 0 0.52533185482025146 47 0.47466814517974854
+		2 0 0.28614789247512817 47 0.71385210752487183
+		2 0 0.62434348464012146 47 0.37565651535987854
+		2 0 0.30506294965744019 47 0.69493705034255981
+		2 0 0.68713459372520447 47 0.31286540627479553
+		2 0 0.32363647222518921 47 0.67636352777481079
+		2 0 0.76067580282688141 47 0.23932419717311859
+		2 0 0.74234163761138916 47 0.25765836238861084
+		2 0 0.46852964162826538 47 0.53147035837173462
+		2 0 0.37806499004364014 47 0.62193500995635986
+		2 0 0.7500288188457489 47 0.2499711811542511
+		2 0 0.35144704580307007 47 0.64855295419692993
+		2 0 0.7930196076631546 47 0.2069803923368454
+		2 0 0.68909776210784912 47 0.31090223789215088
+		2 0 0.74223801493644714 47 0.25776198506355286
+		2 0 0.65567946434020996 47 0.34432053565979004
+		2 0 0.69771715998649597 47 0.30228284001350403
+		2 0 0.65121352672576904 47 0.34878647327423096
+		2 0 0.67268922924995422 47 0.32731077075004578
+		2 0 0.62969034910202026 47 0.37030965089797974
+		2 0 0.70638227462768555 47 0.29361772537231445
+		2 0 0.56008467078208923 47 0.43991532921791077
+		2 0 0.28024822473526001 47 0.71975177526473999
+		2 0 0.31595206260681152 47 0.68404793739318848
+		2 0 0.0081063508987426758 47 0.99189364910125732
+		1 0 0.010908126831054688;
+	setAttr ".wl[863:1328].w"
+		1 47 0.98909187316894531
+		2 0 0.14973932504653931 47 0.85026067495346069
+		2 0 0.0058008432388305664 47 0.99419915676116943
+		2 0 0.084748208522796631 47 0.91525179147720337
+		2 0 0.00016915798187255859 47 0.99983084201812744
+		2 0 0.47572827339172363 47 0.52427172660827637
+		2 0 0.43997228145599365 47 0.56002771854400635
+		2 0 0.2015155553817749 47 0.7984844446182251
+		2 0 0.10213559865951538 47 0.89786440134048462
+		2 0 0.46001458168029785 47 0.53998541831970215
+		2 0 0.074500143527984619 47 0.92549985647201538
+		2 0 0.3674769401550293 47 0.6325230598449707
+		2 0 0.044279336929321289 47 0.95572066307067871
+		2 0 0.47676301002502441 47 0.52323698997497559
+		2 0 0.38413238525390625 47 0.61586761474609375
+		2 0 0.43749266862869263 47 0.56250733137130737
+		2 0 0.33998394012451172 47 0.66001605987548828
+		2 0 0.39416569471359253 47 0.60583430528640747
+		2 0 0.32957929372787476 47 0.67042070627212524
+		2 0 0.37134784460067749 47 0.62865215539932251
+		2 0 0.31830239295959473 47 0.68169760704040527
+		2 0 0.38713884353637695 47 0.61286115646362305
+		2 0 0.28192716836929321 47 0.71807283163070679
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		2 0 0.059738695621490479 47 0.94026130437850952
+		2 0 0.0061008930206298828 47 0.99389910697937012
+		1 47 1
+		1 47 1
+		2 0 0.056621015071868896 47 0.9433789849281311
+		1 47 1
+		1 47 1
+		1 47 1
+		2 0 0.17551648616790771 47 0.82448351383209229
+		2 0 0.091116964817047119 47 0.90888303518295288
+		1 47 1
+		1 47 1
+		2 0 0.18931633234024048 47 0.81068366765975952
+		1 47 1
+		2 0 0.076735615730285645 47 0.92326438426971436
+		2 0 0.043246805667877197 47 0.9567531943321228
+		2 0 0.0047484040260314941 47 0.99525159597396851
+		2 0 0.0070587992668151855 47 0.99294120073318481
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		2 1 0.039999999105930328 47 0.96000000089406967
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		2 1 0.20000000298023224 47 0.79999999701976776
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1;
+	setAttr ".wl[1329:1813].w"
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		2 0 0.21194362640380859 47 0.78805637359619141
+		2 0 0.3133355975151062 47 0.6866644024848938
+		2 0 0.0040343403816223145 47 0.99596565961837769
+		1 47 1
+		2 0 0.1809079647064209 47 0.8190920352935791
+		2 0 0.00035130977630615234 47 0.99964869022369385
+		2 0 0.22769474983215332 47 0.77230525016784668
+		1 47 1
+		2 0 0.3022453784942627 47 0.6977546215057373
+		2 0 0.14584869146347046 47 0.85415130853652954
+		2 0 0.015928447246551514 47 0.98407155275344849
+		2 0 0.34967869520187378 47 0.65032130479812622
+		2 0 0.33279752731323242 47 0.66720247268676758
+		2 0 0.49476820230484009 47 0.50523179769515991
+		2 0 0.62295615673065186 47 0.37704384326934814
+		2 0 0.50698882341384888 47 0.49301117658615112
+		2 0 0.87085627019405365 47 0.12914372980594635
+		1 0 0.87901681661605835;
+	setAttr ".wl[1813:2275].w"
+		1 47 0.12098318338394165
+		2 0 0.99929341999813914 47 0.00070658000186085701
+		2 0 0.9967527047265321 47 0.0032472952734678984
+		1 0 1
+		1 0 1
+		2 0 0.0012438297271728516 47 0.99875617027282715
+		2 0 0.027792394161224365 47 0.97220760583877563
+		1 0 1
+		2 0 0.0055363178253173828 47 0.99446368217468262
+		1 0 1
+		2 0 0.76000000536441803 47 0.23999999463558197
+		1 47 1
+		2 0 0.0044844150543212891 47 0.99551558494567871
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		2 0 0.44074481725692749 47 0.55925518274307251
+		2 0 0.37977457046508789 47 0.62022542953491211
+		2 0 0.3563658595085144 47 0.6436341404914856
+		2 0 0.23639410734176636 47 0.76360589265823364
+		2 0 0.55222004652023315 47 0.44777995347976685
+		2 0 0.45073789358139038 47 0.54926210641860962
+		1 0 1
+		1 0 1
+		1 0 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		2 0 9.3996524810791016e-05 47 0.99990600347518921
+		2 0 0.0016665458679199219 47 0.99833345413208008
+		2 0 0.98741043265908957 47 0.012589567340910435
+		2 0 0.9882352938875556 47 0.011764706112444401
+		2 0 0.017018675804138184 47 0.98298132419586182
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		2 0 0.6280079185962677 47 0.3719920814037323
+		2 0 0.79697932302951813 47 0.20302067697048187
+		2 0 0.48118245601654053 47 0.51881754398345947
+		2 0 0.88029308617115021 47 0.11970691382884979
+		2 0 0.99605759978294373 47 0.0039424002170562744
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 47 1
+		1 47 1
+		1 0 1
+		2 0 0.79124855995178223 47 0.20875144004821777
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		2 0 0.58039215207099915 47 0.41960784792900085
+		1 0 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		2 0 0.78339004516601562 47 0.21660995483398438
+		2 0 0.53275007009506226 47 0.46724992990493774
+		2 0 0.071254730224609375 47 0.92874526977539062
+		1 0 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		2 0 0.99919190746732056 47 0.00080809253267943859
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.7559887021780014 47 0.2440112978219986
+		2 0 0.99463773565366864 47 0.005362264346331358
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		2 0 0.42380064725875854 47 0.57619935274124146
+		2 0 0.2743384838104248 47 0.7256615161895752
+		2 0 0.37765425443649292 47 0.62234574556350708
+		2 0 0.58557701110839844 47 0.41442298889160156
+		2 0 0.23255127668380737 47 0.76744872331619263
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 47 1
+		1 0 1
+		1 0 1
+		2 0 4.0948390960693359e-05 47 0.99995905160903931
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1;
+	setAttr ".wl[2276:2744].w"
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.99200000055134296 47 0.0079999994486570358
+		2 0 0.87359999120235443 47 0.12640000879764557
+		2 0 0.61599999666213989 47 0.38400000333786011
+		2 0 0.25440001487731934 47 0.74559998512268066
+		2 0 0.040000021457672119 47 0.95999997854232788
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.99200000055134296 47 0.0079999994486570358
+		2 0 0.89919999241828918 47 0.10080000758171082
+		2 0 0.64639997482299805 47 0.35360002517700195
+		2 0 0.26239997148513794 47 0.73760002851486206
+		2 0 0.040000021457672119 47 0.95999997854232788
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.96799999848008156 47 0.032000001519918442
+		2 0 0.81599998474121094 47 0.18400001525878906
+		2 0 0.53919997811317444 47 0.46080002188682556
+		2 0 0.19519996643066406 47 0.80480003356933594
+		2 0 0.040000021457672119 47 0.95999997854232788
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.99200000055134296 47 0.0079999994486570358
+		2 0 0.9439999982714653 47 0.056000001728534698
+		2 0 0.7263999879360199 47 0.2736000120639801
+		2 0 0.34880000352859497 47 0.65119999647140503
+		2 0 0.12000000476837158 47 0.87999999523162842
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.99200000055134296 47 0.0079999994486570358
+		2 0 0.9336533322930336 47 0.0663466677069664
+		2 0 0.6096000075340271 47 0.3903999924659729
+		2 0 0.21439999341964722 47 0.78560000658035278
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.99200000055134296 47 0.0079999994486570358
+		2 0 0.96000000089406967 47 0.039999999105930328
+		2 0 0.62079998850822449 47 0.37920001149177551
+		2 0 0.13440001010894775 47 0.86559998989105225
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.79999999701976776 47 0.20000000298023224
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.79999999701976776 47 0.20000000298023224
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.79999999701976776 47 0.20000000298023224
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1;
+	setAttr ".wl[2745:3218].w"
+		1 0 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.76799999177455902 47 0.23200000822544098
+		2 0 0.19999998807907104 47 0.80000001192092896
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.99200000055134296 47 0.0079999994486570358
+		2 0 0.71680000424385071 47 0.28319999575614929
+		2 0 0.27999997138977051 47 0.72000002861022949
+		2 0 0.040000021457672119 47 0.95999997854232788
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.99200000055134296 47 0.0079999994486570358
+		2 0 0.9439999982714653 47 0.056000001728534698
+		2 0 0.68160000443458557 47 0.31839999556541443
+		2 0 0.27039998769760132 47 0.72960001230239868
+		2 0 0.040000021457672119 47 0.95999997854232788
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.99200000055134296 47 0.0079999994486570358
+		2 0 0.93549803644418716 47 0.064501963555812836
+		2 0 0.66239997744560242 47 0.33760002255439758
+		2 0 0.26239997148513794 47 0.73760002851486206
+		2 0 0.040000021457672119 47 0.95999997854232788
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.99200000055134296 47 0.0079999994486570358
+		2 0 0.90239999443292618 47 0.097600005567073822
+		2 0 0.65439999103546143 47 0.34560000896453857
+		2 0 0.26239997148513794 47 0.73760002851486206
+		2 0 0.040000021457672119 47 0.95999997854232788
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.99200000055134296 47 0.0079999994486570358
+		2 0 0.90239999443292618 47 0.097600005567073822
+		2 0 0.65439999103546143 47 0.34560000896453857
+		2 0 0.26239997148513794 47 0.73760002851486206
+		2 0 0.040000021457672119 47 0.95999997854232788
+		1 47 1
+		1 47 1
+		1 47 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1;
+	setAttr ".wl[3219:3718].w"
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1;
+	setAttr ".wl[3719:4198].w"
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		2 1 0.80000001192092896 47 0.19999998807907104
+		2 1 0.80000001192092896 47 0.19999998807907104
+		1 1 1
+		1 1 1
+		1 1 1
+		2 1 0.80000001192092896 47 0.19999998807907104
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		2 1 0.76800000667572021 47 0.23199999332427979
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		2 1 0.80000001192092896 47 0.19999998807907104
+		2 1 0.80000001192092896 47 0.19999998807907104
+		2 1 0.80000001192092896 47 0.19999998807907104
+		1 1 1
+		2 1 0.80000001192092896 47 0.19999998807907104
+		1 1 1
+		2 1 0.80000001192092896 47 0.19999998807907104
+		2 1 0.36666667461395264 47 0.63333332538604736
+		1 1 1
+		2 1 0.60000002384185791 47 0.39999997615814209
+		2 1 0.3333333432674408 47 0.6666666567325592
+		1 47 1
+		2 0 0.059312939643859863 47 0.94068706035614014
+		1 47 1
+		2 0 0.029728949069976807 47 0.97027105093002319
+		1 47 1
+		1 47 1
+		1 0 1
+		1 47 1
+		2 0 0.16860347986221313 47 0.83139652013778687
+		2 0 0.32392054796218872 47 0.67607945203781128
+		1 47 1
+		1 47 1
+		2 0 0.65490195155143738 47 0.34509804844856262
+		2 0 0.96470588073134422 47 0.035294119268655777
+		1 47 1
+		2 0 0.058823525905609131 47 0.94117647409439087
+		1 47 1
+		1 47 1
+		2 0 0.27681660652160645 47 0.72318339347839355
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1;
+	setAttr ".wl[4199:4642].w"
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.89180468022823334 47 0.10819531977176666
+		2 0 0.99961217172676697 47 0.00038782827323302627
+		1 0 1
+		1 0 1
+		1 0 1
+		2 0 0.99379853578284383 47 0.0062014642171561718
+		2 0 0.79846391081809998 47 0.20153608918190002
+		1 0 1
+		2 0 0.82550740242004395 47 0.17449259757995605
+		2 0 0.61202958226203918 47 0.38797041773796082
+		3 0 0.00061511993408203125 1 0.066303856670856476 47 0.93308102339506149
+		2 1 0.013095238246023655 47 0.98690476175397635
+		2 1 0.077910058200359344 47 0.92208994179964066
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		2 0 0.47312837839126587 47 0.52687162160873413
+		2 0 0.38227885961532593 47 0.61772114038467407
+		2 0 0.79999999701976776 47 0.20000000298023224
+		1 0 1
+		2 0 0.99971575333620422 47 0.00028424666379578412
+		2 0 0.99999559622392553 47 4.4037760744686238e-06
+		2 0 0.95722781866788864 47 0.042772181332111359
+		2 0 0.85700340569019318 47 0.14299659430980682
+		1 47 1
+		1 47 1
+		2 0 0.0012707114219665527 47 0.99872928857803345
+		2 0 0.11801475286483765 47 0.88198524713516235
+		2 0 0.038980066776275635 47 0.96101993322372437
+		2 0 0.14908653497695923 47 0.85091346502304077
+		2 0 0.69428542256355286 47 0.30571457743644714
+		2 0 0.55888533592224121 47 0.44111466407775879
+		2 0 0.0078431367874145508 47 0.99215686321258545
+		1 47 1
+		2 0 0.033153533935546875 47 0.96684646606445312
+		2 0 0.25848233699798584 47 0.74151766300201416
+		2 0 0.18395280838012695 47 0.81604719161987305
+		2 0 0.31228446960449219 47 0.68771553039550781
+		2 0 0.99954226662521251 47 0.00045773337478749454
+		2 0 0.75937364995479584 47 0.24062635004520416
+		2 0 0.68867179751396179 47 0.31132820248603821
+		1 0 1
+		2 0 0.95344023779034615 47 0.046559762209653854
+		2 0 0.98514454439282417 47 0.014855455607175827
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		2 1 0.20000000298023224 47 0.79999999701976776
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		2 0 0.020291626453399658 47 0.97970837354660034
+		2 0 0.040825903415679932 47 0.95917409658432007
+		2 0 0.030157923698425293 47 0.96984207630157471
+		2 0 0.39895570278167725 47 0.60104429721832275
+		2 0 0.50416359305381775 47 0.49583640694618225
+		2 0 0.38552320003509521 47 0.61447679996490479
+		1 0 1
+		1 47 1
+		1 47 1
+		1 47 1
+		2 0 3.6835670471191406e-05 47 0.99996316432952881
+		1 47 1
+		1 47 1
+		1 47 1
+		2 1 0.20000000298023224 47 0.79999999701976776
+		2 1 0.28799998760223389 47 0.71200001239776611
+		1 47 1
+		1 47 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 47 1
+		1 0 1
+		2 0 0.39974617958068848 47 0.60025382041931152
+		2 0 0.98658677656203508 47 0.013413223437964916
+		2 0 0.62119397521018982 47 0.37880602478981018
+		1 0 1
+		1 0 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		2 1 0.11555555462837219 47 0.88444444537162781
+		2 1 0.10214285552501678 47 0.89785714447498322
+		2 1 0.10214285552501678 47 0.89785714447498322
+		2 1 0.075000002980232239 47 0.92499999701976776
+		2 1 0.33371427655220032 47 0.66628572344779968
+		2 1 0.34333333373069763 47 0.65666666626930237
+		2 1 0.32199999690055847 47 0.67800000309944153
+		2 1 0.35400000214576721 47 0.64599999785423279
+		2 1 0.3059999942779541 47 0.6940000057220459
+		1 47 1
+		2 1 0.20000000298023224 47 0.79999999701976776
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1;
+	setAttr ".wl[4643:5142].w"
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1;
+	setAttr ".wl[5143:5641].w"
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		2 0 0.021107673645019531 1 0.97889232635498047
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1;
+	setAttr ".wl[5642:6141].w"
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1;
+	setAttr ".wl[6142:6641].w"
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1;
+	setAttr ".wl[6642:7141].w"
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1;
+	setAttr ".wl[7142:7641].w"
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1;
+	setAttr ".wl[7642:8110].w"
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 1 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1
+		1 47 1;
+	setAttr -s 48 ".pm";
+	setAttr ".pm[0]" -type "matrix" 8.4082961374925607e-16 -4.2843385361912713e-16 1 -0
+		 0.99982498789680929 0.01870811527509654 -8.7867639658029534e-16 0 -0.01870811527509654 0.99982498789680929 5.1612906923197561e-16 -0
+		 -1.7118303068251015 -0.10009764089159928 1.4704019191778672e-15 1;
+	setAttr ".pm[1]" -type "matrix" 7.3287157259924977e-16 -5.9451599167773495e-16 0.99999999999999967 -0
+		 0.98170378003752723 -0.19041451693615821 -8.7867639658029495e-16 0 0.19041451693615824 0.98170378003752756 5.1612906923197541e-16 -0
+		 -2.4606658927331688 0.47104663472473313 1.0705296046060858e-15 1;
+	setAttr ".pm[2]" -type "matrix" 0.47578014282448433 -0.018540316066463509 -0.87936881476094475 -0
+		 -0.87857700674976824 0.037338091270717674 -0.47613896096714975 0 0.041661719894055475 0.9991306839550147 0.0014756270037074512 -0
+		 1.8880784423486967 -0.14039513650475535 1.3375577250928126 1;
+	setAttr ".pm[3]" -type "matrix" 0.47578014282448411 -0.018540316066463513 -0.87936881476094508 -0
+		 -0.8785770067497678 0.037338091270717674 -0.47613896096714992 0 0.041661719894055448 0.99913068395501492 0.0014756270037074512 -0
+		 1.4299591693163223 -0.14039513650475516 1.337557725092813 1;
+	setAttr ".pm[4]" -type "matrix" 0.46310114992701251 -0.82920789109764637 0.31297220048699481 -0
+		 -0.85456106718566804 -0.51140932503579517 -0.090475879199504811 0 0.23508021479224842 -0.22555437394966532 -0.94544302684265635 -0
+		 0.90937739451175503 1.3624463232020563 0.08949780705004208 1;
+	setAttr ".pm[5]" -type "matrix" -0.32661520060831573 -0.55234337543517154 0.76696760449478452 0
+		 -0.46520623997044153 -0.61242395430751206 -0.63915573570367967 0 0.82274276965777737 -0.56555609430296916 -0.056926612165292025 -0
+		 0.66565270555536582 1.3842816958149706 0.41146015518193346 1;
+	setAttr ".pm[6]" -type "matrix" -0.2602924900057299 0.30887169514959073 0.91479292497375264 -0
+		 -0.66289017044933396 -0.74603802443735945 0.063276283197205505 0 0.70201455937057855 -0.58993689664998727 0.3989361056644436 -0
+		 0.91038298801545914 1.0121205948806575 -0.8027137165768623 1;
+	setAttr ".pm[7]" -type "matrix" -0.2602924900057299 0.30887169514959073 0.9147929249737522 -0
+		 -0.66289017044933385 -0.74603802443735945 0.063276283197205463 0 0.70201455937057855 -0.58993689664998727 0.39893610566444349 -0
+		 0.88657494705904694 1.0121205948806575 -0.8027137165768623 1;
+	setAttr ".pm[8]" -type "matrix" -0.29714202362876285 -0.86278744316521105 0.40902866123321707 0
+		 -0.94804946751092989 0.21561674597062935 -0.2339051645630679 0 0.11361700993267809 -0.45728245841434917 -0.88203397229385894 -0
+		 1.4412341533191344 0.42572172941670677 0.22538499263782491 1;
+	setAttr ".pm[9]" -type "matrix" -0.38174927514509516 -0.82863611141225113 0.40942604434717533 0
+		 -0.92189764874925761 0.30968362301447006 -0.23281060729102923 0 0.066122735551246689 -0.46632418819981097 -0.88213918138976488 -0
+		 1.4490073036947149 0.28174185924298506 0.22370965038262913 1;
+	setAttr ".pm[10]" -type "matrix" -0.38174927514509516 -0.8286361114122508 0.40942604434717522 0
+		 -0.9218976487492575 0.30968362301446994 -0.23281060729102915 0 0.066122735551246661 -0.46632418819981081 -0.88213918138976444 -0
+		 1.4250184952241711 0.28174185924298495 0.22370965038262908 1;
+	setAttr ".pm[11]" -type "matrix" -0.18622627073771966 -0.97466148380987028 0.12391435778254709 0
+		 -0.98233628182752575 0.18235695410080666 -0.041968687093417188 0 0.018308617981439228 -0.12954124157431865 -0.99140499355157141 -0
+		 1.430033858335003 0.47787308673951889 0.16349921448312962 1;
+	setAttr ".pm[12]" -type "matrix" -0.37097443970611915 -0.79383003832026067 0.48188363257655981 -0
+		 -0.92414755797725046 0.36658150448071403 -0.10756064176703564 0 -0.091264758638869389 -0.48523383108879203 -0.86960845959401656 0
+		 1.4729291010033339 0.18304491484807284 -0.02852577601558098 1;
+	setAttr ".pm[13]" -type "matrix" -0.37097443970611904 -0.79383003832026078 0.48188363257655981 -0
+		 -0.92414755797725023 0.36658150448071403 -0.10756064176703563 0 -0.091264758638869362 -0.48523383108879203 -0.86960845959401645 0
+		 1.4536255911782863 0.18304491484807275 -0.028525776015581084 1;
+	setAttr ".pm[14]" -type "matrix" -0.15437115065213153 -0.97723901751232556 0.14551099785885072 -0
+		 -0.97634144150784574 0.17345470115277831 0.12911567001095206 0 -0.1514164371549982 -0.12213668285794436 -0.98089535285867246 0
+		 1.4283567183547847 0.48624517832885539 -0.1156423562125358 1;
+	setAttr ".pm[15]" -type "matrix" -0.43005158302606744 -0.86225059317258212 -0.26754354881084347 -0
+		 -0.90092107795085119 0.39074566353191176 0.18883600751678023 0 -0.058282477989910667 0.32224484635837591 -0.94486052502727502 -0
+		 1.4819067264417523 0.052937864668500083 0.093675239427740406 1;
+	setAttr ".pm[16]" -type "matrix" -0.43005158302606733 -0.86225059317258201 -0.26754354881084347 -0
+		 -0.90092107795085075 0.39074566353191165 0.1888360075167802 0 -0.058282477989910639 0.32224484635837586 -0.94486052502727491 -0
+		 1.4560996402332285 0.052937864668500575 0.093675239427740586 1;
+	setAttr ".pm[17]" -type "matrix" -0.13537769807407657 -0.97523922189185175 -0.17487520964372355 -0
+		 -0.94894899772061148 0.076872295077717812 0.30591902519217068 0 -0.28490117337281679 0.20736226834517488 -0.93585907650539546 -0
+		 1.4055074647483876 0.56096469577755526 -0.16762783099362566 1;
+	setAttr ".pm[18]" -type "matrix" -0.28632166666292619 -0.71458935325477002 -0.63826480352146198 -0
+		 -0.94667325056526552 0.10826440420032162 0.30346099493565942 0 -0.14774863743383582 0.69111567410823183 -0.70748107051592946 -0
+		 1.4691967882791996 0.27744066319370864 0.13470982699348738 1;
+	setAttr ".pm[19]" -type "matrix" -0.28632166666292608 -0.71458935325477002 -0.63826480352146187 -0
+		 -0.94667325056526519 0.10826440420032162 0.30346099493565942 0 -0.14774863743383576 0.69111567410823183 -0.70748107051592946 -0
+		 1.4522695968842141 0.27744066319370869 0.13470982699348752 1;
+	setAttr ".pm[20]" -type "matrix" 0.47578014282448494 -0.018540316066463967 -0.8793688147609442 -0
+		 0.87857700674976802 -0.037338091270717223 0.47613896096715019 0 -0.041661719894055253 -0.99913068395501448 -0.0014756270037069856 0
+		 -1.8880805943017465 0.14039527015090256 -1.3375584939563816 1;
+	setAttr ".pm[21]" -type "matrix" 0.47578014282448472 -0.018540316066463967 -0.87936881476094431 -0
+		 0.87857700674976769 -0.037338091270717223 0.47613896096715019 0 -0.041661719894055239 -0.99913068395501459 -0.001475627003706985 0
+		 -1.4299552504484698 0.14039527015090281 -1.3375584939563816 1;
+	setAttr ".pm[22]" -type "matrix" 0.46310114992701296 -0.82920789109764637 0.31297220048699426 -0
+		 0.85456106718566804 0.51140932503579539 0.090475879199504713 0 -0.23508021479224844 0.22555437394966452 0.94544302684265646 -0
+		 -0.90937433888177932 -1.3624475712122099 -0.089496874265846904 1;
+	setAttr ".pm[23]" -type "matrix" -0.32661520060831628 -0.55234337543517209 0.76696760449478407 -0
+		 0.46520623997044142 0.61242395430751206 0.63915573570367945 -0 -0.82274276965777782 0.56555609430296938 0.056926612165292094 -0
+		 -0.66565427827664603 -1.3842846125088395 -0.41145844712575463 1;
+	setAttr ".pm[24]" -type "matrix" -0.26029249000573085 0.3088716951495904 0.91479292497375231 -0
+		 0.66289017044933363 0.74603802443735934 -0.063276283197205407 0 -0.70201455937057922 0.58993689664998727 -0.39893610566444365 0
+		 -0.91038620677589921 -1.0121234918924846 0.80271668865834434 1;
+	setAttr ".pm[25]" -type "matrix" -0.26029249000573085 0.3088716951495904 0.91479292497375198 -0
+		 0.66289017044933363 0.74603802443735945 -0.063276283197205394 0 -0.70201455937057911 0.58993689664998739 -0.39893610566444349 0
+		 -0.8865799979948823 -1.0121247051154161 0.80271663628739942 1;
+	setAttr ".pm[26]" -type "matrix" -0.29714202362876369 -0.86278744316521339 0.4090286612332138 -0
+		 0.948049467510931 -0.21561674597062983 0.23390516456306762 -0 -0.11361700993267923 0.45728245841434639 0.88203397229386082 -0
+		 -1.4412391732472418 -0.42572393260283958 -0.22538529688457243 1;
+	setAttr ".pm[27]" -type "matrix" -0.38174927514509621 -0.82863611141225257 0.409426044347172 -0
+		 0.92189764874925895 -0.30968362301447017 0.23281060729102862 -0 -0.066122735551247799 0.46632418819980787 0.88213918138976644 -0
+		 -1.4490120258321486 -0.28174359733433707 -0.22371001725783632 1;
+	setAttr ".pm[28]" -type "matrix" -0.3817492751450961 -0.82863611141225268 0.40942604434717206 -0
+		 0.92189764874925872 -0.30968362301447022 0.23281060729102868 -0 -0.066122735551247785 0.46632418819980803 0.88213918138976677 -0
+		 -1.425019101070726 -0.28174359733433668 -0.22371001725783632 1;
+	setAttr ".pm[29]" -type "matrix" -0.18622627073772052 -0.97466148380987006 0.12391435778254725 -0
+		 0.98233628182752641 -0.18235695410080649 0.041968687093417896 -0 -0.018308617981440067 0.12954124157431879 0.99140499355157163 -0
+		 -1.4300334318084509 -0.47787566908429452 -0.16349889209619098 1;
+	setAttr ".pm[30]" -type "matrix" -0.37097443970612032 -0.79383003832026178 0.48188363257655936 -0
+		 0.92414755797725168 -0.36658150448071397 0.10756064176703609 0 0.091264758638868515 0.48523383108879176 0.86960845959401833 -0
+		 -1.4729274828951135 -0.18304883319815105 0.0285272846674577 1;
+	setAttr ".pm[31]" -type "matrix" -0.37097443970612032 -0.79383003832026144 0.48188363257655914 -0
+		 0.92414755797725179 -0.36658150448071392 0.10756064176703606 0 0.091264758638868529 0.4852338310887917 0.86960845959401789 -0
+		 -1.4536325754689228 -0.18304883319815032 0.028526572323087779 1;
+	setAttr ".pm[32]" -type "matrix" -0.15437115065213247 -0.977239017512326 0.14551099785884977 -0
+		 0.97634144150784774 -0.17345470115277825 -0.12911567001095153 0 0.15141643715499759 0.12213668285794305 0.98089535285867413 -0
+		 -1.4283552728586075 -0.48624836683723005 0.11564224348278337 1;
+	setAttr ".pm[33]" -type "matrix" -0.43005158302606888 -0.86225059317258224 -0.26754354881084397 0
+		 0.90092107795085297 -0.39074566353191187 -0.18883600751677998 0 0.058282477989910021 -0.32224484635837636 0.94486052502727635 -0
+		 -1.4819127312276548 -0.052938993705531942 -0.093676648313522043 1;
+	setAttr ".pm[34]" -type "matrix" -0.43005158302606872 -0.86225059317258246 -0.26754354881084408 0
+		 0.90092107795085252 -0.39074566353191192 -0.18883600751678001 0 0.05828247798990998 -0.32224484635837641 0.94486052502727669 -0
+		 -1.4561059468499757 -0.052939229548543264 -0.093676816953943559 1;
+	setAttr ".pm[35]" -type "matrix" -0.1353776980740774 -0.97523922189185241 -0.17487520964372374 0
+		 0.94894899772061303 -0.076872295077718034 -0.30591902519217007 0 0.28490117337281623 -0.20736226834517554 0.93585907650539701 -0
+		 -1.4055068495044583 -0.56096736996092134 0.16762651396023362 1;
+	setAttr ".pm[36]" -type "matrix" -0.28632166666292724 -0.71458935325476991 -0.63826480352146253 0
+		 0.9466732505652663 -0.10826440420032214 -0.30346099493565931 0 0.14774863743383509 -0.6911156741082326 0.70748107051593034 -0
+		 -1.4691963338652028 -0.27744297074598012 -0.13471274784046125 1;
+	setAttr ".pm[37]" -type "matrix" -0.28632166666292724 -0.7145893532547698 -0.63826480352146253 0
+		 0.9466732505652663 -0.10826440420032211 -0.30346099493565926 0 0.14774863743383507 -0.69111567410823238 0.70748107051593034 -0
+		 -1.4522733079306096 -0.2774429707459804 -0.13471274784046125 1;
+	setAttr ".pm[38]" -type "matrix" -2.2204460492503131e-16 2.2204460492503131e-16 -1 0
+		 -1 -4.9303806576313238e-32 2.2204460492503131e-16 0 4.9303806576313238e-32 1 2.2204460492503131e-16 -0
+		 1.7134033540073614 -0.068055003881454468 -3.9556321726781721e-16 1;
+	setAttr ".pm[39]" -type "matrix" 0.079311616304793955 0.024285213542292825 -0.99655401053948267 -0
+		 -0.99561989509274607 0.051575965722396852 -0.077980409432829106 0 0.049504464592909782 0.9983737517398017 0.028269414963206473 -0
+		 1.5146874417420255 -0.15631476220471749 0.25820819497815445 1;
+	setAttr ".pm[40]" -type "matrix" 0.07403258521023165 -0.037406956635944025 0.99655401053948278 -0
+		 -0.98990800095925935 0.11832668921900688 0.077980409432829093 0 -0.12083594648916723 -0.99226987972713565 -0.028269414963206355 -0
+		 0.91546920901670614 0.00079078545491810559 -0.25820819497815434 1;
+	setAttr ".pm[41]" -type "matrix" 0.065223566994666013 -0.051244418097641783 -0.99655401053948289 -0
+		 -0.52615248882273435 0.84680730644600122 -0.077980409432828995 0 0.84788527809729997 0.52942553335053966 0.028269414963206417 -0
+		 0.066727947090874609 -0.14472087990058655 0.25820819497815445 1;
+	setAttr ".pm[42]" -type "matrix" 0.065223566994666013 -0.051244418097641777 -0.99655401053948367 -0
+		 -0.52615248882273447 0.84680730644600088 -0.077980409432829051 0 0.84788527809729997 0.52942553335053966 0.028269414963206438 -0
+		 -0.15855705955565719 -0.14472087990058674 0.25820819497815484 1;
+	setAttr ".pm[43]" -type "matrix" 0.074032585210232441 -0.037406956635944275 0.99655401053948256 -0
+		 0.98990800095926035 -0.11832668921900789 -0.077980409432829828 0 0.12083594648916825 0.99226987972713632 0.028269414963206407 -0
+		 -0.91546933294292232 -0.000790777021155141 0.25820793756955562 1;
+	setAttr ".pm[44]" -type "matrix" 0.065223566994666471 -0.051244418097642408 -0.99655401053948278 -0
+		 0.52615248882273447 -0.84680730644600111 0.077980409432829731 0 -0.84788527809729997 -0.5294255333505391 -0.02826941496320649 0
+		 -0.066727967198763047 0.14472090302012108 -0.25820793756955585 1;
+	setAttr ".pm[45]" -type "matrix" 0.06522356699466654 -0.051244418097642429 -0.996554010539483 -0
+		 0.52615248882273513 -0.84680730644600144 0.077980409432829731 0 -0.84788527809730097 -0.52942553335053932 -0.028269414963206493 0
+		 0.15855728392007926 0.14472090302012036 -0.25820793756955568 1;
+	setAttr ".pm[46]" -type "matrix" 0.079311616304794746 0.024285213542292881 -0.99655401053948256 -0
+		 0.99561989509274662 -0.051575965722396623 0.077980409432829828 0 -0.049504464592909511 -0.99837375173980236 -0.028269414963206542 0
+		 -1.5146872428602929 0.15631477494825943 -0.25820793756955562 1;
+	setAttr ".pm[47]" -type "matrix" 8.9154958177065484e-16 -3.0933695144490615e-16 0.99999999999999967 -0
+		 0.98785845948433604 0.15535657058919128 -8.7867639658029485e-16 0 -0.15535657058919131 0.98785845948433593 5.1612906923197531e-16 -0
+		 -2.1297182775009018 -0.3952648552315503 1.4704019191778662e-15 1;
+	setAttr ".gm" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 1.57319734485781 0 1;
+	setAttr -s 48 ".ma";
+	setAttr -s 48 ".dpf[0:47]"  4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 
+		4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4;
+	setAttr -s 48 ".lw";
+	setAttr -s 48 ".lw";
+	setAttr ".mmi" yes;
+	setAttr ".mi" 5;
+	setAttr ".bm" 3;
+	setAttr ".ucm" yes;
+	setAttr -s 48 ".ifcl";
+	setAttr -s 48 ".ifcl";
+createNode skinCluster -n "skinCluster3";
+	rename -uid "F9F1DDD5-9940-E6B9-4189-FB87A3042865";
+	setAttr -s 172 ".wl";
+	setAttr ".wl[0:171].w"
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1
+		1 0 1;
+	setAttr -s 48 ".pm";
+	setAttr ".pm[0]" -type "matrix" 8.4082961374925607e-16 -4.2843385361912713e-16 1 -0
+		 0.99982498789680929 0.01870811527509654 -8.7867639658029534e-16 0 -0.01870811527509654 0.99982498789680929 5.1612906923197561e-16 -0
+		 -1.7118303068251015 -0.10009764089159928 1.4704019191778672e-15 1;
+	setAttr ".pm[1]" -type "matrix" 7.3287157259924977e-16 -5.9451599167773495e-16 0.99999999999999967 -0
+		 0.98170378003752723 -0.19041451693615821 -8.7867639658029495e-16 0 0.19041451693615824 0.98170378003752756 5.1612906923197541e-16 -0
+		 -2.4606658927331688 0.47104663472473313 1.0705296046060858e-15 1;
+	setAttr ".pm[2]" -type "matrix" 0.47578014282448433 -0.018540316066463509 -0.87936881476094475 -0
+		 -0.87857700674976824 0.037338091270717674 -0.47613896096714975 0 0.041661719894055475 0.9991306839550147 0.0014756270037074512 -0
+		 1.8880784423486967 -0.14039513650475535 1.3375577250928126 1;
+	setAttr ".pm[3]" -type "matrix" 0.47578014282448411 -0.018540316066463513 -0.87936881476094508 -0
+		 -0.8785770067497678 0.037338091270717674 -0.47613896096714992 0 0.041661719894055448 0.99913068395501492 0.0014756270037074512 -0
+		 1.4299591693163223 -0.14039513650475516 1.337557725092813 1;
+	setAttr ".pm[4]" -type "matrix" 0.46310114992701251 -0.82920789109764637 0.31297220048699481 -0
+		 -0.85456106718566804 -0.51140932503579517 -0.090475879199504811 0 0.23508021479224842 -0.22555437394966532 -0.94544302684265635 -0
+		 0.90937739451175503 1.3624463232020563 0.08949780705004208 1;
+	setAttr ".pm[5]" -type "matrix" -0.32661520060831573 -0.55234337543517154 0.76696760449478452 0
+		 -0.46520623997044153 -0.61242395430751206 -0.63915573570367967 0 0.82274276965777737 -0.56555609430296916 -0.056926612165292025 -0
+		 0.66565270555536582 1.3842816958149706 0.41146015518193346 1;
+	setAttr ".pm[6]" -type "matrix" -0.2602924900057299 0.30887169514959073 0.91479292497375264 -0
+		 -0.66289017044933396 -0.74603802443735945 0.063276283197205505 0 0.70201455937057855 -0.58993689664998727 0.3989361056644436 -0
+		 0.91038298801545914 1.0121205948806575 -0.8027137165768623 1;
+	setAttr ".pm[7]" -type "matrix" -0.2602924900057299 0.30887169514959073 0.9147929249737522 -0
+		 -0.66289017044933385 -0.74603802443735945 0.063276283197205463 0 0.70201455937057855 -0.58993689664998727 0.39893610566444349 -0
+		 0.88657494705904694 1.0121205948806575 -0.8027137165768623 1;
+	setAttr ".pm[8]" -type "matrix" -0.29714202362876285 -0.86278744316521105 0.40902866123321707 0
+		 -0.94804946751092989 0.21561674597062935 -0.2339051645630679 0 0.11361700993267809 -0.45728245841434917 -0.88203397229385894 -0
+		 1.4412341533191344 0.42572172941670677 0.22538499263782491 1;
+	setAttr ".pm[9]" -type "matrix" -0.38174927514509516 -0.82863611141225113 0.40942604434717533 0
+		 -0.92189764874925761 0.30968362301447006 -0.23281060729102923 0 0.066122735551246689 -0.46632418819981097 -0.88213918138976488 -0
+		 1.4490073036947149 0.28174185924298506 0.22370965038262913 1;
+	setAttr ".pm[10]" -type "matrix" -0.38174927514509516 -0.8286361114122508 0.40942604434717522 0
+		 -0.9218976487492575 0.30968362301446994 -0.23281060729102915 0 0.066122735551246661 -0.46632418819981081 -0.88213918138976444 -0
+		 1.4250184952241711 0.28174185924298495 0.22370965038262908 1;
+	setAttr ".pm[11]" -type "matrix" -0.18622627073771966 -0.97466148380987028 0.12391435778254709 0
+		 -0.98233628182752575 0.18235695410080666 -0.041968687093417188 0 0.018308617981439228 -0.12954124157431865 -0.99140499355157141 -0
+		 1.430033858335003 0.47787308673951889 0.16349921448312962 1;
+	setAttr ".pm[12]" -type "matrix" -0.37097443970611915 -0.79383003832026067 0.48188363257655981 -0
+		 -0.92414755797725046 0.36658150448071403 -0.10756064176703564 0 -0.091264758638869389 -0.48523383108879203 -0.86960845959401656 0
+		 1.4729291010033339 0.18304491484807284 -0.02852577601558098 1;
+	setAttr ".pm[13]" -type "matrix" -0.37097443970611904 -0.79383003832026078 0.48188363257655981 -0
+		 -0.92414755797725023 0.36658150448071403 -0.10756064176703563 0 -0.091264758638869362 -0.48523383108879203 -0.86960845959401645 0
+		 1.4536255911782863 0.18304491484807275 -0.028525776015581084 1;
+	setAttr ".pm[14]" -type "matrix" -0.15437115065213153 -0.97723901751232556 0.14551099785885072 -0
+		 -0.97634144150784574 0.17345470115277831 0.12911567001095206 0 -0.1514164371549982 -0.12213668285794436 -0.98089535285867246 0
+		 1.4283567183547847 0.48624517832885539 -0.1156423562125358 1;
+	setAttr ".pm[15]" -type "matrix" -0.43005158302606744 -0.86225059317258212 -0.26754354881084347 -0
+		 -0.90092107795085119 0.39074566353191176 0.18883600751678023 0 -0.058282477989910667 0.32224484635837591 -0.94486052502727502 -0
+		 1.4819067264417523 0.052937864668500083 0.093675239427740406 1;
+	setAttr ".pm[16]" -type "matrix" -0.43005158302606733 -0.86225059317258201 -0.26754354881084347 -0
+		 -0.90092107795085075 0.39074566353191165 0.1888360075167802 0 -0.058282477989910639 0.32224484635837586 -0.94486052502727491 -0
+		 1.4560996402332285 0.052937864668500575 0.093675239427740586 1;
+	setAttr ".pm[17]" -type "matrix" -0.13537769807407657 -0.97523922189185175 -0.17487520964372355 -0
+		 -0.94894899772061148 0.076872295077717812 0.30591902519217068 0 -0.28490117337281679 0.20736226834517488 -0.93585907650539546 -0
+		 1.4055074647483876 0.56096469577755526 -0.16762783099362566 1;
+	setAttr ".pm[18]" -type "matrix" -0.28632166666292619 -0.71458935325477002 -0.63826480352146198 -0
+		 -0.94667325056526552 0.10826440420032162 0.30346099493565942 0 -0.14774863743383582 0.69111567410823183 -0.70748107051592946 -0
+		 1.4691967882791996 0.27744066319370864 0.13470982699348738 1;
+	setAttr ".pm[19]" -type "matrix" -0.28632166666292608 -0.71458935325477002 -0.63826480352146187 -0
+		 -0.94667325056526519 0.10826440420032162 0.30346099493565942 0 -0.14774863743383576 0.69111567410823183 -0.70748107051592946 -0
+		 1.4522695968842141 0.27744066319370869 0.13470982699348752 1;
+	setAttr ".pm[20]" -type "matrix" 0.47578014282448494 -0.018540316066463967 -0.8793688147609442 -0
+		 0.87857700674976802 -0.037338091270717223 0.47613896096715019 0 -0.041661719894055253 -0.99913068395501448 -0.0014756270037069856 0
+		 -1.8880805943017465 0.14039527015090256 -1.3375584939563816 1;
+	setAttr ".pm[21]" -type "matrix" 0.47578014282448472 -0.018540316066463967 -0.87936881476094431 -0
+		 0.87857700674976769 -0.037338091270717223 0.47613896096715019 0 -0.041661719894055239 -0.99913068395501459 -0.001475627003706985 0
+		 -1.4299552504484698 0.14039527015090281 -1.3375584939563816 1;
+	setAttr ".pm[22]" -type "matrix" 0.46310114992701296 -0.82920789109764637 0.31297220048699426 -0
+		 0.85456106718566804 0.51140932503579539 0.090475879199504713 0 -0.23508021479224844 0.22555437394966452 0.94544302684265646 -0
+		 -0.90937433888177932 -1.3624475712122099 -0.089496874265846904 1;
+	setAttr ".pm[23]" -type "matrix" -0.32661520060831628 -0.55234337543517209 0.76696760449478407 -0
+		 0.46520623997044142 0.61242395430751206 0.63915573570367945 -0 -0.82274276965777782 0.56555609430296938 0.056926612165292094 -0
+		 -0.66565427827664603 -1.3842846125088395 -0.41145844712575463 1;
+	setAttr ".pm[24]" -type "matrix" -0.26029249000573085 0.3088716951495904 0.91479292497375231 -0
+		 0.66289017044933363 0.74603802443735934 -0.063276283197205407 0 -0.70201455937057922 0.58993689664998727 -0.39893610566444365 0
+		 -0.91038620677589921 -1.0121234918924846 0.80271668865834434 1;
+	setAttr ".pm[25]" -type "matrix" -0.26029249000573085 0.3088716951495904 0.91479292497375198 -0
+		 0.66289017044933363 0.74603802443735945 -0.063276283197205394 0 -0.70201455937057911 0.58993689664998739 -0.39893610566444349 0
+		 -0.8865799979948823 -1.0121247051154161 0.80271663628739942 1;
+	setAttr ".pm[26]" -type "matrix" -0.29714202362876369 -0.86278744316521339 0.4090286612332138 -0
+		 0.948049467510931 -0.21561674597062983 0.23390516456306762 -0 -0.11361700993267923 0.45728245841434639 0.88203397229386082 -0
+		 -1.4412391732472418 -0.42572393260283958 -0.22538529688457243 1;
+	setAttr ".pm[27]" -type "matrix" -0.38174927514509621 -0.82863611141225257 0.409426044347172 -0
+		 0.92189764874925895 -0.30968362301447017 0.23281060729102862 -0 -0.066122735551247799 0.46632418819980787 0.88213918138976644 -0
+		 -1.4490120258321486 -0.28174359733433707 -0.22371001725783632 1;
+	setAttr ".pm[28]" -type "matrix" -0.3817492751450961 -0.82863611141225268 0.40942604434717206 -0
+		 0.92189764874925872 -0.30968362301447022 0.23281060729102868 -0 -0.066122735551247785 0.46632418819980803 0.88213918138976677 -0
+		 -1.425019101070726 -0.28174359733433668 -0.22371001725783632 1;
+	setAttr ".pm[29]" -type "matrix" -0.18622627073772052 -0.97466148380987006 0.12391435778254725 -0
+		 0.98233628182752641 -0.18235695410080649 0.041968687093417896 -0 -0.018308617981440067 0.12954124157431879 0.99140499355157163 -0
+		 -1.4300334318084509 -0.47787566908429452 -0.16349889209619098 1;
+	setAttr ".pm[30]" -type "matrix" -0.37097443970612032 -0.79383003832026178 0.48188363257655936 -0
+		 0.92414755797725168 -0.36658150448071397 0.10756064176703609 0 0.091264758638868515 0.48523383108879176 0.86960845959401833 -0
+		 -1.4729274828951135 -0.18304883319815105 0.0285272846674577 1;
+	setAttr ".pm[31]" -type "matrix" -0.37097443970612032 -0.79383003832026144 0.48188363257655914 -0
+		 0.92414755797725179 -0.36658150448071392 0.10756064176703606 0 0.091264758638868529 0.4852338310887917 0.86960845959401789 -0
+		 -1.4536325754689228 -0.18304883319815032 0.028526572323087779 1;
+	setAttr ".pm[32]" -type "matrix" -0.15437115065213247 -0.977239017512326 0.14551099785884977 -0
+		 0.97634144150784774 -0.17345470115277825 -0.12911567001095153 0 0.15141643715499759 0.12213668285794305 0.98089535285867413 -0
+		 -1.4283552728586075 -0.48624836683723005 0.11564224348278337 1;
+	setAttr ".pm[33]" -type "matrix" -0.43005158302606888 -0.86225059317258224 -0.26754354881084397 0
+		 0.90092107795085297 -0.39074566353191187 -0.18883600751677998 0 0.058282477989910021 -0.32224484635837636 0.94486052502727635 -0
+		 -1.4819127312276548 -0.052938993705531942 -0.093676648313522043 1;
+	setAttr ".pm[34]" -type "matrix" -0.43005158302606872 -0.86225059317258246 -0.26754354881084408 0
+		 0.90092107795085252 -0.39074566353191192 -0.18883600751678001 0 0.05828247798990998 -0.32224484635837641 0.94486052502727669 -0
+		 -1.4561059468499757 -0.052939229548543264 -0.093676816953943559 1;
+	setAttr ".pm[35]" -type "matrix" -0.1353776980740774 -0.97523922189185241 -0.17487520964372374 0
+		 0.94894899772061303 -0.076872295077718034 -0.30591902519217007 0 0.28490117337281623 -0.20736226834517554 0.93585907650539701 -0
+		 -1.4055068495044583 -0.56096736996092134 0.16762651396023362 1;
+	setAttr ".pm[36]" -type "matrix" -0.28632166666292724 -0.71458935325476991 -0.63826480352146253 0
+		 0.9466732505652663 -0.10826440420032214 -0.30346099493565931 0 0.14774863743383509 -0.6911156741082326 0.70748107051593034 -0
+		 -1.4691963338652028 -0.27744297074598012 -0.13471274784046125 1;
+	setAttr ".pm[37]" -type "matrix" -0.28632166666292724 -0.7145893532547698 -0.63826480352146253 0
+		 0.9466732505652663 -0.10826440420032211 -0.30346099493565926 0 0.14774863743383507 -0.69111567410823238 0.70748107051593034 -0
+		 -1.4522733079306096 -0.2774429707459804 -0.13471274784046125 1;
+	setAttr ".pm[38]" -type "matrix" -2.2204460492503131e-16 2.2204460492503131e-16 -1 0
+		 -1 -4.9303806576313238e-32 2.2204460492503131e-16 0 4.9303806576313238e-32 1 2.2204460492503131e-16 -0
+		 1.7134033540073614 -0.068055003881454468 -3.9556321726781721e-16 1;
+	setAttr ".pm[39]" -type "matrix" 0.079311616304793955 0.024285213542292825 -0.99655401053948267 -0
+		 -0.99561989509274607 0.051575965722396852 -0.077980409432829106 0 0.049504464592909782 0.9983737517398017 0.028269414963206473 -0
+		 1.5146874417420255 -0.15631476220471749 0.25820819497815445 1;
+	setAttr ".pm[40]" -type "matrix" 0.07403258521023165 -0.037406956635944025 0.99655401053948278 -0
+		 -0.98990800095925935 0.11832668921900688 0.077980409432829093 0 -0.12083594648916723 -0.99226987972713565 -0.028269414963206355 -0
+		 0.91546920901670614 0.00079078545491810559 -0.25820819497815434 1;
+	setAttr ".pm[41]" -type "matrix" 0.065223566994666013 -0.051244418097641783 -0.99655401053948289 -0
+		 -0.52615248882273435 0.84680730644600122 -0.077980409432828995 0 0.84788527809729997 0.52942553335053966 0.028269414963206417 -0
+		 0.066727947090874609 -0.14472087990058655 0.25820819497815445 1;
+	setAttr ".pm[42]" -type "matrix" 0.065223566994666013 -0.051244418097641777 -0.99655401053948367 -0
+		 -0.52615248882273447 0.84680730644600088 -0.077980409432829051 0 0.84788527809729997 0.52942553335053966 0.028269414963206438 -0
+		 -0.15855705955565719 -0.14472087990058674 0.25820819497815484 1;
+	setAttr ".pm[43]" -type "matrix" 0.074032585210232441 -0.037406956635944275 0.99655401053948256 -0
+		 0.98990800095926035 -0.11832668921900789 -0.077980409432829828 0 0.12083594648916825 0.99226987972713632 0.028269414963206407 -0
+		 -0.91546933294292232 -0.000790777021155141 0.25820793756955562 1;
+	setAttr ".pm[44]" -type "matrix" 0.065223566994666471 -0.051244418097642408 -0.99655401053948278 -0
+		 0.52615248882273447 -0.84680730644600111 0.077980409432829731 0 -0.84788527809729997 -0.5294255333505391 -0.02826941496320649 0
+		 -0.066727967198763047 0.14472090302012108 -0.25820793756955585 1;
+	setAttr ".pm[45]" -type "matrix" 0.06522356699466654 -0.051244418097642429 -0.996554010539483 -0
+		 0.52615248882273513 -0.84680730644600144 0.077980409432829731 0 -0.84788527809730097 -0.52942553335053932 -0.028269414963206493 0
+		 0.15855728392007926 0.14472090302012036 -0.25820793756955568 1;
+	setAttr ".pm[46]" -type "matrix" 0.079311616304794746 0.024285213542292881 -0.99655401053948256 -0
+		 0.99561989509274662 -0.051575965722396623 0.077980409432829828 0 -0.049504464592909511 -0.99837375173980236 -0.028269414963206542 0
+		 -1.5146872428602929 0.15631477494825943 -0.25820793756955562 1;
+	setAttr ".pm[47]" -type "matrix" 8.9154958177065484e-16 -3.0933695144490615e-16 0.99999999999999967 -0
+		 0.98785845948433604 0.15535657058919128 -8.7867639658029485e-16 0 -0.15535657058919131 0.98785845948433593 5.1612906923197531e-16 -0
+		 -2.1297182775009018 -0.3952648552315503 1.4704019191778662e-15 1;
+	setAttr ".gm" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 1.57319734485781 0 1;
+	setAttr -s 48 ".ma";
+	setAttr -s 48 ".dpf[0:47]"  4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 
+		4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4;
+	setAttr -s 48 ".lw";
+	setAttr -s 48 ".lw";
+	setAttr ".mmi" yes;
+	setAttr ".mi" 5;
+	setAttr ".bm" 3;
+	setAttr ".ucm" yes;
+	setAttr -s 48 ".ifcl";
+	setAttr -s 48 ".ifcl";
+createNode geomBind -n "geomBind1";
+	rename -uid "84DFFD92-B64A-2311-26C9-8DBF3274F338";
+	setAttr ".mi" 5;
+createNode groupId -n "groupId24";
+	rename -uid "B1B8B804-0847-CD0D-7B2D-16BC547B5082";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts10";
+	rename -uid "4285AD3B-7A47-3C2F-8469-5A92146CE5D9";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 1 "f[550:1599]";
+createNode deleteComponent -n "deleteComponent4";
+	rename -uid "C2C5CA94-8844-101E-1EA0-38BDE5E35356";
+	setAttr ".dc" -type "componentList" 49 "f[4209]" "f[4213]" "f[4217]" "f[4219]" "f[4221]" "f[4227]" "f[4229]" "f[4231]" "f[4233]" "f[4235]" "f[4237]" "f[4239]" "f[4241]" "f[4243]" "f[4245]" "f[4247]" "f[4249]" "f[4251]" "f[4253]" "f[4255]" "f[4257]" "f[4882]" "f[4884]" "f[4886]" "f[4934]" "f[4936]" "f[4938]" "f[4942]" "f[4944]" "f[4946]" "f[4950]" "f[4952]" "f[4954]" "f[4958]" "f[4960]" "f[4962]" "f[4990]" "f[4992]" "f[4994]" "f[4996]" "f[4998]" "f[5000]" "f[5002]" "f[5006]" "f[5008]" "f[5010]" "f[5012]" "f[5014]" "f[5016]";
+createNode deleteComponent -n "deleteComponent5";
+	rename -uid "8182E7A6-E742-FD13-5105-FE9A5EE96941";
+	setAttr ".dc" -type "componentList" 16 "f[3930]" "f[3932]" "f[4208]" "f[4211:4212]" "f[4214:4216]" "f[4221:4237]" "f[4856]" "f[4860:4862]" "f[4909:4912]" "f[4914:4917]" "f[4919:4922]" "f[4924:4927]" "f[4951]" "f[4953:4960]" "f[4962:4968]" "f[4970]";
+createNode deleteComponent -n "deleteComponent6";
+	rename -uid "C7E2233B-2E40-53CD-568C-00A65A0A2767";
+	setAttr ".dc" -type "componentList" 1 "f[4208]";
+createNode deleteComponent -n "deleteComponent7";
+	rename -uid "4DE98CA8-954A-551B-985B-3A85952B7DE1";
+	setAttr ".dc" -type "componentList" 31 "f[4212]" "f[4214]" "f[4216]" "f[4218]" "f[4232]" "f[4234]" "f[4827]" "f[4829:4830]" "f[4832]" "f[4866]" "f[4868]" "f[4870]" "f[4872]" "f[4874]" "f[4876]" "f[4878:4882]" "f[4884]" "f[4888]" "f[4890]" "f[4898]" "f[4902]" "f[4904:4908]" "f[4910]" "f[4912]" "f[4916]" "f[4918]" "f[4920]" "f[4922]" "f[4924]" "f[4926]" "f[4928]";
+createNode deleteComponent -n "deleteComponent8";
+	rename -uid "475CF06E-A74D-BA1E-3CDB-B881FB3C34E4";
+	setAttr ".dc" -type "componentList" 9 "f[4212:4213]" "f[4228]" "f[4820]" "f[4822]" "f[4857:4862]" "f[4866]" "f[4876:4879]" "f[4883:4884]" "f[4886:4887]";
+createNode deleteComponent -n "deleteComponent9";
+	rename -uid "39CFA6B3-5B43-8971-CA0F-429D21FE70B3";
+	setAttr ".dc" -type "componentList" 7 "f[4212]" "f[4225]" "f[4817]" "f[4850:4851]" "f[4854]" "f[4861]" "f[4866:4868]";
+createNode groupParts -n "groupParts11";
+	rename -uid "B17E03B4-884D-5AAB-76F2-EBA17E437042";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 1 "f[0:7601]";
+createNode objectSet -n "EliBaseShapeHiddenFacesSet";
+	rename -uid "6F608AFE-AA4E-F6DA-8F41-999D47188907";
+	setAttr ".ihi" 0;
+createNode groupId -n "groupId25";
+	rename -uid "05DBAFFD-994A-DEDD-96F3-1FA44D993455";
+	setAttr ".ihi" 0;
+createNode groupParts -n "groupParts12";
+	rename -uid "9F8C55DF-FF4C-DF70-3061-E8BBAC9CEB5C";
+	setAttr ".ihi" 0;
+	setAttr ".ic" -type "componentList" 1 "f[1718:1921]";
+createNode animCurveTL -n "nurbsCircle1_translateX";
+	rename -uid "F3674D3D-7144-7830-7BAF-85A48EE2A869";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 11 ".ktv[0:10]"  0 0 12 0 21 0 32 0 44 0 53 0 60 0 68 0 74 0
+		 82 0.35572059245700643 86 0.0038965973271099948;
+createNode animCurveTL -n "nurbsCircle1_translateY";
+	rename -uid "5A758729-1D4E-115B-FBDF-F590B5EB0572";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 11 ".ktv[0:10]"  0 0 12 0 21 0 32 0 44 0 53 0 60 0 68 0 74 0
+		 82 -0.12139164116548078 86 -0.0013297356254575437;
+createNode animCurveTL -n "nurbsCircle1_translateZ";
+	rename -uid "F8EA312E-D245-B00E-0485-FEAF6E607482";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 11 ".ktv[0:10]"  0 0 12 0 21 0 32 0 44 0 53 0 60 0 68 0 74 0
+		 82 -3.3026203490134313e-16 86 -3.6177218573535131e-18;
+createNode animCurveTU -n "nurbsCircle1_visibility";
+	rename -uid "5FA03273-FD43-25E4-F680-5EA2CDB1191F";
+	setAttr ".tan" 9;
+	setAttr ".wgt" no;
+	setAttr -s 11 ".ktv[0:10]"  0 1 12 1 21 1 32 1 44 1 53 1 60 1 68 1 74 1
+		 82 1 86 1;
+	setAttr -s 11 ".kot[0:10]"  5 5 5 5 5 5 5 5 
+		5 5 5;
+createNode animCurveTA -n "nurbsCircle1_rotateX";
+	rename -uid "E23730C1-B149-FC82-4E5A-878404281856";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 11 ".ktv[0:10]"  0 0 12 0 21 0 32 0 44 0 53 7.9399813964784335e-18
+		 60 0 68 -9.1417645388543268e-18 74 0 82 0 86 0;
+createNode animCurveTA -n "nurbsCircle1_rotateY";
+	rename -uid "AB858E94-A144-01E5-5E97-BDB1B19DBB1B";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 11 ".ktv[0:10]"  0 0 12 0 21 0 32 0 44 0 53 38.521710392443872
+		 60 0.12986567123200438 68 -47.193777391908512 74 0.3893922588458571 82 0.3893922588458571
+		 86 0.3893922588458571;
+createNode animCurveTA -n "nurbsCircle1_rotateZ";
+	rename -uid "6006DE35-3F4D-DC24-6B6C-9DB9E42D1E5F";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 11 ".ktv[0:10]"  0 0 12 34.215642149732048 21 0.20026543383522946
+		 32 -71.448695586609546 44 -0.082261366128907859 53 -0.082261366128907734 60 -0.08226136612890747
+		 68 -0.08226136612890704 74 -0.082261366128906777 82 -0.082261366128906777 86 -0.082261366128906777;
+createNode animCurveTU -n "nurbsCircle1_scaleX";
+	rename -uid "47EFCB64-4948-7ED3-F739-7796E649D59C";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 11 ".ktv[0:10]"  0 1 12 1 21 1 32 1 44 1 53 1 60 1 68 1 74 1
+		 82 1 86 1;
+createNode animCurveTU -n "nurbsCircle1_scaleY";
+	rename -uid "6260BB72-B747-5FDD-CA88-3BB09F516B93";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 11 ".ktv[0:10]"  0 1 12 1 21 1 32 1 44 1 53 1 60 1 68 1 74 1
+		 82 1 86 1;
+createNode animCurveTU -n "nurbsCircle1_scaleZ";
+	rename -uid "BAC72960-E14F-50BB-E95E-6089E0A00AA3";
+	setAttr ".tan" 18;
+	setAttr ".wgt" no;
+	setAttr -s 11 ".ktv[0:10]"  0 1 12 1 21 1 32 1 44 1 53 1 60 1 68 1 74 1
+		 82 1 86 1;
 select -ne :time1;
 	setAttr -av -k on ".cch";
 	setAttr -av -cb on ".ihi";
 	setAttr -av -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -k on ".o" 0;
-	setAttr -av ".unw";
+	setAttr -k on ".o" 13;
+	setAttr -av ".unw" 13;
 	setAttr -av -k on ".etw";
 	setAttr -av -k on ".tps";
 	setAttr -av -k on ".tms";
@@ -38675,20 +49110,24 @@ select -ne :hardwareRenderGlobals;
 	setAttr -k on ".shml";
 	setAttr -k on ".hwel";
 select -ne :defaultHideFaceDataSet;
-	setAttr -s 2 ".dnsm";
+	setAttr -s 3 ".dnsm";
 select -ne :ikSystem;
-	setAttr -s 4 ".sol";
-connectAttr "groupParts6.og" "EliBaseShape.i";
+	setAttr -s 2 ".sol";
+connectAttr "groupParts12.og" "EliBaseShape.i";
 connectAttr "groupId19.id" "EliBaseShape.iog.og[0].gid";
 connectAttr ":initialShadingGroup.mwc" "EliBaseShape.iog.og[0].gco";
 connectAttr "groupId20.id" "EliBaseShape.iog.og[1].gid";
 connectAttr "openPBRSurface1SG.mwc" "EliBaseShape.iog.og[1].gco";
-connectAttr "deleteComponent3.og" "EyesShape.i";
-connectAttr "polyTweakUV79.uvtk[0]" "EyesShape.uvst[0].uvtw";
+connectAttr "groupId24.id" "EliBaseShape.iog.og[4].gid";
+connectAttr "groupId25.id" "EliBaseShape.iog.og[9].gid";
+connectAttr "EliBaseShapeHiddenFacesSet.mwc" "EliBaseShape.iog.og[9].gco";
+connectAttr "skinCluster3.og[0]" "EyesShape.i";
 connectAttr "groupId18.id" "EyesShape.iog.og[0].gid";
-connectAttr "groupParts7.og" "HoodUpShape.i";
-connectAttr "polyTweakUV81.uvtk[0]" "HoodUpShape.uvst[0].uvtw";
-connectAttr "groupId21.id" "HoodUpShape.iog.og[0].gid";
+connectAttr "polyTweakUV79.uvtk[0]" "EyesShapeOrig.uvst[0].uvtw";
+connectAttr "deleteComponent3.og" "EyesShapeOrig.i";
+connectAttr "skinCluster1.og[0]" "HoodUpShape.i";
+connectAttr "polyTweakUV81.uvtk[0]" "HoodUpShapeOrig.uvst[0].uvtw";
+connectAttr "polyTweakUV81.out" "HoodUpShapeOrig.i";
 connectAttr "COG_jnt_scaleConstraint1.csx" "COG_jnt.sx";
 connectAttr "COG_jnt_scaleConstraint1.csy" "COG_jnt.sy";
 connectAttr "COG_jnt_scaleConstraint1.csz" "COG_jnt.sz";
@@ -38827,841 +49266,6 @@ connectAttr "l_arm_03_FK_jnt_parentConstraint1.ctz" "l_arm_03_FK_jnt.tz";
 connectAttr "l_arm_03_FK_jnt_parentConstraint1.crx" "l_arm_03_FK_jnt.rx";
 connectAttr "l_arm_03_FK_jnt_parentConstraint1.cry" "l_arm_03_FK_jnt.ry";
 connectAttr "l_arm_03_FK_jnt_parentConstraint1.crz" "l_arm_03_FK_jnt.rz";
-connectAttr "l_arm_03_FK_jnt.s" "l_finger_01_knuckle_01_FK_jnt.is";
-connectAttr "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1.csx" "l_finger_01_knuckle_01_FK_jnt.sx"
-		;
-connectAttr "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1.csy" "l_finger_01_knuckle_01_FK_jnt.sy"
-		;
-connectAttr "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1.csz" "l_finger_01_knuckle_01_FK_jnt.sz"
-		;
-connectAttr "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.ctx" "l_finger_01_knuckle_01_FK_jnt.tx"
-		;
-connectAttr "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.cty" "l_finger_01_knuckle_01_FK_jnt.ty"
-		;
-connectAttr "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.ctz" "l_finger_01_knuckle_01_FK_jnt.tz"
-		;
-connectAttr "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.crx" "l_finger_01_knuckle_01_FK_jnt.rx"
-		;
-connectAttr "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.cry" "l_finger_01_knuckle_01_FK_jnt.ry"
-		;
-connectAttr "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.crz" "l_finger_01_knuckle_01_FK_jnt.rz"
-		;
-connectAttr "l_finger_01_knuckle_01_FK_jnt.s" "l_finger_01_knuckle_02_FK_jnt.is"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1.csx" "l_finger_01_knuckle_02_FK_jnt.sx"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1.csy" "l_finger_01_knuckle_02_FK_jnt.sy"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1.csz" "l_finger_01_knuckle_02_FK_jnt.sz"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.ctx" "l_finger_01_knuckle_02_FK_jnt.tx"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.cty" "l_finger_01_knuckle_02_FK_jnt.ty"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.ctz" "l_finger_01_knuckle_02_FK_jnt.tz"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.crx" "l_finger_01_knuckle_02_FK_jnt.rx"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.cry" "l_finger_01_knuckle_02_FK_jnt.ry"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.crz" "l_finger_01_knuckle_02_FK_jnt.rz"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt.s" "l_finger_01_knuckle_03_FK_jnt.is"
-		;
-connectAttr "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.ctx" "l_finger_01_knuckle_03_FK_jnt.tx"
-		;
-connectAttr "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.cty" "l_finger_01_knuckle_03_FK_jnt.ty"
-		;
-connectAttr "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.ctz" "l_finger_01_knuckle_03_FK_jnt.tz"
-		;
-connectAttr "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.crx" "l_finger_01_knuckle_03_FK_jnt.rx"
-		;
-connectAttr "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.cry" "l_finger_01_knuckle_03_FK_jnt.ry"
-		;
-connectAttr "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.crz" "l_finger_01_knuckle_03_FK_jnt.rz"
-		;
-connectAttr "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1.csx" "l_finger_01_knuckle_03_FK_jnt.sx"
-		;
-connectAttr "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1.csy" "l_finger_01_knuckle_03_FK_jnt.sy"
-		;
-connectAttr "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1.csz" "l_finger_01_knuckle_03_FK_jnt.sz"
-		;
-connectAttr "l_finger_01_knuckle_03_FK_jnt.ro" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "l_finger_01_knuckle_03_FK_jnt.pim" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "l_finger_01_knuckle_03_FK_jnt.rp" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "l_finger_01_knuckle_03_FK_jnt.rpt" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "l_finger_01_knuckle_03_FK_jnt.jo" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_03_FK_ctrl_grp|nurbsCircle1.t" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_03_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_03_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_03_FK_ctrl_grp|nurbsCircle1.r" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_03_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.w0" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_01_knuckle_03_FK_jnt.ssc" "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "l_finger_01_knuckle_03_FK_jnt.pim" "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1.w0" "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt.ro" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt.pim" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt.rp" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt.rpt" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt.jo" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1.t" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1.r" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.w0" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt.ssc" "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt.pim" "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1.w0" "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_01_knuckle_01_FK_jnt.ro" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "l_finger_01_knuckle_01_FK_jnt.pim" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "l_finger_01_knuckle_01_FK_jnt.rp" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "l_finger_01_knuckle_01_FK_jnt.rpt" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "l_finger_01_knuckle_01_FK_jnt.jo" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1.t" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1.r" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.w0" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_01_knuckle_01_FK_jnt.ssc" "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "l_finger_01_knuckle_01_FK_jnt.pim" "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1.w0" "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "l_arm_03_FK_jnt.s" "l_finger_02_knuckle_01_FK_jnt.is";
-connectAttr "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1.csx" "l_finger_02_knuckle_01_FK_jnt.sx"
-		;
-connectAttr "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1.csy" "l_finger_02_knuckle_01_FK_jnt.sy"
-		;
-connectAttr "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1.csz" "l_finger_02_knuckle_01_FK_jnt.sz"
-		;
-connectAttr "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.ctx" "l_finger_02_knuckle_01_FK_jnt.tx"
-		;
-connectAttr "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.cty" "l_finger_02_knuckle_01_FK_jnt.ty"
-		;
-connectAttr "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.ctz" "l_finger_02_knuckle_01_FK_jnt.tz"
-		;
-connectAttr "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.crx" "l_finger_02_knuckle_01_FK_jnt.rx"
-		;
-connectAttr "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.cry" "l_finger_02_knuckle_01_FK_jnt.ry"
-		;
-connectAttr "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.crz" "l_finger_02_knuckle_01_FK_jnt.rz"
-		;
-connectAttr "l_finger_02_knuckle_01_FK_jnt.s" "l_finger_02_knuckle_02_FK_jnt.is"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1.csx" "l_finger_02_knuckle_02_FK_jnt.sx"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1.csy" "l_finger_02_knuckle_02_FK_jnt.sy"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1.csz" "l_finger_02_knuckle_02_FK_jnt.sz"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.ctx" "l_finger_02_knuckle_02_FK_jnt.tx"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.cty" "l_finger_02_knuckle_02_FK_jnt.ty"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.ctz" "l_finger_02_knuckle_02_FK_jnt.tz"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.crx" "l_finger_02_knuckle_02_FK_jnt.rx"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.cry" "l_finger_02_knuckle_02_FK_jnt.ry"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.crz" "l_finger_02_knuckle_02_FK_jnt.rz"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt.s" "l_finger_02_knuckle_03_FK_jnt.is"
-		;
-connectAttr "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.ctx" "l_finger_02_knuckle_03_FK_jnt.tx"
-		;
-connectAttr "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.cty" "l_finger_02_knuckle_03_FK_jnt.ty"
-		;
-connectAttr "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.ctz" "l_finger_02_knuckle_03_FK_jnt.tz"
-		;
-connectAttr "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.crx" "l_finger_02_knuckle_03_FK_jnt.rx"
-		;
-connectAttr "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.cry" "l_finger_02_knuckle_03_FK_jnt.ry"
-		;
-connectAttr "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.crz" "l_finger_02_knuckle_03_FK_jnt.rz"
-		;
-connectAttr "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1.csx" "l_finger_02_knuckle_03_FK_jnt.sx"
-		;
-connectAttr "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1.csy" "l_finger_02_knuckle_03_FK_jnt.sy"
-		;
-connectAttr "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1.csz" "l_finger_02_knuckle_03_FK_jnt.sz"
-		;
-connectAttr "l_finger_02_knuckle_03_FK_jnt.ro" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "l_finger_02_knuckle_03_FK_jnt.pim" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "l_finger_02_knuckle_03_FK_jnt.rp" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "l_finger_02_knuckle_03_FK_jnt.rpt" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "l_finger_02_knuckle_03_FK_jnt.jo" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_03_FK_ctrl_grp|nurbsCircle1.t" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_03_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_03_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_03_FK_ctrl_grp|nurbsCircle1.r" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_03_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.w0" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_02_knuckle_03_FK_jnt.ssc" "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "l_finger_02_knuckle_03_FK_jnt.pim" "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1.w0" "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt.ro" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt.pim" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt.rp" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt.rpt" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt.jo" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1.t" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1.r" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.w0" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt.ssc" "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt.pim" "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1.w0" "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_02_knuckle_01_FK_jnt.ro" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "l_finger_02_knuckle_01_FK_jnt.pim" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "l_finger_02_knuckle_01_FK_jnt.rp" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "l_finger_02_knuckle_01_FK_jnt.rpt" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "l_finger_02_knuckle_01_FK_jnt.jo" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1.t" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1.r" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.w0" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_02_knuckle_01_FK_jnt.ssc" "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "l_finger_02_knuckle_01_FK_jnt.pim" "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1.w0" "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "l_arm_03_FK_jnt.s" "l_finger_03_knuckle_01_FK_jnt.is";
-connectAttr "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1.csx" "l_finger_03_knuckle_01_FK_jnt.sx"
-		;
-connectAttr "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1.csy" "l_finger_03_knuckle_01_FK_jnt.sy"
-		;
-connectAttr "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1.csz" "l_finger_03_knuckle_01_FK_jnt.sz"
-		;
-connectAttr "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.ctx" "l_finger_03_knuckle_01_FK_jnt.tx"
-		;
-connectAttr "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.cty" "l_finger_03_knuckle_01_FK_jnt.ty"
-		;
-connectAttr "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.ctz" "l_finger_03_knuckle_01_FK_jnt.tz"
-		;
-connectAttr "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.crx" "l_finger_03_knuckle_01_FK_jnt.rx"
-		;
-connectAttr "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.cry" "l_finger_03_knuckle_01_FK_jnt.ry"
-		;
-connectAttr "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.crz" "l_finger_03_knuckle_01_FK_jnt.rz"
-		;
-connectAttr "l_finger_03_knuckle_01_FK_jnt.s" "l_finger_03_knuckle_02_FK_jnt.is"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1.csx" "l_finger_03_knuckle_02_FK_jnt.sx"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1.csy" "l_finger_03_knuckle_02_FK_jnt.sy"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1.csz" "l_finger_03_knuckle_02_FK_jnt.sz"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.ctx" "l_finger_03_knuckle_02_FK_jnt.tx"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.cty" "l_finger_03_knuckle_02_FK_jnt.ty"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.ctz" "l_finger_03_knuckle_02_FK_jnt.tz"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.crx" "l_finger_03_knuckle_02_FK_jnt.rx"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.cry" "l_finger_03_knuckle_02_FK_jnt.ry"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.crz" "l_finger_03_knuckle_02_FK_jnt.rz"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt.s" "l_finger_03_knuckle_03_FK_jnt.is"
-		;
-connectAttr "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.ctx" "l_finger_03_knuckle_03_FK_jnt.tx"
-		;
-connectAttr "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.cty" "l_finger_03_knuckle_03_FK_jnt.ty"
-		;
-connectAttr "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.ctz" "l_finger_03_knuckle_03_FK_jnt.tz"
-		;
-connectAttr "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.crx" "l_finger_03_knuckle_03_FK_jnt.rx"
-		;
-connectAttr "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.cry" "l_finger_03_knuckle_03_FK_jnt.ry"
-		;
-connectAttr "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.crz" "l_finger_03_knuckle_03_FK_jnt.rz"
-		;
-connectAttr "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1.csx" "l_finger_03_knuckle_03_FK_jnt.sx"
-		;
-connectAttr "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1.csy" "l_finger_03_knuckle_03_FK_jnt.sy"
-		;
-connectAttr "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1.csz" "l_finger_03_knuckle_03_FK_jnt.sz"
-		;
-connectAttr "l_finger_03_knuckle_03_FK_jnt.ro" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "l_finger_03_knuckle_03_FK_jnt.pim" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "l_finger_03_knuckle_03_FK_jnt.rp" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "l_finger_03_knuckle_03_FK_jnt.rpt" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "l_finger_03_knuckle_03_FK_jnt.jo" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_03_FK_ctrl_grp|nurbsCircle1.t" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_03_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_03_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_03_FK_ctrl_grp|nurbsCircle1.r" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_03_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.w0" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_03_knuckle_03_FK_jnt.ssc" "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "l_finger_03_knuckle_03_FK_jnt.pim" "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1.w0" "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt.ro" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt.pim" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt.rp" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt.rpt" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt.jo" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1.t" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1.r" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.w0" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt.ssc" "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt.pim" "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1.w0" "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_03_knuckle_01_FK_jnt.ro" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "l_finger_03_knuckle_01_FK_jnt.pim" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "l_finger_03_knuckle_01_FK_jnt.rp" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "l_finger_03_knuckle_01_FK_jnt.rpt" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "l_finger_03_knuckle_01_FK_jnt.jo" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1.t" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1.r" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.w0" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_03_knuckle_01_FK_jnt.ssc" "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "l_finger_03_knuckle_01_FK_jnt.pim" "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1.w0" "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "l_arm_03_FK_jnt.s" "l_finger_04_knuckle_01_FK_jnt.is";
-connectAttr "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1.csx" "l_finger_04_knuckle_01_FK_jnt.sx"
-		;
-connectAttr "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1.csy" "l_finger_04_knuckle_01_FK_jnt.sy"
-		;
-connectAttr "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1.csz" "l_finger_04_knuckle_01_FK_jnt.sz"
-		;
-connectAttr "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.ctx" "l_finger_04_knuckle_01_FK_jnt.tx"
-		;
-connectAttr "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.cty" "l_finger_04_knuckle_01_FK_jnt.ty"
-		;
-connectAttr "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.ctz" "l_finger_04_knuckle_01_FK_jnt.tz"
-		;
-connectAttr "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.crx" "l_finger_04_knuckle_01_FK_jnt.rx"
-		;
-connectAttr "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.cry" "l_finger_04_knuckle_01_FK_jnt.ry"
-		;
-connectAttr "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.crz" "l_finger_04_knuckle_01_FK_jnt.rz"
-		;
-connectAttr "l_finger_04_knuckle_01_FK_jnt.s" "l_finger_04_knuckle_02_FK_jnt.is"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1.csx" "l_finger_04_knuckle_02_FK_jnt.sx"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1.csy" "l_finger_04_knuckle_02_FK_jnt.sy"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1.csz" "l_finger_04_knuckle_02_FK_jnt.sz"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.ctx" "l_finger_04_knuckle_02_FK_jnt.tx"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.cty" "l_finger_04_knuckle_02_FK_jnt.ty"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.ctz" "l_finger_04_knuckle_02_FK_jnt.tz"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.crx" "l_finger_04_knuckle_02_FK_jnt.rx"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.cry" "l_finger_04_knuckle_02_FK_jnt.ry"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.crz" "l_finger_04_knuckle_02_FK_jnt.rz"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt.s" "l_finger_04_knuckle_03_FK_jnt.is"
-		;
-connectAttr "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.ctx" "l_finger_04_knuckle_03_FK_jnt.tx"
-		;
-connectAttr "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.cty" "l_finger_04_knuckle_03_FK_jnt.ty"
-		;
-connectAttr "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.ctz" "l_finger_04_knuckle_03_FK_jnt.tz"
-		;
-connectAttr "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.crx" "l_finger_04_knuckle_03_FK_jnt.rx"
-		;
-connectAttr "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.cry" "l_finger_04_knuckle_03_FK_jnt.ry"
-		;
-connectAttr "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.crz" "l_finger_04_knuckle_03_FK_jnt.rz"
-		;
-connectAttr "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1.csx" "l_finger_04_knuckle_03_FK_jnt.sx"
-		;
-connectAttr "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1.csy" "l_finger_04_knuckle_03_FK_jnt.sy"
-		;
-connectAttr "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1.csz" "l_finger_04_knuckle_03_FK_jnt.sz"
-		;
-connectAttr "l_finger_04_knuckle_03_FK_jnt.ro" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "l_finger_04_knuckle_03_FK_jnt.pim" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "l_finger_04_knuckle_03_FK_jnt.rp" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "l_finger_04_knuckle_03_FK_jnt.rpt" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "l_finger_04_knuckle_03_FK_jnt.jo" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_03_FK_ctrl_grp|nurbsCircle1.t" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_03_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_03_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_03_FK_ctrl_grp|nurbsCircle1.r" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_03_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.w0" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_04_knuckle_03_FK_jnt.ssc" "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "l_finger_04_knuckle_03_FK_jnt.pim" "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1.w0" "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt.ro" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt.pim" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt.rp" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt.rpt" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt.jo" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1.t" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1.r" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.w0" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt.ssc" "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt.pim" "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1.w0" "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_04_knuckle_01_FK_jnt.ro" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "l_finger_04_knuckle_01_FK_jnt.pim" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "l_finger_04_knuckle_01_FK_jnt.rp" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "l_finger_04_knuckle_01_FK_jnt.rpt" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "l_finger_04_knuckle_01_FK_jnt.jo" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1.t" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1.r" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.w0" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_04_knuckle_01_FK_jnt.ssc" "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "l_finger_04_knuckle_01_FK_jnt.pim" "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1.w0" "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "l_arm_03_FK_jnt.s" "l_finger_05_knuckle_01_FK_jnt.is";
-connectAttr "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1.csx" "l_finger_05_knuckle_01_FK_jnt.sx"
-		;
-connectAttr "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1.csy" "l_finger_05_knuckle_01_FK_jnt.sy"
-		;
-connectAttr "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1.csz" "l_finger_05_knuckle_01_FK_jnt.sz"
-		;
-connectAttr "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.ctx" "l_finger_05_knuckle_01_FK_jnt.tx"
-		;
-connectAttr "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.cty" "l_finger_05_knuckle_01_FK_jnt.ty"
-		;
-connectAttr "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.ctz" "l_finger_05_knuckle_01_FK_jnt.tz"
-		;
-connectAttr "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.crx" "l_finger_05_knuckle_01_FK_jnt.rx"
-		;
-connectAttr "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.cry" "l_finger_05_knuckle_01_FK_jnt.ry"
-		;
-connectAttr "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.crz" "l_finger_05_knuckle_01_FK_jnt.rz"
-		;
-connectAttr "l_finger_05_knuckle_01_FK_jnt.s" "l_finger_05_knuckle_02_FK_jnt.is"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1.csx" "l_finger_05_knuckle_02_FK_jnt.sx"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1.csy" "l_finger_05_knuckle_02_FK_jnt.sy"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1.csz" "l_finger_05_knuckle_02_FK_jnt.sz"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.ctx" "l_finger_05_knuckle_02_FK_jnt.tx"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.cty" "l_finger_05_knuckle_02_FK_jnt.ty"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.ctz" "l_finger_05_knuckle_02_FK_jnt.tz"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.crx" "l_finger_05_knuckle_02_FK_jnt.rx"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.cry" "l_finger_05_knuckle_02_FK_jnt.ry"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.crz" "l_finger_05_knuckle_02_FK_jnt.rz"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt.s" "l_finger_05_knuckle_03_FK_jnt.is"
-		;
-connectAttr "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.ctx" "l_finger_05_knuckle_03_FK_jnt.tx"
-		;
-connectAttr "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.cty" "l_finger_05_knuckle_03_FK_jnt.ty"
-		;
-connectAttr "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.ctz" "l_finger_05_knuckle_03_FK_jnt.tz"
-		;
-connectAttr "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.crx" "l_finger_05_knuckle_03_FK_jnt.rx"
-		;
-connectAttr "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.cry" "l_finger_05_knuckle_03_FK_jnt.ry"
-		;
-connectAttr "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.crz" "l_finger_05_knuckle_03_FK_jnt.rz"
-		;
-connectAttr "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1.csx" "l_finger_05_knuckle_03_FK_jnt.sx"
-		;
-connectAttr "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1.csy" "l_finger_05_knuckle_03_FK_jnt.sy"
-		;
-connectAttr "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1.csz" "l_finger_05_knuckle_03_FK_jnt.sz"
-		;
-connectAttr "l_finger_05_knuckle_03_FK_jnt.ro" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "l_finger_05_knuckle_03_FK_jnt.pim" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "l_finger_05_knuckle_03_FK_jnt.rp" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "l_finger_05_knuckle_03_FK_jnt.rpt" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "l_finger_05_knuckle_03_FK_jnt.jo" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_03_FK_ctrl_grp|nurbsCircle1.t" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_03_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_03_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_03_FK_ctrl_grp|nurbsCircle1.r" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_03_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.w0" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_05_knuckle_03_FK_jnt.ssc" "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "l_finger_05_knuckle_03_FK_jnt.pim" "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1.w0" "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt.ro" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt.pim" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt.rp" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt.rpt" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt.jo" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1.t" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1.r" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.w0" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt.ssc" "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt.pim" "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1.w0" "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_05_knuckle_01_FK_jnt.ro" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "l_finger_05_knuckle_01_FK_jnt.pim" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "l_finger_05_knuckle_01_FK_jnt.rp" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "l_finger_05_knuckle_01_FK_jnt.rpt" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "l_finger_05_knuckle_01_FK_jnt.jo" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1.t" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1.r" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.w0" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "l_finger_05_knuckle_01_FK_jnt.ssc" "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "l_finger_05_knuckle_01_FK_jnt.pim" "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1.w0" "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
 connectAttr "l_arm_03_FK_jnt.ro" "l_arm_03_FK_jnt_parentConstraint1.cro";
 connectAttr "l_arm_03_FK_jnt.pim" "l_arm_03_FK_jnt_parentConstraint1.cpim";
 connectAttr "l_arm_03_FK_jnt.rp" "l_arm_03_FK_jnt_parentConstraint1.crp";
@@ -39779,803 +49383,6 @@ connectAttr "r_arm_03_FK_jnt_parentConstraint1.ctz" "r_arm_03_FK_jnt.tz";
 connectAttr "r_arm_03_FK_jnt_parentConstraint1.crx" "r_arm_03_FK_jnt.rx";
 connectAttr "r_arm_03_FK_jnt_parentConstraint1.cry" "r_arm_03_FK_jnt.ry";
 connectAttr "r_arm_03_FK_jnt_parentConstraint1.crz" "r_arm_03_FK_jnt.rz";
-connectAttr "r_arm_03_FK_jnt.s" "r_finger_01_knuckle_01_FK_jnt.is";
-connectAttr "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1.csx" "r_finger_01_knuckle_01_FK_jnt.sx"
-		;
-connectAttr "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1.csy" "r_finger_01_knuckle_01_FK_jnt.sy"
-		;
-connectAttr "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1.csz" "r_finger_01_knuckle_01_FK_jnt.sz"
-		;
-connectAttr "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.ctx" "r_finger_01_knuckle_01_FK_jnt.tx"
-		;
-connectAttr "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.cty" "r_finger_01_knuckle_01_FK_jnt.ty"
-		;
-connectAttr "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.ctz" "r_finger_01_knuckle_01_FK_jnt.tz"
-		;
-connectAttr "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.crx" "r_finger_01_knuckle_01_FK_jnt.rx"
-		;
-connectAttr "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.cry" "r_finger_01_knuckle_01_FK_jnt.ry"
-		;
-connectAttr "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.crz" "r_finger_01_knuckle_01_FK_jnt.rz"
-		;
-connectAttr "r_finger_01_knuckle_01_FK_jnt.s" "r_finger_01_knuckle_02_FK_jnt.is"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt_scaleConstraint1.csx" "r_finger_01_knuckle_02_FK_jnt.sx"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt_scaleConstraint1.csy" "r_finger_01_knuckle_02_FK_jnt.sy"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt_scaleConstraint1.csz" "r_finger_01_knuckle_02_FK_jnt.sz"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.ctx" "r_finger_01_knuckle_02_FK_jnt.tx"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.cty" "r_finger_01_knuckle_02_FK_jnt.ty"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.ctz" "r_finger_01_knuckle_02_FK_jnt.tz"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.crx" "r_finger_01_knuckle_02_FK_jnt.rx"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.cry" "r_finger_01_knuckle_02_FK_jnt.ry"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.crz" "r_finger_01_knuckle_02_FK_jnt.rz"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt.s" "r_finger_01_knuckle_03_FK_jnt.is"
-		;
-connectAttr "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1.csx" "r_finger_01_knuckle_03_FK_jnt.sx"
-		;
-connectAttr "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1.csy" "r_finger_01_knuckle_03_FK_jnt.sy"
-		;
-connectAttr "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1.csz" "r_finger_01_knuckle_03_FK_jnt.sz"
-		;
-connectAttr "r_finger_01_knuckle_03_FK_jnt.ssc" "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "r_finger_01_knuckle_03_FK_jnt.pim" "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "nurbsCircle15.s" "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle15.pm" "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1.w0" "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt.ro" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt.pim" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt.rp" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt.rpt" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt.jo" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "nurbsCircle4.t" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "nurbsCircle4.rp" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "nurbsCircle4.rpt" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "nurbsCircle4.r" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "nurbsCircle4.ro" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "nurbsCircle4.s" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle4.pm" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.w0" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt.ssc" "r_finger_01_knuckle_02_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt.pim" "r_finger_01_knuckle_02_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "nurbsCircle4.s" "r_finger_01_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle4.pm" "r_finger_01_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_01_knuckle_02_FK_jnt_scaleConstraint1.w0" "r_finger_01_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_01_knuckle_01_FK_jnt.ro" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "r_finger_01_knuckle_01_FK_jnt.pim" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "r_finger_01_knuckle_01_FK_jnt.rp" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "r_finger_01_knuckle_01_FK_jnt.rpt" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "r_finger_01_knuckle_01_FK_jnt.jo" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "nurbsCircle18.t" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "nurbsCircle18.rp" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "nurbsCircle18.rpt" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "nurbsCircle18.r" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "nurbsCircle18.ro" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "nurbsCircle18.s" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle18.pm" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.w0" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_01_knuckle_01_FK_jnt.ssc" "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "r_finger_01_knuckle_01_FK_jnt.pim" "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "nurbsCircle18.s" "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle18.pm" "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1.w0" "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "r_arm_03_FK_jnt.s" "r_finger_02_knuckle_01_FK_jnt.is";
-connectAttr "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1.csx" "r_finger_02_knuckle_01_FK_jnt.sx"
-		;
-connectAttr "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1.csy" "r_finger_02_knuckle_01_FK_jnt.sy"
-		;
-connectAttr "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1.csz" "r_finger_02_knuckle_01_FK_jnt.sz"
-		;
-connectAttr "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.ctx" "r_finger_02_knuckle_01_FK_jnt.tx"
-		;
-connectAttr "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.cty" "r_finger_02_knuckle_01_FK_jnt.ty"
-		;
-connectAttr "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.ctz" "r_finger_02_knuckle_01_FK_jnt.tz"
-		;
-connectAttr "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.crx" "r_finger_02_knuckle_01_FK_jnt.rx"
-		;
-connectAttr "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.cry" "r_finger_02_knuckle_01_FK_jnt.ry"
-		;
-connectAttr "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.crz" "r_finger_02_knuckle_01_FK_jnt.rz"
-		;
-connectAttr "r_finger_02_knuckle_01_FK_jnt.s" "r_finger_02_knuckle_02_FK_jnt.is"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt_scaleConstraint1.csx" "r_finger_02_knuckle_02_FK_jnt.sx"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt_scaleConstraint1.csy" "r_finger_02_knuckle_02_FK_jnt.sy"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt_scaleConstraint1.csz" "r_finger_02_knuckle_02_FK_jnt.sz"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.ctx" "r_finger_02_knuckle_02_FK_jnt.tx"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.cty" "r_finger_02_knuckle_02_FK_jnt.ty"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.ctz" "r_finger_02_knuckle_02_FK_jnt.tz"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.crx" "r_finger_02_knuckle_02_FK_jnt.rx"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.cry" "r_finger_02_knuckle_02_FK_jnt.ry"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.crz" "r_finger_02_knuckle_02_FK_jnt.rz"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt.s" "r_finger_02_knuckle_03_FK_jnt.is"
-		;
-connectAttr "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.ctx" "r_finger_02_knuckle_03_FK_jnt.tx"
-		;
-connectAttr "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.cty" "r_finger_02_knuckle_03_FK_jnt.ty"
-		;
-connectAttr "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.ctz" "r_finger_02_knuckle_03_FK_jnt.tz"
-		;
-connectAttr "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.crx" "r_finger_02_knuckle_03_FK_jnt.rx"
-		;
-connectAttr "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.cry" "r_finger_02_knuckle_03_FK_jnt.ry"
-		;
-connectAttr "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.crz" "r_finger_02_knuckle_03_FK_jnt.rz"
-		;
-connectAttr "r_finger_02_knuckle_03_FK_jnt_scaleConstraint1.csx" "r_finger_02_knuckle_03_FK_jnt.sx"
-		;
-connectAttr "r_finger_02_knuckle_03_FK_jnt_scaleConstraint1.csy" "r_finger_02_knuckle_03_FK_jnt.sy"
-		;
-connectAttr "r_finger_02_knuckle_03_FK_jnt_scaleConstraint1.csz" "r_finger_02_knuckle_03_FK_jnt.sz"
-		;
-connectAttr "r_finger_02_knuckle_03_FK_jnt.ro" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "r_finger_02_knuckle_03_FK_jnt.pim" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "r_finger_02_knuckle_03_FK_jnt.rp" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "r_finger_02_knuckle_03_FK_jnt.rpt" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "r_finger_02_knuckle_03_FK_jnt.jo" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "nurbsCircle3.t" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "nurbsCircle3.rp" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "nurbsCircle3.rpt" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "nurbsCircle3.r" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "nurbsCircle3.ro" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "nurbsCircle3.s" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle3.pm" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.w0" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_02_knuckle_03_FK_jnt.ssc" "r_finger_02_knuckle_03_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "r_finger_02_knuckle_03_FK_jnt.pim" "r_finger_02_knuckle_03_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "nurbsCircle3.s" "r_finger_02_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle3.pm" "r_finger_02_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_02_knuckle_03_FK_jnt_scaleConstraint1.w0" "r_finger_02_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt.ro" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt.pim" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt.rp" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt.rpt" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt.jo" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "nurbsCircle8.t" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "nurbsCircle8.rp" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "nurbsCircle8.rpt" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "nurbsCircle8.r" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "nurbsCircle8.ro" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "nurbsCircle8.s" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle8.pm" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.w0" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt.ssc" "r_finger_02_knuckle_02_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt.pim" "r_finger_02_knuckle_02_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "nurbsCircle8.s" "r_finger_02_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle8.pm" "r_finger_02_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_02_knuckle_02_FK_jnt_scaleConstraint1.w0" "r_finger_02_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_02_knuckle_01_FK_jnt.ro" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "r_finger_02_knuckle_01_FK_jnt.pim" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "r_finger_02_knuckle_01_FK_jnt.rp" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "r_finger_02_knuckle_01_FK_jnt.rpt" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "r_finger_02_knuckle_01_FK_jnt.jo" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "nurbsCircle17.t" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "nurbsCircle17.rp" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "nurbsCircle17.rpt" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "nurbsCircle17.r" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "nurbsCircle17.ro" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "nurbsCircle17.s" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle17.pm" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.w0" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_02_knuckle_01_FK_jnt.ssc" "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "r_finger_02_knuckle_01_FK_jnt.pim" "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "nurbsCircle17.s" "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle17.pm" "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1.w0" "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "r_arm_03_FK_jnt.s" "r_finger_03_knuckle_01_FK_jnt.is";
-connectAttr "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1.csx" "r_finger_03_knuckle_01_FK_jnt.sx"
-		;
-connectAttr "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1.csy" "r_finger_03_knuckle_01_FK_jnt.sy"
-		;
-connectAttr "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1.csz" "r_finger_03_knuckle_01_FK_jnt.sz"
-		;
-connectAttr "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.ctx" "r_finger_03_knuckle_01_FK_jnt.tx"
-		;
-connectAttr "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.cty" "r_finger_03_knuckle_01_FK_jnt.ty"
-		;
-connectAttr "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.ctz" "r_finger_03_knuckle_01_FK_jnt.tz"
-		;
-connectAttr "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.crx" "r_finger_03_knuckle_01_FK_jnt.rx"
-		;
-connectAttr "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.cry" "r_finger_03_knuckle_01_FK_jnt.ry"
-		;
-connectAttr "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.crz" "r_finger_03_knuckle_01_FK_jnt.rz"
-		;
-connectAttr "r_finger_03_knuckle_01_FK_jnt.s" "r_finger_03_knuckle_02_FK_jnt.is"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt_scaleConstraint1.csx" "r_finger_03_knuckle_02_FK_jnt.sx"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt_scaleConstraint1.csy" "r_finger_03_knuckle_02_FK_jnt.sy"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt_scaleConstraint1.csz" "r_finger_03_knuckle_02_FK_jnt.sz"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.ctx" "r_finger_03_knuckle_02_FK_jnt.tx"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.cty" "r_finger_03_knuckle_02_FK_jnt.ty"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.ctz" "r_finger_03_knuckle_02_FK_jnt.tz"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.crx" "r_finger_03_knuckle_02_FK_jnt.rx"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.cry" "r_finger_03_knuckle_02_FK_jnt.ry"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.crz" "r_finger_03_knuckle_02_FK_jnt.rz"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt.s" "r_finger_03_knuckle_03_FK_jnt.is"
-		;
-connectAttr "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.ctx" "r_finger_03_knuckle_03_FK_jnt.tx"
-		;
-connectAttr "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.cty" "r_finger_03_knuckle_03_FK_jnt.ty"
-		;
-connectAttr "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.ctz" "r_finger_03_knuckle_03_FK_jnt.tz"
-		;
-connectAttr "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.crx" "r_finger_03_knuckle_03_FK_jnt.rx"
-		;
-connectAttr "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.cry" "r_finger_03_knuckle_03_FK_jnt.ry"
-		;
-connectAttr "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.crz" "r_finger_03_knuckle_03_FK_jnt.rz"
-		;
-connectAttr "r_finger_03_knuckle_03_FK_jnt_scaleConstraint1.csx" "r_finger_03_knuckle_03_FK_jnt.sx"
-		;
-connectAttr "r_finger_03_knuckle_03_FK_jnt_scaleConstraint1.csy" "r_finger_03_knuckle_03_FK_jnt.sy"
-		;
-connectAttr "r_finger_03_knuckle_03_FK_jnt_scaleConstraint1.csz" "r_finger_03_knuckle_03_FK_jnt.sz"
-		;
-connectAttr "r_finger_03_knuckle_03_FK_jnt.ro" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "r_finger_03_knuckle_03_FK_jnt.pim" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "r_finger_03_knuckle_03_FK_jnt.rp" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "r_finger_03_knuckle_03_FK_jnt.rpt" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "r_finger_03_knuckle_03_FK_jnt.jo" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "nurbsCircle11.t" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "nurbsCircle11.rp" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "nurbsCircle11.rpt" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "nurbsCircle11.r" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "nurbsCircle11.ro" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "nurbsCircle11.s" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle11.pm" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.w0" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_03_knuckle_03_FK_jnt.ssc" "r_finger_03_knuckle_03_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "r_finger_03_knuckle_03_FK_jnt.pim" "r_finger_03_knuckle_03_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "nurbsCircle11.s" "r_finger_03_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle11.pm" "r_finger_03_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_03_knuckle_03_FK_jnt_scaleConstraint1.w0" "r_finger_03_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt.ro" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt.pim" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt.rp" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt.rpt" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt.jo" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "nurbsCircle5.t" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "nurbsCircle5.rp" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "nurbsCircle5.rpt" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "nurbsCircle5.r" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "nurbsCircle5.ro" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "nurbsCircle5.s" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle5.pm" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.w0" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt.ssc" "r_finger_03_knuckle_02_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt.pim" "r_finger_03_knuckle_02_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "nurbsCircle5.s" "r_finger_03_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle5.pm" "r_finger_03_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_03_knuckle_02_FK_jnt_scaleConstraint1.w0" "r_finger_03_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_03_knuckle_01_FK_jnt.ro" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "r_finger_03_knuckle_01_FK_jnt.pim" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "r_finger_03_knuckle_01_FK_jnt.rp" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "r_finger_03_knuckle_01_FK_jnt.rpt" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "r_finger_03_knuckle_01_FK_jnt.jo" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "nurbsCircle20.t" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "nurbsCircle20.rp" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "nurbsCircle20.rpt" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "nurbsCircle20.r" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "nurbsCircle20.ro" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "nurbsCircle20.s" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle20.pm" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.w0" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_03_knuckle_01_FK_jnt.ssc" "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "r_finger_03_knuckle_01_FK_jnt.pim" "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "nurbsCircle20.s" "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle20.pm" "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1.w0" "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "r_arm_03_FK_jnt.s" "r_finger_04_knuckle_01_FK_jnt.is";
-connectAttr "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1.csx" "r_finger_04_knuckle_01_FK_jnt.sx"
-		;
-connectAttr "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1.csy" "r_finger_04_knuckle_01_FK_jnt.sy"
-		;
-connectAttr "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1.csz" "r_finger_04_knuckle_01_FK_jnt.sz"
-		;
-connectAttr "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.ctx" "r_finger_04_knuckle_01_FK_jnt.tx"
-		;
-connectAttr "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.cty" "r_finger_04_knuckle_01_FK_jnt.ty"
-		;
-connectAttr "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.ctz" "r_finger_04_knuckle_01_FK_jnt.tz"
-		;
-connectAttr "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.crx" "r_finger_04_knuckle_01_FK_jnt.rx"
-		;
-connectAttr "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.cry" "r_finger_04_knuckle_01_FK_jnt.ry"
-		;
-connectAttr "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.crz" "r_finger_04_knuckle_01_FK_jnt.rz"
-		;
-connectAttr "r_finger_04_knuckle_01_FK_jnt.s" "r_finger_04_knuckle_02_FK_jnt.is"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt_scaleConstraint1.csx" "r_finger_04_knuckle_02_FK_jnt.sx"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt_scaleConstraint1.csy" "r_finger_04_knuckle_02_FK_jnt.sy"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt_scaleConstraint1.csz" "r_finger_04_knuckle_02_FK_jnt.sz"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.ctx" "r_finger_04_knuckle_02_FK_jnt.tx"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.cty" "r_finger_04_knuckle_02_FK_jnt.ty"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.ctz" "r_finger_04_knuckle_02_FK_jnt.tz"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.crx" "r_finger_04_knuckle_02_FK_jnt.rx"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.cry" "r_finger_04_knuckle_02_FK_jnt.ry"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.crz" "r_finger_04_knuckle_02_FK_jnt.rz"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt.s" "r_finger_04_knuckle_03_FK_jnt.is"
-		;
-connectAttr "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.ctx" "r_finger_04_knuckle_03_FK_jnt.tx"
-		;
-connectAttr "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.cty" "r_finger_04_knuckle_03_FK_jnt.ty"
-		;
-connectAttr "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.ctz" "r_finger_04_knuckle_03_FK_jnt.tz"
-		;
-connectAttr "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.crx" "r_finger_04_knuckle_03_FK_jnt.rx"
-		;
-connectAttr "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.cry" "r_finger_04_knuckle_03_FK_jnt.ry"
-		;
-connectAttr "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.crz" "r_finger_04_knuckle_03_FK_jnt.rz"
-		;
-connectAttr "r_finger_04_knuckle_03_FK_jnt_scaleConstraint1.csx" "r_finger_04_knuckle_03_FK_jnt.sx"
-		;
-connectAttr "r_finger_04_knuckle_03_FK_jnt_scaleConstraint1.csy" "r_finger_04_knuckle_03_FK_jnt.sy"
-		;
-connectAttr "r_finger_04_knuckle_03_FK_jnt_scaleConstraint1.csz" "r_finger_04_knuckle_03_FK_jnt.sz"
-		;
-connectAttr "r_finger_04_knuckle_03_FK_jnt.ro" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "r_finger_04_knuckle_03_FK_jnt.pim" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "r_finger_04_knuckle_03_FK_jnt.rp" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "r_finger_04_knuckle_03_FK_jnt.rpt" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "r_finger_04_knuckle_03_FK_jnt.jo" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "nurbsCircle21.t" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "nurbsCircle21.rp" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "nurbsCircle21.rpt" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "nurbsCircle21.r" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "nurbsCircle21.ro" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "nurbsCircle21.s" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle21.pm" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.w0" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_04_knuckle_03_FK_jnt.ssc" "r_finger_04_knuckle_03_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "r_finger_04_knuckle_03_FK_jnt.pim" "r_finger_04_knuckle_03_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "nurbsCircle21.s" "r_finger_04_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle21.pm" "r_finger_04_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_04_knuckle_03_FK_jnt_scaleConstraint1.w0" "r_finger_04_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt.ro" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt.pim" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt.rp" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt.rpt" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt.jo" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "nurbsCircle19.t" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "nurbsCircle19.rp" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "nurbsCircle19.rpt" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "nurbsCircle19.r" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "nurbsCircle19.ro" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "nurbsCircle19.s" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle19.pm" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.w0" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt.ssc" "r_finger_04_knuckle_02_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt.pim" "r_finger_04_knuckle_02_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "nurbsCircle19.s" "r_finger_04_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle19.pm" "r_finger_04_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_04_knuckle_02_FK_jnt_scaleConstraint1.w0" "r_finger_04_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_04_knuckle_01_FK_jnt.ro" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "r_finger_04_knuckle_01_FK_jnt.pim" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "r_finger_04_knuckle_01_FK_jnt.rp" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "r_finger_04_knuckle_01_FK_jnt.rpt" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "r_finger_04_knuckle_01_FK_jnt.jo" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "nurbsCircle10.t" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "nurbsCircle10.rp" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "nurbsCircle10.rpt" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "nurbsCircle10.r" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "nurbsCircle10.ro" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "nurbsCircle10.s" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle10.pm" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.w0" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_04_knuckle_01_FK_jnt.ssc" "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "r_finger_04_knuckle_01_FK_jnt.pim" "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "nurbsCircle10.s" "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle10.pm" "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1.w0" "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "r_arm_03_FK_jnt.s" "r_finger_05_knuckle_01_FK_jnt.is";
-connectAttr "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1.csx" "r_finger_05_knuckle_01_FK_jnt.sx"
-		;
-connectAttr "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1.csy" "r_finger_05_knuckle_01_FK_jnt.sy"
-		;
-connectAttr "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1.csz" "r_finger_05_knuckle_01_FK_jnt.sz"
-		;
-connectAttr "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.ctx" "r_finger_05_knuckle_01_FK_jnt.tx"
-		;
-connectAttr "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.cty" "r_finger_05_knuckle_01_FK_jnt.ty"
-		;
-connectAttr "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.ctz" "r_finger_05_knuckle_01_FK_jnt.tz"
-		;
-connectAttr "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.crx" "r_finger_05_knuckle_01_FK_jnt.rx"
-		;
-connectAttr "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.cry" "r_finger_05_knuckle_01_FK_jnt.ry"
-		;
-connectAttr "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.crz" "r_finger_05_knuckle_01_FK_jnt.rz"
-		;
-connectAttr "r_finger_05_knuckle_01_FK_jnt.s" "r_finger_05_knuckle_02_FK_jnt.is"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt_scaleConstraint1.csx" "r_finger_05_knuckle_02_FK_jnt.sx"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt_scaleConstraint1.csy" "r_finger_05_knuckle_02_FK_jnt.sy"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt_scaleConstraint1.csz" "r_finger_05_knuckle_02_FK_jnt.sz"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.ctx" "r_finger_05_knuckle_02_FK_jnt.tx"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.cty" "r_finger_05_knuckle_02_FK_jnt.ty"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.ctz" "r_finger_05_knuckle_02_FK_jnt.tz"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.crx" "r_finger_05_knuckle_02_FK_jnt.rx"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.cry" "r_finger_05_knuckle_02_FK_jnt.ry"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.crz" "r_finger_05_knuckle_02_FK_jnt.rz"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt.s" "r_finger_05_knuckle_03_FK_jnt.is"
-		;
-connectAttr "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.ctx" "r_finger_05_knuckle_03_FK_jnt.tx"
-		;
-connectAttr "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.cty" "r_finger_05_knuckle_03_FK_jnt.ty"
-		;
-connectAttr "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.ctz" "r_finger_05_knuckle_03_FK_jnt.tz"
-		;
-connectAttr "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.crx" "r_finger_05_knuckle_03_FK_jnt.rx"
-		;
-connectAttr "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.cry" "r_finger_05_knuckle_03_FK_jnt.ry"
-		;
-connectAttr "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.crz" "r_finger_05_knuckle_03_FK_jnt.rz"
-		;
-connectAttr "r_finger_05_knuckle_03_FK_jnt_scaleConstraint1.csx" "r_finger_05_knuckle_03_FK_jnt.sx"
-		;
-connectAttr "r_finger_05_knuckle_03_FK_jnt_scaleConstraint1.csy" "r_finger_05_knuckle_03_FK_jnt.sy"
-		;
-connectAttr "r_finger_05_knuckle_03_FK_jnt_scaleConstraint1.csz" "r_finger_05_knuckle_03_FK_jnt.sz"
-		;
-connectAttr "r_finger_05_knuckle_03_FK_jnt.ro" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "r_finger_05_knuckle_03_FK_jnt.pim" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "r_finger_05_knuckle_03_FK_jnt.rp" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "r_finger_05_knuckle_03_FK_jnt.rpt" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "r_finger_05_knuckle_03_FK_jnt.jo" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "nurbsCircle2.t" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "nurbsCircle2.rp" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "nurbsCircle2.rpt" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "nurbsCircle2.r" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "nurbsCircle2.ro" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "nurbsCircle2.s" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle2.pm" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.w0" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_05_knuckle_03_FK_jnt.ssc" "r_finger_05_knuckle_03_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "r_finger_05_knuckle_03_FK_jnt.pim" "r_finger_05_knuckle_03_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "nurbsCircle2.s" "r_finger_05_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle2.pm" "r_finger_05_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_05_knuckle_03_FK_jnt_scaleConstraint1.w0" "r_finger_05_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt.ro" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt.pim" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt.rp" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt.rpt" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt.jo" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "nurbsCircle22.t" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "nurbsCircle22.rp" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "nurbsCircle22.rpt" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "nurbsCircle22.r" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "nurbsCircle22.ro" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "nurbsCircle22.s" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle22.pm" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.w0" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt.ssc" "r_finger_05_knuckle_02_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt.pim" "r_finger_05_knuckle_02_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "nurbsCircle22.s" "r_finger_05_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle22.pm" "r_finger_05_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_05_knuckle_02_FK_jnt_scaleConstraint1.w0" "r_finger_05_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_05_knuckle_01_FK_jnt.ro" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.cro"
-		;
-connectAttr "r_finger_05_knuckle_01_FK_jnt.pim" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.cpim"
-		;
-connectAttr "r_finger_05_knuckle_01_FK_jnt.rp" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.crp"
-		;
-connectAttr "r_finger_05_knuckle_01_FK_jnt.rpt" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.crt"
-		;
-connectAttr "r_finger_05_knuckle_01_FK_jnt.jo" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.cjo"
-		;
-connectAttr "nurbsCircle16.t" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "nurbsCircle16.rp" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "nurbsCircle16.rpt" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "nurbsCircle16.r" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "nurbsCircle16.ro" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "nurbsCircle16.s" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle16.pm" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.w0" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "r_finger_05_knuckle_01_FK_jnt.ssc" "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1.tsc"
-		;
-connectAttr "r_finger_05_knuckle_01_FK_jnt.pim" "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1.cpim"
-		;
-connectAttr "nurbsCircle16.s" "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "nurbsCircle16.pm" "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1.w0" "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
 connectAttr "r_arm_03_FK_jnt.ro" "r_arm_03_FK_jnt_parentConstraint1.cro";
 connectAttr "r_arm_03_FK_jnt.pim" "r_arm_03_FK_jnt_parentConstraint1.cpim";
 connectAttr "r_arm_03_FK_jnt.rp" "r_arm_03_FK_jnt_parentConstraint1.crp";
@@ -40787,6 +49594,841 @@ connectAttr "l_arm_03_RK_jnt_scaleConstraint1.w1" "l_arm_03_RK_jnt_scaleConstrai
 connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1.LarmIKFK" "l_arm_03_RK_jnt_scaleConstraint1.w0"
 		;
 connectAttr "L_arm_IKFK_rev.ox" "l_arm_03_RK_jnt_scaleConstraint1.w1";
+connectAttr "l_arm_03_RK_jnt.s" "l_finger_01_knuckle_01_FK_jnt.is";
+connectAttr "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1.csx" "l_finger_01_knuckle_01_FK_jnt.sx"
+		;
+connectAttr "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1.csy" "l_finger_01_knuckle_01_FK_jnt.sy"
+		;
+connectAttr "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1.csz" "l_finger_01_knuckle_01_FK_jnt.sz"
+		;
+connectAttr "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.ctx" "l_finger_01_knuckle_01_FK_jnt.tx"
+		;
+connectAttr "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.cty" "l_finger_01_knuckle_01_FK_jnt.ty"
+		;
+connectAttr "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.ctz" "l_finger_01_knuckle_01_FK_jnt.tz"
+		;
+connectAttr "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.crx" "l_finger_01_knuckle_01_FK_jnt.rx"
+		;
+connectAttr "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.cry" "l_finger_01_knuckle_01_FK_jnt.ry"
+		;
+connectAttr "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.crz" "l_finger_01_knuckle_01_FK_jnt.rz"
+		;
+connectAttr "l_finger_01_knuckle_01_FK_jnt.s" "l_finger_01_knuckle_02_FK_jnt.is"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1.csx" "l_finger_01_knuckle_02_FK_jnt.sx"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1.csy" "l_finger_01_knuckle_02_FK_jnt.sy"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1.csz" "l_finger_01_knuckle_02_FK_jnt.sz"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.ctx" "l_finger_01_knuckle_02_FK_jnt.tx"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.cty" "l_finger_01_knuckle_02_FK_jnt.ty"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.ctz" "l_finger_01_knuckle_02_FK_jnt.tz"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.crx" "l_finger_01_knuckle_02_FK_jnt.rx"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.cry" "l_finger_01_knuckle_02_FK_jnt.ry"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.crz" "l_finger_01_knuckle_02_FK_jnt.rz"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt.s" "l_finger_01_knuckle_03_FK_jnt.is"
+		;
+connectAttr "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.ctx" "l_finger_01_knuckle_03_FK_jnt.tx"
+		;
+connectAttr "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.cty" "l_finger_01_knuckle_03_FK_jnt.ty"
+		;
+connectAttr "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.ctz" "l_finger_01_knuckle_03_FK_jnt.tz"
+		;
+connectAttr "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.crx" "l_finger_01_knuckle_03_FK_jnt.rx"
+		;
+connectAttr "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.cry" "l_finger_01_knuckle_03_FK_jnt.ry"
+		;
+connectAttr "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.crz" "l_finger_01_knuckle_03_FK_jnt.rz"
+		;
+connectAttr "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1.csx" "l_finger_01_knuckle_03_FK_jnt.sx"
+		;
+connectAttr "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1.csy" "l_finger_01_knuckle_03_FK_jnt.sy"
+		;
+connectAttr "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1.csz" "l_finger_01_knuckle_03_FK_jnt.sz"
+		;
+connectAttr "l_finger_01_knuckle_03_FK_jnt.ro" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "l_finger_01_knuckle_03_FK_jnt.pim" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "l_finger_01_knuckle_03_FK_jnt.rp" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "l_finger_01_knuckle_03_FK_jnt.rpt" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "l_finger_01_knuckle_03_FK_jnt.jo" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_03_FK_ctrl_grp|nurbsCircle1.t" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_03_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_03_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_03_FK_ctrl_grp|nurbsCircle1.r" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_03_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.w0" "l_finger_01_knuckle_03_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_01_knuckle_03_FK_jnt.ssc" "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "l_finger_01_knuckle_03_FK_jnt.pim" "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1.w0" "l_finger_01_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt.ro" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt.pim" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt.rp" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt.rpt" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt.jo" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1.t" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1.r" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.w0" "l_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt.ssc" "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt.pim" "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_01_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1.w0" "l_finger_01_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_01_knuckle_01_FK_jnt.ro" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "l_finger_01_knuckle_01_FK_jnt.pim" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "l_finger_01_knuckle_01_FK_jnt.rp" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "l_finger_01_knuckle_01_FK_jnt.rpt" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "l_finger_01_knuckle_01_FK_jnt.jo" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1.t" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1.r" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.w0" "l_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_01_knuckle_01_FK_jnt.ssc" "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "l_finger_01_knuckle_01_FK_jnt.pim" "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_01_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1.w0" "l_finger_01_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "l_arm_03_RK_jnt.s" "l_finger_02_knuckle_01_FK_jnt.is";
+connectAttr "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1.csx" "l_finger_02_knuckle_01_FK_jnt.sx"
+		;
+connectAttr "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1.csy" "l_finger_02_knuckle_01_FK_jnt.sy"
+		;
+connectAttr "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1.csz" "l_finger_02_knuckle_01_FK_jnt.sz"
+		;
+connectAttr "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.ctx" "l_finger_02_knuckle_01_FK_jnt.tx"
+		;
+connectAttr "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.cty" "l_finger_02_knuckle_01_FK_jnt.ty"
+		;
+connectAttr "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.ctz" "l_finger_02_knuckle_01_FK_jnt.tz"
+		;
+connectAttr "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.crx" "l_finger_02_knuckle_01_FK_jnt.rx"
+		;
+connectAttr "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.cry" "l_finger_02_knuckle_01_FK_jnt.ry"
+		;
+connectAttr "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.crz" "l_finger_02_knuckle_01_FK_jnt.rz"
+		;
+connectAttr "l_finger_02_knuckle_01_FK_jnt.s" "l_finger_02_knuckle_02_FK_jnt.is"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1.csx" "l_finger_02_knuckle_02_FK_jnt.sx"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1.csy" "l_finger_02_knuckle_02_FK_jnt.sy"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1.csz" "l_finger_02_knuckle_02_FK_jnt.sz"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.ctx" "l_finger_02_knuckle_02_FK_jnt.tx"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.cty" "l_finger_02_knuckle_02_FK_jnt.ty"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.ctz" "l_finger_02_knuckle_02_FK_jnt.tz"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.crx" "l_finger_02_knuckle_02_FK_jnt.rx"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.cry" "l_finger_02_knuckle_02_FK_jnt.ry"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.crz" "l_finger_02_knuckle_02_FK_jnt.rz"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt.s" "l_finger_02_knuckle_03_FK_jnt.is"
+		;
+connectAttr "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.ctx" "l_finger_02_knuckle_03_FK_jnt.tx"
+		;
+connectAttr "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.cty" "l_finger_02_knuckle_03_FK_jnt.ty"
+		;
+connectAttr "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.ctz" "l_finger_02_knuckle_03_FK_jnt.tz"
+		;
+connectAttr "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.crx" "l_finger_02_knuckle_03_FK_jnt.rx"
+		;
+connectAttr "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.cry" "l_finger_02_knuckle_03_FK_jnt.ry"
+		;
+connectAttr "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.crz" "l_finger_02_knuckle_03_FK_jnt.rz"
+		;
+connectAttr "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1.csx" "l_finger_02_knuckle_03_FK_jnt.sx"
+		;
+connectAttr "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1.csy" "l_finger_02_knuckle_03_FK_jnt.sy"
+		;
+connectAttr "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1.csz" "l_finger_02_knuckle_03_FK_jnt.sz"
+		;
+connectAttr "l_finger_02_knuckle_03_FK_jnt.ro" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "l_finger_02_knuckle_03_FK_jnt.pim" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "l_finger_02_knuckle_03_FK_jnt.rp" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "l_finger_02_knuckle_03_FK_jnt.rpt" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "l_finger_02_knuckle_03_FK_jnt.jo" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_03_FK_ctrl_grp|nurbsCircle1.t" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_03_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_03_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_03_FK_ctrl_grp|nurbsCircle1.r" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_03_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.w0" "l_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_02_knuckle_03_FK_jnt.ssc" "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "l_finger_02_knuckle_03_FK_jnt.pim" "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1.w0" "l_finger_02_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt.ro" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt.pim" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt.rp" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt.rpt" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt.jo" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1.t" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1.r" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.w0" "l_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt.ssc" "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt.pim" "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_02_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1.w0" "l_finger_02_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_02_knuckle_01_FK_jnt.ro" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "l_finger_02_knuckle_01_FK_jnt.pim" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "l_finger_02_knuckle_01_FK_jnt.rp" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "l_finger_02_knuckle_01_FK_jnt.rpt" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "l_finger_02_knuckle_01_FK_jnt.jo" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1.t" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1.r" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.w0" "l_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_02_knuckle_01_FK_jnt.ssc" "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "l_finger_02_knuckle_01_FK_jnt.pim" "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_02_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1.w0" "l_finger_02_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "l_arm_03_RK_jnt.s" "l_finger_03_knuckle_01_FK_jnt.is";
+connectAttr "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1.csx" "l_finger_03_knuckle_01_FK_jnt.sx"
+		;
+connectAttr "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1.csy" "l_finger_03_knuckle_01_FK_jnt.sy"
+		;
+connectAttr "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1.csz" "l_finger_03_knuckle_01_FK_jnt.sz"
+		;
+connectAttr "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.ctx" "l_finger_03_knuckle_01_FK_jnt.tx"
+		;
+connectAttr "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.cty" "l_finger_03_knuckle_01_FK_jnt.ty"
+		;
+connectAttr "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.ctz" "l_finger_03_knuckle_01_FK_jnt.tz"
+		;
+connectAttr "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.crx" "l_finger_03_knuckle_01_FK_jnt.rx"
+		;
+connectAttr "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.cry" "l_finger_03_knuckle_01_FK_jnt.ry"
+		;
+connectAttr "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.crz" "l_finger_03_knuckle_01_FK_jnt.rz"
+		;
+connectAttr "l_finger_03_knuckle_01_FK_jnt.s" "l_finger_03_knuckle_02_FK_jnt.is"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1.csx" "l_finger_03_knuckle_02_FK_jnt.sx"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1.csy" "l_finger_03_knuckle_02_FK_jnt.sy"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1.csz" "l_finger_03_knuckle_02_FK_jnt.sz"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.ctx" "l_finger_03_knuckle_02_FK_jnt.tx"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.cty" "l_finger_03_knuckle_02_FK_jnt.ty"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.ctz" "l_finger_03_knuckle_02_FK_jnt.tz"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.crx" "l_finger_03_knuckle_02_FK_jnt.rx"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.cry" "l_finger_03_knuckle_02_FK_jnt.ry"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.crz" "l_finger_03_knuckle_02_FK_jnt.rz"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt.s" "l_finger_03_knuckle_03_FK_jnt.is"
+		;
+connectAttr "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.ctx" "l_finger_03_knuckle_03_FK_jnt.tx"
+		;
+connectAttr "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.cty" "l_finger_03_knuckle_03_FK_jnt.ty"
+		;
+connectAttr "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.ctz" "l_finger_03_knuckle_03_FK_jnt.tz"
+		;
+connectAttr "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.crx" "l_finger_03_knuckle_03_FK_jnt.rx"
+		;
+connectAttr "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.cry" "l_finger_03_knuckle_03_FK_jnt.ry"
+		;
+connectAttr "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.crz" "l_finger_03_knuckle_03_FK_jnt.rz"
+		;
+connectAttr "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1.csx" "l_finger_03_knuckle_03_FK_jnt.sx"
+		;
+connectAttr "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1.csy" "l_finger_03_knuckle_03_FK_jnt.sy"
+		;
+connectAttr "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1.csz" "l_finger_03_knuckle_03_FK_jnt.sz"
+		;
+connectAttr "l_finger_03_knuckle_03_FK_jnt.ro" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "l_finger_03_knuckle_03_FK_jnt.pim" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "l_finger_03_knuckle_03_FK_jnt.rp" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "l_finger_03_knuckle_03_FK_jnt.rpt" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "l_finger_03_knuckle_03_FK_jnt.jo" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_03_FK_ctrl_grp|nurbsCircle1.t" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_03_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_03_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_03_FK_ctrl_grp|nurbsCircle1.r" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_03_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.w0" "l_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_03_knuckle_03_FK_jnt.ssc" "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "l_finger_03_knuckle_03_FK_jnt.pim" "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1.w0" "l_finger_03_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt.ro" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt.pim" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt.rp" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt.rpt" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt.jo" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1.t" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1.r" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.w0" "l_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt.ssc" "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt.pim" "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_03_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1.w0" "l_finger_03_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_03_knuckle_01_FK_jnt.ro" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "l_finger_03_knuckle_01_FK_jnt.pim" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "l_finger_03_knuckle_01_FK_jnt.rp" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "l_finger_03_knuckle_01_FK_jnt.rpt" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "l_finger_03_knuckle_01_FK_jnt.jo" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1.t" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1.r" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.w0" "l_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_03_knuckle_01_FK_jnt.ssc" "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "l_finger_03_knuckle_01_FK_jnt.pim" "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_03_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1.w0" "l_finger_03_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "l_arm_03_RK_jnt.s" "l_finger_04_knuckle_01_FK_jnt.is";
+connectAttr "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1.csx" "l_finger_04_knuckle_01_FK_jnt.sx"
+		;
+connectAttr "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1.csy" "l_finger_04_knuckle_01_FK_jnt.sy"
+		;
+connectAttr "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1.csz" "l_finger_04_knuckle_01_FK_jnt.sz"
+		;
+connectAttr "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.ctx" "l_finger_04_knuckle_01_FK_jnt.tx"
+		;
+connectAttr "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.cty" "l_finger_04_knuckle_01_FK_jnt.ty"
+		;
+connectAttr "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.ctz" "l_finger_04_knuckle_01_FK_jnt.tz"
+		;
+connectAttr "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.crx" "l_finger_04_knuckle_01_FK_jnt.rx"
+		;
+connectAttr "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.cry" "l_finger_04_knuckle_01_FK_jnt.ry"
+		;
+connectAttr "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.crz" "l_finger_04_knuckle_01_FK_jnt.rz"
+		;
+connectAttr "l_finger_04_knuckle_01_FK_jnt.s" "l_finger_04_knuckle_02_FK_jnt.is"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1.csx" "l_finger_04_knuckle_02_FK_jnt.sx"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1.csy" "l_finger_04_knuckle_02_FK_jnt.sy"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1.csz" "l_finger_04_knuckle_02_FK_jnt.sz"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.ctx" "l_finger_04_knuckle_02_FK_jnt.tx"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.cty" "l_finger_04_knuckle_02_FK_jnt.ty"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.ctz" "l_finger_04_knuckle_02_FK_jnt.tz"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.crx" "l_finger_04_knuckle_02_FK_jnt.rx"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.cry" "l_finger_04_knuckle_02_FK_jnt.ry"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.crz" "l_finger_04_knuckle_02_FK_jnt.rz"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt.s" "l_finger_04_knuckle_03_FK_jnt.is"
+		;
+connectAttr "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.ctx" "l_finger_04_knuckle_03_FK_jnt.tx"
+		;
+connectAttr "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.cty" "l_finger_04_knuckle_03_FK_jnt.ty"
+		;
+connectAttr "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.ctz" "l_finger_04_knuckle_03_FK_jnt.tz"
+		;
+connectAttr "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.crx" "l_finger_04_knuckle_03_FK_jnt.rx"
+		;
+connectAttr "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.cry" "l_finger_04_knuckle_03_FK_jnt.ry"
+		;
+connectAttr "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.crz" "l_finger_04_knuckle_03_FK_jnt.rz"
+		;
+connectAttr "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1.csx" "l_finger_04_knuckle_03_FK_jnt.sx"
+		;
+connectAttr "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1.csy" "l_finger_04_knuckle_03_FK_jnt.sy"
+		;
+connectAttr "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1.csz" "l_finger_04_knuckle_03_FK_jnt.sz"
+		;
+connectAttr "l_finger_04_knuckle_03_FK_jnt.ro" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "l_finger_04_knuckle_03_FK_jnt.pim" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "l_finger_04_knuckle_03_FK_jnt.rp" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "l_finger_04_knuckle_03_FK_jnt.rpt" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "l_finger_04_knuckle_03_FK_jnt.jo" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_03_FK_ctrl_grp|nurbsCircle1.t" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_03_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_03_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_03_FK_ctrl_grp|nurbsCircle1.r" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_03_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.w0" "l_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_04_knuckle_03_FK_jnt.ssc" "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "l_finger_04_knuckle_03_FK_jnt.pim" "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1.w0" "l_finger_04_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt.ro" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt.pim" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt.rp" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt.rpt" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt.jo" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1.t" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1.r" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.w0" "l_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt.ssc" "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt.pim" "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_04_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1.w0" "l_finger_04_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_04_knuckle_01_FK_jnt.ro" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "l_finger_04_knuckle_01_FK_jnt.pim" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "l_finger_04_knuckle_01_FK_jnt.rp" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "l_finger_04_knuckle_01_FK_jnt.rpt" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "l_finger_04_knuckle_01_FK_jnt.jo" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1.t" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1.r" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.w0" "l_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_04_knuckle_01_FK_jnt.ssc" "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "l_finger_04_knuckle_01_FK_jnt.pim" "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_04_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1.w0" "l_finger_04_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "l_arm_03_RK_jnt.s" "l_finger_05_knuckle_01_FK_jnt.is";
+connectAttr "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1.csx" "l_finger_05_knuckle_01_FK_jnt.sx"
+		;
+connectAttr "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1.csy" "l_finger_05_knuckle_01_FK_jnt.sy"
+		;
+connectAttr "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1.csz" "l_finger_05_knuckle_01_FK_jnt.sz"
+		;
+connectAttr "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.ctx" "l_finger_05_knuckle_01_FK_jnt.tx"
+		;
+connectAttr "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.cty" "l_finger_05_knuckle_01_FK_jnt.ty"
+		;
+connectAttr "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.ctz" "l_finger_05_knuckle_01_FK_jnt.tz"
+		;
+connectAttr "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.crx" "l_finger_05_knuckle_01_FK_jnt.rx"
+		;
+connectAttr "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.cry" "l_finger_05_knuckle_01_FK_jnt.ry"
+		;
+connectAttr "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.crz" "l_finger_05_knuckle_01_FK_jnt.rz"
+		;
+connectAttr "l_finger_05_knuckle_01_FK_jnt.s" "l_finger_05_knuckle_02_FK_jnt.is"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1.csx" "l_finger_05_knuckle_02_FK_jnt.sx"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1.csy" "l_finger_05_knuckle_02_FK_jnt.sy"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1.csz" "l_finger_05_knuckle_02_FK_jnt.sz"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.ctx" "l_finger_05_knuckle_02_FK_jnt.tx"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.cty" "l_finger_05_knuckle_02_FK_jnt.ty"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.ctz" "l_finger_05_knuckle_02_FK_jnt.tz"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.crx" "l_finger_05_knuckle_02_FK_jnt.rx"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.cry" "l_finger_05_knuckle_02_FK_jnt.ry"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.crz" "l_finger_05_knuckle_02_FK_jnt.rz"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt.s" "l_finger_05_knuckle_03_FK_jnt.is"
+		;
+connectAttr "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.ctx" "l_finger_05_knuckle_03_FK_jnt.tx"
+		;
+connectAttr "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.cty" "l_finger_05_knuckle_03_FK_jnt.ty"
+		;
+connectAttr "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.ctz" "l_finger_05_knuckle_03_FK_jnt.tz"
+		;
+connectAttr "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.crx" "l_finger_05_knuckle_03_FK_jnt.rx"
+		;
+connectAttr "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.cry" "l_finger_05_knuckle_03_FK_jnt.ry"
+		;
+connectAttr "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.crz" "l_finger_05_knuckle_03_FK_jnt.rz"
+		;
+connectAttr "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1.csx" "l_finger_05_knuckle_03_FK_jnt.sx"
+		;
+connectAttr "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1.csy" "l_finger_05_knuckle_03_FK_jnt.sy"
+		;
+connectAttr "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1.csz" "l_finger_05_knuckle_03_FK_jnt.sz"
+		;
+connectAttr "l_finger_05_knuckle_03_FK_jnt.ro" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "l_finger_05_knuckle_03_FK_jnt.pim" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "l_finger_05_knuckle_03_FK_jnt.rp" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "l_finger_05_knuckle_03_FK_jnt.rpt" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "l_finger_05_knuckle_03_FK_jnt.jo" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_03_FK_ctrl_grp|nurbsCircle1.t" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_03_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_03_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_03_FK_ctrl_grp|nurbsCircle1.r" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_03_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.w0" "l_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_05_knuckle_03_FK_jnt.ssc" "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "l_finger_05_knuckle_03_FK_jnt.pim" "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_03_FK_ctrl_grp|nurbsCircle1.s" "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_03_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1.w0" "l_finger_05_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt.ro" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt.pim" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt.rp" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt.rpt" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt.jo" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1.t" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1.r" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.w0" "l_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt.ssc" "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt.pim" "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1.s" "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1|l_finger_05_knuckle_02_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1.w0" "l_finger_05_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_05_knuckle_01_FK_jnt.ro" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "l_finger_05_knuckle_01_FK_jnt.pim" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "l_finger_05_knuckle_01_FK_jnt.rp" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "l_finger_05_knuckle_01_FK_jnt.rpt" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "l_finger_05_knuckle_01_FK_jnt.jo" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1.t" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1.rp" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1.rpt" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1.r" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1.ro" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.w0" "l_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "l_finger_05_knuckle_01_FK_jnt.ssc" "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "l_finger_05_knuckle_01_FK_jnt.pim" "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1.s" "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|l_hand_ctrl_grp|l_finger_05_knuckle_01_FK_ctrl_grp|nurbsCircle1.pm" "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1.w0" "l_finger_05_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
 connectAttr "l_arm_02_RK_jnt.ro" "l_arm_02_RK_jnt_parentConstraint1.cro";
 connectAttr "l_arm_02_RK_jnt.pim" "l_arm_02_RK_jnt_parentConstraint1.cpim";
 connectAttr "l_arm_02_RK_jnt.rp" "l_arm_02_RK_jnt_parentConstraint1.crp";
@@ -40952,6 +50594,803 @@ connectAttr "r_arm_03_RK_jnt_scaleConstraint1.w1" "r_arm_03_RK_jnt_scaleConstrai
 connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1.RarmIKFK" "r_arm_03_RK_jnt_scaleConstraint1.w0"
 		;
 connectAttr "R_arm_IKFK_rev.ox" "r_arm_03_RK_jnt_scaleConstraint1.w1";
+connectAttr "r_arm_03_RK_jnt.s" "r_finger_01_knuckle_01_FK_jnt.is";
+connectAttr "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1.csx" "r_finger_01_knuckle_01_FK_jnt.sx"
+		;
+connectAttr "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1.csy" "r_finger_01_knuckle_01_FK_jnt.sy"
+		;
+connectAttr "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1.csz" "r_finger_01_knuckle_01_FK_jnt.sz"
+		;
+connectAttr "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.ctx" "r_finger_01_knuckle_01_FK_jnt.tx"
+		;
+connectAttr "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.cty" "r_finger_01_knuckle_01_FK_jnt.ty"
+		;
+connectAttr "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.ctz" "r_finger_01_knuckle_01_FK_jnt.tz"
+		;
+connectAttr "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.crx" "r_finger_01_knuckle_01_FK_jnt.rx"
+		;
+connectAttr "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.cry" "r_finger_01_knuckle_01_FK_jnt.ry"
+		;
+connectAttr "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.crz" "r_finger_01_knuckle_01_FK_jnt.rz"
+		;
+connectAttr "r_finger_01_knuckle_01_FK_jnt.s" "r_finger_01_knuckle_02_FK_jnt.is"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt_scaleConstraint1.csx" "r_finger_01_knuckle_02_FK_jnt.sx"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt_scaleConstraint1.csy" "r_finger_01_knuckle_02_FK_jnt.sy"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt_scaleConstraint1.csz" "r_finger_01_knuckle_02_FK_jnt.sz"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.ctx" "r_finger_01_knuckle_02_FK_jnt.tx"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.cty" "r_finger_01_knuckle_02_FK_jnt.ty"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.ctz" "r_finger_01_knuckle_02_FK_jnt.tz"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.crx" "r_finger_01_knuckle_02_FK_jnt.rx"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.cry" "r_finger_01_knuckle_02_FK_jnt.ry"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.crz" "r_finger_01_knuckle_02_FK_jnt.rz"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt.s" "r_finger_01_knuckle_03_FK_jnt.is"
+		;
+connectAttr "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1.csx" "r_finger_01_knuckle_03_FK_jnt.sx"
+		;
+connectAttr "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1.csy" "r_finger_01_knuckle_03_FK_jnt.sy"
+		;
+connectAttr "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1.csz" "r_finger_01_knuckle_03_FK_jnt.sz"
+		;
+connectAttr "r_finger_01_knuckle_03_FK_jnt.ssc" "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "r_finger_01_knuckle_03_FK_jnt.pim" "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "nurbsCircle15.s" "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle15.pm" "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1.w0" "r_finger_01_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt.ro" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt.pim" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt.rp" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt.rpt" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt.jo" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "nurbsCircle4.t" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "nurbsCircle4.rp" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "nurbsCircle4.rpt" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "nurbsCircle4.r" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "nurbsCircle4.ro" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "nurbsCircle4.s" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle4.pm" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.w0" "r_finger_01_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt.ssc" "r_finger_01_knuckle_02_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt.pim" "r_finger_01_knuckle_02_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "nurbsCircle4.s" "r_finger_01_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle4.pm" "r_finger_01_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_01_knuckle_02_FK_jnt_scaleConstraint1.w0" "r_finger_01_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_01_knuckle_01_FK_jnt.ro" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "r_finger_01_knuckle_01_FK_jnt.pim" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "r_finger_01_knuckle_01_FK_jnt.rp" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "r_finger_01_knuckle_01_FK_jnt.rpt" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "r_finger_01_knuckle_01_FK_jnt.jo" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "nurbsCircle18.t" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "nurbsCircle18.rp" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "nurbsCircle18.rpt" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "nurbsCircle18.r" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "nurbsCircle18.ro" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "nurbsCircle18.s" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle18.pm" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.w0" "r_finger_01_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_01_knuckle_01_FK_jnt.ssc" "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "r_finger_01_knuckle_01_FK_jnt.pim" "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "nurbsCircle18.s" "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle18.pm" "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1.w0" "r_finger_01_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "r_arm_03_RK_jnt.s" "r_finger_02_knuckle_01_FK_jnt.is";
+connectAttr "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1.csx" "r_finger_02_knuckle_01_FK_jnt.sx"
+		;
+connectAttr "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1.csy" "r_finger_02_knuckle_01_FK_jnt.sy"
+		;
+connectAttr "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1.csz" "r_finger_02_knuckle_01_FK_jnt.sz"
+		;
+connectAttr "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.ctx" "r_finger_02_knuckle_01_FK_jnt.tx"
+		;
+connectAttr "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.cty" "r_finger_02_knuckle_01_FK_jnt.ty"
+		;
+connectAttr "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.ctz" "r_finger_02_knuckle_01_FK_jnt.tz"
+		;
+connectAttr "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.crx" "r_finger_02_knuckle_01_FK_jnt.rx"
+		;
+connectAttr "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.cry" "r_finger_02_knuckle_01_FK_jnt.ry"
+		;
+connectAttr "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.crz" "r_finger_02_knuckle_01_FK_jnt.rz"
+		;
+connectAttr "r_finger_02_knuckle_01_FK_jnt.s" "r_finger_02_knuckle_02_FK_jnt.is"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt_scaleConstraint1.csx" "r_finger_02_knuckle_02_FK_jnt.sx"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt_scaleConstraint1.csy" "r_finger_02_knuckle_02_FK_jnt.sy"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt_scaleConstraint1.csz" "r_finger_02_knuckle_02_FK_jnt.sz"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.ctx" "r_finger_02_knuckle_02_FK_jnt.tx"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.cty" "r_finger_02_knuckle_02_FK_jnt.ty"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.ctz" "r_finger_02_knuckle_02_FK_jnt.tz"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.crx" "r_finger_02_knuckle_02_FK_jnt.rx"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.cry" "r_finger_02_knuckle_02_FK_jnt.ry"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.crz" "r_finger_02_knuckle_02_FK_jnt.rz"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt.s" "r_finger_02_knuckle_03_FK_jnt.is"
+		;
+connectAttr "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.ctx" "r_finger_02_knuckle_03_FK_jnt.tx"
+		;
+connectAttr "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.cty" "r_finger_02_knuckle_03_FK_jnt.ty"
+		;
+connectAttr "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.ctz" "r_finger_02_knuckle_03_FK_jnt.tz"
+		;
+connectAttr "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.crx" "r_finger_02_knuckle_03_FK_jnt.rx"
+		;
+connectAttr "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.cry" "r_finger_02_knuckle_03_FK_jnt.ry"
+		;
+connectAttr "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.crz" "r_finger_02_knuckle_03_FK_jnt.rz"
+		;
+connectAttr "r_finger_02_knuckle_03_FK_jnt_scaleConstraint1.csx" "r_finger_02_knuckle_03_FK_jnt.sx"
+		;
+connectAttr "r_finger_02_knuckle_03_FK_jnt_scaleConstraint1.csy" "r_finger_02_knuckle_03_FK_jnt.sy"
+		;
+connectAttr "r_finger_02_knuckle_03_FK_jnt_scaleConstraint1.csz" "r_finger_02_knuckle_03_FK_jnt.sz"
+		;
+connectAttr "r_finger_02_knuckle_03_FK_jnt.ro" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "r_finger_02_knuckle_03_FK_jnt.pim" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "r_finger_02_knuckle_03_FK_jnt.rp" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "r_finger_02_knuckle_03_FK_jnt.rpt" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "r_finger_02_knuckle_03_FK_jnt.jo" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "nurbsCircle3.t" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "nurbsCircle3.rp" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "nurbsCircle3.rpt" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "nurbsCircle3.r" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "nurbsCircle3.ro" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "nurbsCircle3.s" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle3.pm" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.w0" "r_finger_02_knuckle_03_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_02_knuckle_03_FK_jnt.ssc" "r_finger_02_knuckle_03_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "r_finger_02_knuckle_03_FK_jnt.pim" "r_finger_02_knuckle_03_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "nurbsCircle3.s" "r_finger_02_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle3.pm" "r_finger_02_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_02_knuckle_03_FK_jnt_scaleConstraint1.w0" "r_finger_02_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt.ro" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt.pim" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt.rp" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt.rpt" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt.jo" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "nurbsCircle8.t" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "nurbsCircle8.rp" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "nurbsCircle8.rpt" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "nurbsCircle8.r" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "nurbsCircle8.ro" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "nurbsCircle8.s" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle8.pm" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.w0" "r_finger_02_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt.ssc" "r_finger_02_knuckle_02_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt.pim" "r_finger_02_knuckle_02_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "nurbsCircle8.s" "r_finger_02_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle8.pm" "r_finger_02_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_02_knuckle_02_FK_jnt_scaleConstraint1.w0" "r_finger_02_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_02_knuckle_01_FK_jnt.ro" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "r_finger_02_knuckle_01_FK_jnt.pim" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "r_finger_02_knuckle_01_FK_jnt.rp" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "r_finger_02_knuckle_01_FK_jnt.rpt" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "r_finger_02_knuckle_01_FK_jnt.jo" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "nurbsCircle17.t" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "nurbsCircle17.rp" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "nurbsCircle17.rpt" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "nurbsCircle17.r" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "nurbsCircle17.ro" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "nurbsCircle17.s" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle17.pm" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.w0" "r_finger_02_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_02_knuckle_01_FK_jnt.ssc" "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "r_finger_02_knuckle_01_FK_jnt.pim" "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "nurbsCircle17.s" "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle17.pm" "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1.w0" "r_finger_02_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "r_arm_03_RK_jnt.s" "r_finger_03_knuckle_01_FK_jnt.is";
+connectAttr "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1.csx" "r_finger_03_knuckle_01_FK_jnt.sx"
+		;
+connectAttr "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1.csy" "r_finger_03_knuckle_01_FK_jnt.sy"
+		;
+connectAttr "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1.csz" "r_finger_03_knuckle_01_FK_jnt.sz"
+		;
+connectAttr "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.ctx" "r_finger_03_knuckle_01_FK_jnt.tx"
+		;
+connectAttr "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.cty" "r_finger_03_knuckle_01_FK_jnt.ty"
+		;
+connectAttr "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.ctz" "r_finger_03_knuckle_01_FK_jnt.tz"
+		;
+connectAttr "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.crx" "r_finger_03_knuckle_01_FK_jnt.rx"
+		;
+connectAttr "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.cry" "r_finger_03_knuckle_01_FK_jnt.ry"
+		;
+connectAttr "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.crz" "r_finger_03_knuckle_01_FK_jnt.rz"
+		;
+connectAttr "r_finger_03_knuckle_01_FK_jnt.s" "r_finger_03_knuckle_02_FK_jnt.is"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt_scaleConstraint1.csx" "r_finger_03_knuckle_02_FK_jnt.sx"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt_scaleConstraint1.csy" "r_finger_03_knuckle_02_FK_jnt.sy"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt_scaleConstraint1.csz" "r_finger_03_knuckle_02_FK_jnt.sz"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.ctx" "r_finger_03_knuckle_02_FK_jnt.tx"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.cty" "r_finger_03_knuckle_02_FK_jnt.ty"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.ctz" "r_finger_03_knuckle_02_FK_jnt.tz"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.crx" "r_finger_03_knuckle_02_FK_jnt.rx"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.cry" "r_finger_03_knuckle_02_FK_jnt.ry"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.crz" "r_finger_03_knuckle_02_FK_jnt.rz"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt.s" "r_finger_03_knuckle_03_FK_jnt.is"
+		;
+connectAttr "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.ctx" "r_finger_03_knuckle_03_FK_jnt.tx"
+		;
+connectAttr "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.cty" "r_finger_03_knuckle_03_FK_jnt.ty"
+		;
+connectAttr "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.ctz" "r_finger_03_knuckle_03_FK_jnt.tz"
+		;
+connectAttr "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.crx" "r_finger_03_knuckle_03_FK_jnt.rx"
+		;
+connectAttr "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.cry" "r_finger_03_knuckle_03_FK_jnt.ry"
+		;
+connectAttr "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.crz" "r_finger_03_knuckle_03_FK_jnt.rz"
+		;
+connectAttr "r_finger_03_knuckle_03_FK_jnt_scaleConstraint1.csx" "r_finger_03_knuckle_03_FK_jnt.sx"
+		;
+connectAttr "r_finger_03_knuckle_03_FK_jnt_scaleConstraint1.csy" "r_finger_03_knuckle_03_FK_jnt.sy"
+		;
+connectAttr "r_finger_03_knuckle_03_FK_jnt_scaleConstraint1.csz" "r_finger_03_knuckle_03_FK_jnt.sz"
+		;
+connectAttr "r_finger_03_knuckle_03_FK_jnt.ro" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "r_finger_03_knuckle_03_FK_jnt.pim" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "r_finger_03_knuckle_03_FK_jnt.rp" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "r_finger_03_knuckle_03_FK_jnt.rpt" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "r_finger_03_knuckle_03_FK_jnt.jo" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "nurbsCircle11.t" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "nurbsCircle11.rp" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "nurbsCircle11.rpt" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "nurbsCircle11.r" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "nurbsCircle11.ro" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "nurbsCircle11.s" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle11.pm" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.w0" "r_finger_03_knuckle_03_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_03_knuckle_03_FK_jnt.ssc" "r_finger_03_knuckle_03_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "r_finger_03_knuckle_03_FK_jnt.pim" "r_finger_03_knuckle_03_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "nurbsCircle11.s" "r_finger_03_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle11.pm" "r_finger_03_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_03_knuckle_03_FK_jnt_scaleConstraint1.w0" "r_finger_03_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt.ro" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt.pim" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt.rp" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt.rpt" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt.jo" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "nurbsCircle5.t" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "nurbsCircle5.rp" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "nurbsCircle5.rpt" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "nurbsCircle5.r" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "nurbsCircle5.ro" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "nurbsCircle5.s" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle5.pm" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.w0" "r_finger_03_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt.ssc" "r_finger_03_knuckle_02_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt.pim" "r_finger_03_knuckle_02_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "nurbsCircle5.s" "r_finger_03_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle5.pm" "r_finger_03_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_03_knuckle_02_FK_jnt_scaleConstraint1.w0" "r_finger_03_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_03_knuckle_01_FK_jnt.ro" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "r_finger_03_knuckle_01_FK_jnt.pim" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "r_finger_03_knuckle_01_FK_jnt.rp" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "r_finger_03_knuckle_01_FK_jnt.rpt" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "r_finger_03_knuckle_01_FK_jnt.jo" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "nurbsCircle20.t" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "nurbsCircle20.rp" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "nurbsCircle20.rpt" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "nurbsCircle20.r" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "nurbsCircle20.ro" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "nurbsCircle20.s" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle20.pm" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.w0" "r_finger_03_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_03_knuckle_01_FK_jnt.ssc" "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "r_finger_03_knuckle_01_FK_jnt.pim" "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "nurbsCircle20.s" "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle20.pm" "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1.w0" "r_finger_03_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "r_arm_03_RK_jnt.s" "r_finger_04_knuckle_01_FK_jnt.is";
+connectAttr "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1.csx" "r_finger_04_knuckle_01_FK_jnt.sx"
+		;
+connectAttr "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1.csy" "r_finger_04_knuckle_01_FK_jnt.sy"
+		;
+connectAttr "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1.csz" "r_finger_04_knuckle_01_FK_jnt.sz"
+		;
+connectAttr "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.ctx" "r_finger_04_knuckle_01_FK_jnt.tx"
+		;
+connectAttr "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.cty" "r_finger_04_knuckle_01_FK_jnt.ty"
+		;
+connectAttr "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.ctz" "r_finger_04_knuckle_01_FK_jnt.tz"
+		;
+connectAttr "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.crx" "r_finger_04_knuckle_01_FK_jnt.rx"
+		;
+connectAttr "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.cry" "r_finger_04_knuckle_01_FK_jnt.ry"
+		;
+connectAttr "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.crz" "r_finger_04_knuckle_01_FK_jnt.rz"
+		;
+connectAttr "r_finger_04_knuckle_01_FK_jnt.s" "r_finger_04_knuckle_02_FK_jnt.is"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt_scaleConstraint1.csx" "r_finger_04_knuckle_02_FK_jnt.sx"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt_scaleConstraint1.csy" "r_finger_04_knuckle_02_FK_jnt.sy"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt_scaleConstraint1.csz" "r_finger_04_knuckle_02_FK_jnt.sz"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.ctx" "r_finger_04_knuckle_02_FK_jnt.tx"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.cty" "r_finger_04_knuckle_02_FK_jnt.ty"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.ctz" "r_finger_04_knuckle_02_FK_jnt.tz"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.crx" "r_finger_04_knuckle_02_FK_jnt.rx"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.cry" "r_finger_04_knuckle_02_FK_jnt.ry"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.crz" "r_finger_04_knuckle_02_FK_jnt.rz"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt.s" "r_finger_04_knuckle_03_FK_jnt.is"
+		;
+connectAttr "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.ctx" "r_finger_04_knuckle_03_FK_jnt.tx"
+		;
+connectAttr "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.cty" "r_finger_04_knuckle_03_FK_jnt.ty"
+		;
+connectAttr "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.ctz" "r_finger_04_knuckle_03_FK_jnt.tz"
+		;
+connectAttr "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.crx" "r_finger_04_knuckle_03_FK_jnt.rx"
+		;
+connectAttr "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.cry" "r_finger_04_knuckle_03_FK_jnt.ry"
+		;
+connectAttr "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.crz" "r_finger_04_knuckle_03_FK_jnt.rz"
+		;
+connectAttr "r_finger_04_knuckle_03_FK_jnt_scaleConstraint1.csx" "r_finger_04_knuckle_03_FK_jnt.sx"
+		;
+connectAttr "r_finger_04_knuckle_03_FK_jnt_scaleConstraint1.csy" "r_finger_04_knuckle_03_FK_jnt.sy"
+		;
+connectAttr "r_finger_04_knuckle_03_FK_jnt_scaleConstraint1.csz" "r_finger_04_knuckle_03_FK_jnt.sz"
+		;
+connectAttr "r_finger_04_knuckle_03_FK_jnt.ro" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "r_finger_04_knuckle_03_FK_jnt.pim" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "r_finger_04_knuckle_03_FK_jnt.rp" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "r_finger_04_knuckle_03_FK_jnt.rpt" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "r_finger_04_knuckle_03_FK_jnt.jo" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "nurbsCircle21.t" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "nurbsCircle21.rp" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "nurbsCircle21.rpt" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "nurbsCircle21.r" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "nurbsCircle21.ro" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "nurbsCircle21.s" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle21.pm" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.w0" "r_finger_04_knuckle_03_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_04_knuckle_03_FK_jnt.ssc" "r_finger_04_knuckle_03_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "r_finger_04_knuckle_03_FK_jnt.pim" "r_finger_04_knuckle_03_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "nurbsCircle21.s" "r_finger_04_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle21.pm" "r_finger_04_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_04_knuckle_03_FK_jnt_scaleConstraint1.w0" "r_finger_04_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt.ro" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt.pim" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt.rp" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt.rpt" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt.jo" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "nurbsCircle19.t" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "nurbsCircle19.rp" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "nurbsCircle19.rpt" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "nurbsCircle19.r" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "nurbsCircle19.ro" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "nurbsCircle19.s" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle19.pm" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.w0" "r_finger_04_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt.ssc" "r_finger_04_knuckle_02_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt.pim" "r_finger_04_knuckle_02_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "nurbsCircle19.s" "r_finger_04_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle19.pm" "r_finger_04_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_04_knuckle_02_FK_jnt_scaleConstraint1.w0" "r_finger_04_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_04_knuckle_01_FK_jnt.ro" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "r_finger_04_knuckle_01_FK_jnt.pim" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "r_finger_04_knuckle_01_FK_jnt.rp" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "r_finger_04_knuckle_01_FK_jnt.rpt" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "r_finger_04_knuckle_01_FK_jnt.jo" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "nurbsCircle10.t" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "nurbsCircle10.rp" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "nurbsCircle10.rpt" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "nurbsCircle10.r" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "nurbsCircle10.ro" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "nurbsCircle10.s" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle10.pm" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.w0" "r_finger_04_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_04_knuckle_01_FK_jnt.ssc" "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "r_finger_04_knuckle_01_FK_jnt.pim" "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "nurbsCircle10.s" "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle10.pm" "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1.w0" "r_finger_04_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "r_arm_03_RK_jnt.s" "r_finger_05_knuckle_01_FK_jnt.is";
+connectAttr "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1.csx" "r_finger_05_knuckle_01_FK_jnt.sx"
+		;
+connectAttr "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1.csy" "r_finger_05_knuckle_01_FK_jnt.sy"
+		;
+connectAttr "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1.csz" "r_finger_05_knuckle_01_FK_jnt.sz"
+		;
+connectAttr "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.ctx" "r_finger_05_knuckle_01_FK_jnt.tx"
+		;
+connectAttr "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.cty" "r_finger_05_knuckle_01_FK_jnt.ty"
+		;
+connectAttr "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.ctz" "r_finger_05_knuckle_01_FK_jnt.tz"
+		;
+connectAttr "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.crx" "r_finger_05_knuckle_01_FK_jnt.rx"
+		;
+connectAttr "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.cry" "r_finger_05_knuckle_01_FK_jnt.ry"
+		;
+connectAttr "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.crz" "r_finger_05_knuckle_01_FK_jnt.rz"
+		;
+connectAttr "r_finger_05_knuckle_01_FK_jnt.s" "r_finger_05_knuckle_02_FK_jnt.is"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt_scaleConstraint1.csx" "r_finger_05_knuckle_02_FK_jnt.sx"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt_scaleConstraint1.csy" "r_finger_05_knuckle_02_FK_jnt.sy"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt_scaleConstraint1.csz" "r_finger_05_knuckle_02_FK_jnt.sz"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.ctx" "r_finger_05_knuckle_02_FK_jnt.tx"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.cty" "r_finger_05_knuckle_02_FK_jnt.ty"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.ctz" "r_finger_05_knuckle_02_FK_jnt.tz"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.crx" "r_finger_05_knuckle_02_FK_jnt.rx"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.cry" "r_finger_05_knuckle_02_FK_jnt.ry"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.crz" "r_finger_05_knuckle_02_FK_jnt.rz"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt.s" "r_finger_05_knuckle_03_FK_jnt.is"
+		;
+connectAttr "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.ctx" "r_finger_05_knuckle_03_FK_jnt.tx"
+		;
+connectAttr "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.cty" "r_finger_05_knuckle_03_FK_jnt.ty"
+		;
+connectAttr "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.ctz" "r_finger_05_knuckle_03_FK_jnt.tz"
+		;
+connectAttr "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.crx" "r_finger_05_knuckle_03_FK_jnt.rx"
+		;
+connectAttr "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.cry" "r_finger_05_knuckle_03_FK_jnt.ry"
+		;
+connectAttr "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.crz" "r_finger_05_knuckle_03_FK_jnt.rz"
+		;
+connectAttr "r_finger_05_knuckle_03_FK_jnt_scaleConstraint1.csx" "r_finger_05_knuckle_03_FK_jnt.sx"
+		;
+connectAttr "r_finger_05_knuckle_03_FK_jnt_scaleConstraint1.csy" "r_finger_05_knuckle_03_FK_jnt.sy"
+		;
+connectAttr "r_finger_05_knuckle_03_FK_jnt_scaleConstraint1.csz" "r_finger_05_knuckle_03_FK_jnt.sz"
+		;
+connectAttr "r_finger_05_knuckle_03_FK_jnt.ro" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "r_finger_05_knuckle_03_FK_jnt.pim" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "r_finger_05_knuckle_03_FK_jnt.rp" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "r_finger_05_knuckle_03_FK_jnt.rpt" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "r_finger_05_knuckle_03_FK_jnt.jo" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "nurbsCircle2.t" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "nurbsCircle2.rp" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "nurbsCircle2.rpt" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "nurbsCircle2.r" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "nurbsCircle2.ro" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "nurbsCircle2.s" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle2.pm" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.w0" "r_finger_05_knuckle_03_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_05_knuckle_03_FK_jnt.ssc" "r_finger_05_knuckle_03_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "r_finger_05_knuckle_03_FK_jnt.pim" "r_finger_05_knuckle_03_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "nurbsCircle2.s" "r_finger_05_knuckle_03_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle2.pm" "r_finger_05_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_05_knuckle_03_FK_jnt_scaleConstraint1.w0" "r_finger_05_knuckle_03_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt.ro" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt.pim" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt.rp" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt.rpt" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt.jo" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "nurbsCircle22.t" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "nurbsCircle22.rp" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "nurbsCircle22.rpt" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "nurbsCircle22.r" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "nurbsCircle22.ro" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "nurbsCircle22.s" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle22.pm" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.w0" "r_finger_05_knuckle_02_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt.ssc" "r_finger_05_knuckle_02_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt.pim" "r_finger_05_knuckle_02_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "nurbsCircle22.s" "r_finger_05_knuckle_02_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle22.pm" "r_finger_05_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_05_knuckle_02_FK_jnt_scaleConstraint1.w0" "r_finger_05_knuckle_02_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_05_knuckle_01_FK_jnt.ro" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.cro"
+		;
+connectAttr "r_finger_05_knuckle_01_FK_jnt.pim" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.cpim"
+		;
+connectAttr "r_finger_05_knuckle_01_FK_jnt.rp" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.crp"
+		;
+connectAttr "r_finger_05_knuckle_01_FK_jnt.rpt" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.crt"
+		;
+connectAttr "r_finger_05_knuckle_01_FK_jnt.jo" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.cjo"
+		;
+connectAttr "nurbsCircle16.t" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "nurbsCircle16.rp" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "nurbsCircle16.rpt" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "nurbsCircle16.r" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "nurbsCircle16.ro" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "nurbsCircle16.s" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle16.pm" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.w0" "r_finger_05_knuckle_01_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "r_finger_05_knuckle_01_FK_jnt.ssc" "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1.tsc"
+		;
+connectAttr "r_finger_05_knuckle_01_FK_jnt.pim" "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1.cpim"
+		;
+connectAttr "nurbsCircle16.s" "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "nurbsCircle16.pm" "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1.w0" "r_finger_05_knuckle_01_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
 connectAttr "r_arm_02_RK_jnt.ro" "r_arm_02_RK_jnt_parentConstraint1.cro";
 connectAttr "r_arm_02_RK_jnt.pim" "r_arm_02_RK_jnt_parentConstraint1.cpim";
 connectAttr "r_arm_02_RK_jnt.rp" "r_arm_02_RK_jnt_parentConstraint1.crp";
@@ -41140,45 +51579,6 @@ connectAttr "l_leg_03_FK_jnt_parentConstraint1.ctz" "l_leg_03_FK_jnt.tz";
 connectAttr "l_leg_03_FK_jnt_parentConstraint1.crx" "l_leg_03_FK_jnt.rx";
 connectAttr "l_leg_03_FK_jnt_parentConstraint1.cry" "l_leg_03_FK_jnt.ry";
 connectAttr "l_leg_03_FK_jnt_parentConstraint1.crz" "l_leg_03_FK_jnt.rz";
-connectAttr "l_leg_03_FK_jnt.s" "l_foot_01_FK_jnt.is";
-connectAttr "l_foot_01_FK_jnt_parentConstraint1.ctx" "l_foot_01_FK_jnt.tx";
-connectAttr "l_foot_01_FK_jnt_parentConstraint1.cty" "l_foot_01_FK_jnt.ty";
-connectAttr "l_foot_01_FK_jnt_parentConstraint1.ctz" "l_foot_01_FK_jnt.tz";
-connectAttr "l_foot_01_FK_jnt_parentConstraint1.crx" "l_foot_01_FK_jnt.rx";
-connectAttr "l_foot_01_FK_jnt_parentConstraint1.cry" "l_foot_01_FK_jnt.ry";
-connectAttr "l_foot_01_FK_jnt_parentConstraint1.crz" "l_foot_01_FK_jnt.rz";
-connectAttr "l_foot_01_FK_jnt_scaleConstraint1.csx" "l_foot_01_FK_jnt.sx";
-connectAttr "l_foot_01_FK_jnt_scaleConstraint1.csy" "l_foot_01_FK_jnt.sy";
-connectAttr "l_foot_01_FK_jnt_scaleConstraint1.csz" "l_foot_01_FK_jnt.sz";
-connectAttr "l_foot_01_FK_jnt.ro" "l_foot_01_FK_jnt_parentConstraint1.cro";
-connectAttr "l_foot_01_FK_jnt.pim" "l_foot_01_FK_jnt_parentConstraint1.cpim";
-connectAttr "l_foot_01_FK_jnt.rp" "l_foot_01_FK_jnt_parentConstraint1.crp";
-connectAttr "l_foot_01_FK_jnt.rpt" "l_foot_01_FK_jnt_parentConstraint1.crt";
-connectAttr "l_foot_01_FK_jnt.jo" "l_foot_01_FK_jnt_parentConstraint1.cjo";
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|l_foot_01_FK_ctrl_grp|nurbsCircle1.t" "l_foot_01_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|l_foot_01_FK_ctrl_grp|nurbsCircle1.rp" "l_foot_01_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|l_foot_01_FK_ctrl_grp|nurbsCircle1.rpt" "l_foot_01_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|l_foot_01_FK_ctrl_grp|nurbsCircle1.r" "l_foot_01_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|l_foot_01_FK_ctrl_grp|nurbsCircle1.ro" "l_foot_01_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|l_foot_01_FK_ctrl_grp|nurbsCircle1.s" "l_foot_01_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|l_foot_01_FK_ctrl_grp|nurbsCircle1.pm" "l_foot_01_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "l_foot_01_FK_jnt_parentConstraint1.w0" "l_foot_01_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "l_foot_01_FK_jnt.ssc" "l_foot_01_FK_jnt_scaleConstraint1.tsc";
-connectAttr "l_foot_01_FK_jnt.pim" "l_foot_01_FK_jnt_scaleConstraint1.cpim";
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|l_foot_01_FK_ctrl_grp|nurbsCircle1.s" "l_foot_01_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|l_foot_01_FK_ctrl_grp|nurbsCircle1.pm" "l_foot_01_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "l_foot_01_FK_jnt_scaleConstraint1.w0" "l_foot_01_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
 connectAttr "l_leg_03_FK_jnt.ro" "l_leg_03_FK_jnt_parentConstraint1.cro";
 connectAttr "l_leg_03_FK_jnt.pim" "l_leg_03_FK_jnt_parentConstraint1.cpim";
 connectAttr "l_leg_03_FK_jnt.rp" "l_leg_03_FK_jnt_parentConstraint1.crp";
@@ -41296,45 +51696,6 @@ connectAttr "r_leg_03_FK_jnt_parentConstraint1.ctz" "r_leg_03_FK_jnt.tz";
 connectAttr "r_leg_03_FK_jnt_parentConstraint1.crx" "r_leg_03_FK_jnt.rx";
 connectAttr "r_leg_03_FK_jnt_parentConstraint1.cry" "r_leg_03_FK_jnt.ry";
 connectAttr "r_leg_03_FK_jnt_parentConstraint1.crz" "r_leg_03_FK_jnt.rz";
-connectAttr "r_leg_03_FK_jnt.s" "r_foot_01_FK_jnt.is";
-connectAttr "r_foot_01_FK_jnt_parentConstraint1.ctx" "r_foot_01_FK_jnt.tx";
-connectAttr "r_foot_01_FK_jnt_parentConstraint1.cty" "r_foot_01_FK_jnt.ty";
-connectAttr "r_foot_01_FK_jnt_parentConstraint1.ctz" "r_foot_01_FK_jnt.tz";
-connectAttr "r_foot_01_FK_jnt_parentConstraint1.crx" "r_foot_01_FK_jnt.rx";
-connectAttr "r_foot_01_FK_jnt_parentConstraint1.cry" "r_foot_01_FK_jnt.ry";
-connectAttr "r_foot_01_FK_jnt_parentConstraint1.crz" "r_foot_01_FK_jnt.rz";
-connectAttr "r_foot_01_FK_jnt_scaleConstraint1.csx" "r_foot_01_FK_jnt.sx";
-connectAttr "r_foot_01_FK_jnt_scaleConstraint1.csy" "r_foot_01_FK_jnt.sy";
-connectAttr "r_foot_01_FK_jnt_scaleConstraint1.csz" "r_foot_01_FK_jnt.sz";
-connectAttr "r_foot_01_FK_jnt.ro" "r_foot_01_FK_jnt_parentConstraint1.cro";
-connectAttr "r_foot_01_FK_jnt.pim" "r_foot_01_FK_jnt_parentConstraint1.cpim";
-connectAttr "r_foot_01_FK_jnt.rp" "r_foot_01_FK_jnt_parentConstraint1.crp";
-connectAttr "r_foot_01_FK_jnt.rpt" "r_foot_01_FK_jnt_parentConstraint1.crt";
-connectAttr "r_foot_01_FK_jnt.jo" "r_foot_01_FK_jnt_parentConstraint1.cjo";
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|r_foot_01_FK_ctrl_grp|nurbsCircle1.t" "r_foot_01_FK_jnt_parentConstraint1.tg[0].tt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|r_foot_01_FK_ctrl_grp|nurbsCircle1.rp" "r_foot_01_FK_jnt_parentConstraint1.tg[0].trp"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|r_foot_01_FK_ctrl_grp|nurbsCircle1.rpt" "r_foot_01_FK_jnt_parentConstraint1.tg[0].trt"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|r_foot_01_FK_ctrl_grp|nurbsCircle1.r" "r_foot_01_FK_jnt_parentConstraint1.tg[0].tr"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|r_foot_01_FK_ctrl_grp|nurbsCircle1.ro" "r_foot_01_FK_jnt_parentConstraint1.tg[0].tro"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|r_foot_01_FK_ctrl_grp|nurbsCircle1.s" "r_foot_01_FK_jnt_parentConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|r_foot_01_FK_ctrl_grp|nurbsCircle1.pm" "r_foot_01_FK_jnt_parentConstraint1.tg[0].tpm"
-		;
-connectAttr "r_foot_01_FK_jnt_parentConstraint1.w0" "r_foot_01_FK_jnt_parentConstraint1.tg[0].tw"
-		;
-connectAttr "r_foot_01_FK_jnt.ssc" "r_foot_01_FK_jnt_scaleConstraint1.tsc";
-connectAttr "r_foot_01_FK_jnt.pim" "r_foot_01_FK_jnt_scaleConstraint1.cpim";
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|r_foot_01_FK_ctrl_grp|nurbsCircle1.s" "r_foot_01_FK_jnt_scaleConstraint1.tg[0].ts"
-		;
-connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|r_foot_01_FK_ctrl_grp|nurbsCircle1.pm" "r_foot_01_FK_jnt_scaleConstraint1.tg[0].tpm"
-		;
-connectAttr "r_foot_01_FK_jnt_scaleConstraint1.w0" "r_foot_01_FK_jnt_scaleConstraint1.tg[0].tw"
-		;
 connectAttr "r_leg_03_FK_jnt.ro" "r_leg_03_FK_jnt_parentConstraint1.cro";
 connectAttr "r_leg_03_FK_jnt.pim" "r_leg_03_FK_jnt_parentConstraint1.cpim";
 connectAttr "r_leg_03_FK_jnt.rp" "r_leg_03_FK_jnt_parentConstraint1.crp";
@@ -41546,6 +51907,45 @@ connectAttr "l_leg_03_RK_jnt_scaleConstraint1.w1" "l_leg_03_RK_jnt_scaleConstrai
 connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1.LlegIKFK" "l_leg_03_RK_jnt_scaleConstraint1.w0"
 		;
 connectAttr "L_leg_IKFK_rev.ox" "l_leg_03_RK_jnt_scaleConstraint1.w1";
+connectAttr "l_leg_03_RK_jnt.s" "l_foot_01_FK_jnt.is";
+connectAttr "l_foot_01_FK_jnt_parentConstraint1.ctx" "l_foot_01_FK_jnt.tx";
+connectAttr "l_foot_01_FK_jnt_parentConstraint1.cty" "l_foot_01_FK_jnt.ty";
+connectAttr "l_foot_01_FK_jnt_parentConstraint1.ctz" "l_foot_01_FK_jnt.tz";
+connectAttr "l_foot_01_FK_jnt_parentConstraint1.crx" "l_foot_01_FK_jnt.rx";
+connectAttr "l_foot_01_FK_jnt_parentConstraint1.cry" "l_foot_01_FK_jnt.ry";
+connectAttr "l_foot_01_FK_jnt_parentConstraint1.crz" "l_foot_01_FK_jnt.rz";
+connectAttr "l_foot_01_FK_jnt_scaleConstraint1.csx" "l_foot_01_FK_jnt.sx";
+connectAttr "l_foot_01_FK_jnt_scaleConstraint1.csy" "l_foot_01_FK_jnt.sy";
+connectAttr "l_foot_01_FK_jnt_scaleConstraint1.csz" "l_foot_01_FK_jnt.sz";
+connectAttr "l_foot_01_FK_jnt.ro" "l_foot_01_FK_jnt_parentConstraint1.cro";
+connectAttr "l_foot_01_FK_jnt.pim" "l_foot_01_FK_jnt_parentConstraint1.cpim";
+connectAttr "l_foot_01_FK_jnt.rp" "l_foot_01_FK_jnt_parentConstraint1.crp";
+connectAttr "l_foot_01_FK_jnt.rpt" "l_foot_01_FK_jnt_parentConstraint1.crt";
+connectAttr "l_foot_01_FK_jnt.jo" "l_foot_01_FK_jnt_parentConstraint1.cjo";
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|l_foot_01_FK_ctrl_grp|nurbsCircle1.t" "l_foot_01_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|l_foot_01_FK_ctrl_grp|nurbsCircle1.rp" "l_foot_01_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|l_foot_01_FK_ctrl_grp|nurbsCircle1.rpt" "l_foot_01_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|l_foot_01_FK_ctrl_grp|nurbsCircle1.r" "l_foot_01_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|l_foot_01_FK_ctrl_grp|nurbsCircle1.ro" "l_foot_01_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|l_foot_01_FK_ctrl_grp|nurbsCircle1.s" "l_foot_01_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|l_foot_01_FK_ctrl_grp|nurbsCircle1.pm" "l_foot_01_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "l_foot_01_FK_jnt_parentConstraint1.w0" "l_foot_01_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "l_foot_01_FK_jnt.ssc" "l_foot_01_FK_jnt_scaleConstraint1.tsc";
+connectAttr "l_foot_01_FK_jnt.pim" "l_foot_01_FK_jnt_scaleConstraint1.cpim";
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|l_foot_01_FK_ctrl_grp|nurbsCircle1.s" "l_foot_01_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|l_foot_01_FK_ctrl_grp|nurbsCircle1.pm" "l_foot_01_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "l_foot_01_FK_jnt_scaleConstraint1.w0" "l_foot_01_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
 connectAttr "l_leg_02_RK_jnt.ro" "l_leg_02_RK_jnt_parentConstraint1.cro";
 connectAttr "l_leg_02_RK_jnt.pim" "l_leg_02_RK_jnt_parentConstraint1.cpim";
 connectAttr "l_leg_02_RK_jnt.rp" "l_leg_02_RK_jnt_parentConstraint1.crp";
@@ -41709,6 +52109,45 @@ connectAttr "r_leg_03_RK_jnt_scaleConstraint1.w1" "r_leg_03_RK_jnt_scaleConstrai
 connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1.RlegIKFK" "r_leg_03_RK_jnt_scaleConstraint1.w0"
 		;
 connectAttr "R_leg_IKFK_rev.ox" "r_leg_03_RK_jnt_scaleConstraint1.w1";
+connectAttr "r_leg_03_RK_jnt.s" "r_foot_01_FK_jnt.is";
+connectAttr "r_foot_01_FK_jnt_parentConstraint1.ctx" "r_foot_01_FK_jnt.tx";
+connectAttr "r_foot_01_FK_jnt_parentConstraint1.cty" "r_foot_01_FK_jnt.ty";
+connectAttr "r_foot_01_FK_jnt_parentConstraint1.ctz" "r_foot_01_FK_jnt.tz";
+connectAttr "r_foot_01_FK_jnt_parentConstraint1.crx" "r_foot_01_FK_jnt.rx";
+connectAttr "r_foot_01_FK_jnt_parentConstraint1.cry" "r_foot_01_FK_jnt.ry";
+connectAttr "r_foot_01_FK_jnt_parentConstraint1.crz" "r_foot_01_FK_jnt.rz";
+connectAttr "r_foot_01_FK_jnt_scaleConstraint1.csx" "r_foot_01_FK_jnt.sx";
+connectAttr "r_foot_01_FK_jnt_scaleConstraint1.csy" "r_foot_01_FK_jnt.sy";
+connectAttr "r_foot_01_FK_jnt_scaleConstraint1.csz" "r_foot_01_FK_jnt.sz";
+connectAttr "r_foot_01_FK_jnt.ro" "r_foot_01_FK_jnt_parentConstraint1.cro";
+connectAttr "r_foot_01_FK_jnt.pim" "r_foot_01_FK_jnt_parentConstraint1.cpim";
+connectAttr "r_foot_01_FK_jnt.rp" "r_foot_01_FK_jnt_parentConstraint1.crp";
+connectAttr "r_foot_01_FK_jnt.rpt" "r_foot_01_FK_jnt_parentConstraint1.crt";
+connectAttr "r_foot_01_FK_jnt.jo" "r_foot_01_FK_jnt_parentConstraint1.cjo";
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|r_foot_01_FK_ctrl_grp|nurbsCircle1.t" "r_foot_01_FK_jnt_parentConstraint1.tg[0].tt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|r_foot_01_FK_ctrl_grp|nurbsCircle1.rp" "r_foot_01_FK_jnt_parentConstraint1.tg[0].trp"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|r_foot_01_FK_ctrl_grp|nurbsCircle1.rpt" "r_foot_01_FK_jnt_parentConstraint1.tg[0].trt"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|r_foot_01_FK_ctrl_grp|nurbsCircle1.r" "r_foot_01_FK_jnt_parentConstraint1.tg[0].tr"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|r_foot_01_FK_ctrl_grp|nurbsCircle1.ro" "r_foot_01_FK_jnt_parentConstraint1.tg[0].tro"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|r_foot_01_FK_ctrl_grp|nurbsCircle1.s" "r_foot_01_FK_jnt_parentConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|r_foot_01_FK_ctrl_grp|nurbsCircle1.pm" "r_foot_01_FK_jnt_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "r_foot_01_FK_jnt_parentConstraint1.w0" "r_foot_01_FK_jnt_parentConstraint1.tg[0].tw"
+		;
+connectAttr "r_foot_01_FK_jnt.ssc" "r_foot_01_FK_jnt_scaleConstraint1.tsc";
+connectAttr "r_foot_01_FK_jnt.pim" "r_foot_01_FK_jnt_scaleConstraint1.cpim";
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|r_foot_01_FK_ctrl_grp|nurbsCircle1.s" "r_foot_01_FK_jnt_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|pelvis_01_ctrl_grp|nurbsCircle1|r_foot_01_FK_ctrl_grp|nurbsCircle1.pm" "r_foot_01_FK_jnt_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "r_foot_01_FK_jnt_scaleConstraint1.w0" "r_foot_01_FK_jnt_scaleConstraint1.tg[0].tw"
+		;
 connectAttr "r_leg_02_RK_jnt.ro" "r_leg_02_RK_jnt_parentConstraint1.cro";
 connectAttr "r_leg_02_RK_jnt.pim" "r_leg_02_RK_jnt_parentConstraint1.cpim";
 connectAttr "r_leg_02_RK_jnt.rp" "r_leg_02_RK_jnt_parentConstraint1.crp";
@@ -42012,6 +52451,7 @@ connectAttr "r_leg_03_RK_jnt.pm" "r_foot_01_FK_ctrl_grp_scaleConstraint1.tg[0].t
 		;
 connectAttr "r_foot_01_FK_ctrl_grp_scaleConstraint1.w0" "r_foot_01_FK_ctrl_grp_scaleConstraint1.tg[0].tw"
 		;
+connectAttr "group3_visibility.o" "spine_02_ctrl_grp.v";
 connectAttr "group3_translateX.o" "spine_02_ctrl_grp.tx";
 connectAttr "group3_translateY.o" "spine_02_ctrl_grp.ty";
 connectAttr "group3_translateZ.o" "spine_02_ctrl_grp.tz";
@@ -42021,7 +52461,26 @@ connectAttr "group3_rotateZ.o" "spine_02_ctrl_grp.rz";
 connectAttr "group3_scaleX.o" "spine_02_ctrl_grp.sx";
 connectAttr "group3_scaleY.o" "spine_02_ctrl_grp.sy";
 connectAttr "group3_scaleZ.o" "spine_02_ctrl_grp.sz";
-connectAttr "group3_visibility.o" "spine_02_ctrl_grp.v";
+connectAttr "nurbsCircle1_translateX.o" "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|neck_01_ctrl_grp|nurbsCircle1.tx"
+		;
+connectAttr "nurbsCircle1_translateY.o" "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|neck_01_ctrl_grp|nurbsCircle1.ty"
+		;
+connectAttr "nurbsCircle1_translateZ.o" "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|neck_01_ctrl_grp|nurbsCircle1.tz"
+		;
+connectAttr "nurbsCircle1_rotateX.o" "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|neck_01_ctrl_grp|nurbsCircle1.rx"
+		;
+connectAttr "nurbsCircle1_rotateY.o" "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|neck_01_ctrl_grp|nurbsCircle1.ry"
+		;
+connectAttr "nurbsCircle1_rotateZ.o" "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|neck_01_ctrl_grp|nurbsCircle1.rz"
+		;
+connectAttr "nurbsCircle1_scaleX.o" "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|neck_01_ctrl_grp|nurbsCircle1.sx"
+		;
+connectAttr "nurbsCircle1_scaleY.o" "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|neck_01_ctrl_grp|nurbsCircle1.sy"
+		;
+connectAttr "nurbsCircle1_scaleZ.o" "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|neck_01_ctrl_grp|nurbsCircle1.sz"
+		;
+connectAttr "nurbsCircle1_visibility.o" "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|neck_01_ctrl_grp|nurbsCircle1.v"
+		;
 connectAttr "L_arm_IKFK_rev.ox" "l_arm_IK_ctrl_grp.v";
 connectAttr "makeNurbCircle2.oc" "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|COG_ctrl_grp|nurbsCircle1|spine_01_ctrl_grp|nurbsCircle1|spine_02_ctrl_grp|nurbsCircle1|arms_IK_ctrl_grp|l_arm_IK_ctrl_grp|l_arm_01_IK_ctrl_grp|nurbsCircle23|nurbsCircleShape23.cr"
 		;
@@ -42308,8 +52767,6 @@ connectAttr "EliBaseShapeOrig.w" "groupParts5.ig";
 connectAttr "groupId19.id" "groupParts5.gi";
 connectAttr "groupParts5.og" "groupParts6.ig";
 connectAttr "groupId20.id" "groupParts6.gi";
-connectAttr "polyTweakUV81.out" "groupParts7.ig";
-connectAttr "groupId21.id" "groupParts7.gi";
 connectAttr "makeNurbCircle1.oc" "transformGeometry1.ig";
 connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1.LarmIKFK" "L_arm_IKFK_rev.ix"
 		;
@@ -42343,6 +52800,622 @@ connectAttr "r_arm_01_FK_ctrl_grp.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[12
 		;
 connectAttr "|Eli|Controls|Transform_ctrl_grp|nurbsCircle1|nurbsCircleShape1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[13].dn"
 		;
+connectAttr "HoodUpShapeOrig.w" "skinCluster1.ip[0].ig";
+connectAttr "HoodUpShapeOrig.o" "skinCluster1.orggeom[0]";
+connectAttr "bindPose1.msg" "skinCluster1.bp";
+connectAttr "Spine_01_FK_jnt.wm" "skinCluster1.ma[0]";
+connectAttr "neck_01_FK_jnt.wm" "skinCluster1.ma[1]";
+connectAttr "l_arm_01_RK_jnt.wm" "skinCluster1.ma[2]";
+connectAttr "l_arm_02_RK_jnt.wm" "skinCluster1.ma[3]";
+connectAttr "l_arm_03_RK_jnt.wm" "skinCluster1.ma[4]";
+connectAttr "l_finger_01_knuckle_01_FK_jnt.wm" "skinCluster1.ma[5]";
+connectAttr "l_finger_01_knuckle_02_FK_jnt.wm" "skinCluster1.ma[6]";
+connectAttr "l_finger_01_knuckle_03_FK_jnt.wm" "skinCluster1.ma[7]";
+connectAttr "l_finger_02_knuckle_01_FK_jnt.wm" "skinCluster1.ma[8]";
+connectAttr "l_finger_02_knuckle_02_FK_jnt.wm" "skinCluster1.ma[9]";
+connectAttr "l_finger_02_knuckle_03_FK_jnt.wm" "skinCluster1.ma[10]";
+connectAttr "l_finger_03_knuckle_01_FK_jnt.wm" "skinCluster1.ma[11]";
+connectAttr "l_finger_03_knuckle_02_FK_jnt.wm" "skinCluster1.ma[12]";
+connectAttr "l_finger_03_knuckle_03_FK_jnt.wm" "skinCluster1.ma[13]";
+connectAttr "l_finger_04_knuckle_01_FK_jnt.wm" "skinCluster1.ma[14]";
+connectAttr "l_finger_04_knuckle_02_FK_jnt.wm" "skinCluster1.ma[15]";
+connectAttr "l_finger_04_knuckle_03_FK_jnt.wm" "skinCluster1.ma[16]";
+connectAttr "l_finger_05_knuckle_01_FK_jnt.wm" "skinCluster1.ma[17]";
+connectAttr "l_finger_05_knuckle_02_FK_jnt.wm" "skinCluster1.ma[18]";
+connectAttr "l_finger_05_knuckle_03_FK_jnt.wm" "skinCluster1.ma[19]";
+connectAttr "r_arm_01_RK_jnt.wm" "skinCluster1.ma[20]";
+connectAttr "r_arm_02_RK_jnt.wm" "skinCluster1.ma[21]";
+connectAttr "r_arm_03_RK_jnt.wm" "skinCluster1.ma[22]";
+connectAttr "r_finger_01_knuckle_01_FK_jnt.wm" "skinCluster1.ma[23]";
+connectAttr "r_finger_01_knuckle_02_FK_jnt.wm" "skinCluster1.ma[24]";
+connectAttr "r_finger_01_knuckle_03_FK_jnt.wm" "skinCluster1.ma[25]";
+connectAttr "r_finger_02_knuckle_01_FK_jnt.wm" "skinCluster1.ma[26]";
+connectAttr "r_finger_02_knuckle_02_FK_jnt.wm" "skinCluster1.ma[27]";
+connectAttr "r_finger_02_knuckle_03_FK_jnt.wm" "skinCluster1.ma[28]";
+connectAttr "r_finger_03_knuckle_01_FK_jnt.wm" "skinCluster1.ma[29]";
+connectAttr "r_finger_03_knuckle_02_FK_jnt.wm" "skinCluster1.ma[30]";
+connectAttr "r_finger_03_knuckle_03_FK_jnt.wm" "skinCluster1.ma[31]";
+connectAttr "r_finger_04_knuckle_01_FK_jnt.wm" "skinCluster1.ma[32]";
+connectAttr "r_finger_04_knuckle_02_FK_jnt.wm" "skinCluster1.ma[33]";
+connectAttr "r_finger_04_knuckle_03_FK_jnt.wm" "skinCluster1.ma[34]";
+connectAttr "r_finger_05_knuckle_01_FK_jnt.wm" "skinCluster1.ma[35]";
+connectAttr "r_finger_05_knuckle_02_FK_jnt.wm" "skinCluster1.ma[36]";
+connectAttr "r_finger_05_knuckle_03_FK_jnt.wm" "skinCluster1.ma[37]";
+connectAttr "pelvis_01_jnt.wm" "skinCluster1.ma[38]";
+connectAttr "l_leg_01_RK_jnt.wm" "skinCluster1.ma[39]";
+connectAttr "l_leg_02_RK_jnt.wm" "skinCluster1.ma[40]";
+connectAttr "l_leg_03_RK_jnt.wm" "skinCluster1.ma[41]";
+connectAttr "l_foot_01_FK_jnt.wm" "skinCluster1.ma[42]";
+connectAttr "r_leg_02_RK_jnt.wm" "skinCluster1.ma[43]";
+connectAttr "r_leg_03_RK_jnt.wm" "skinCluster1.ma[44]";
+connectAttr "r_foot_01_FK_jnt.wm" "skinCluster1.ma[45]";
+connectAttr "r_leg_01_RK_jnt.wm" "skinCluster1.ma[46]";
+connectAttr "Spine_02_FK_jnt.wm" "skinCluster1.ma[47]";
+connectAttr "Spine_01_FK_jnt.liw" "skinCluster1.lw[0]";
+connectAttr "neck_01_FK_jnt.liw" "skinCluster1.lw[1]";
+connectAttr "l_arm_01_RK_jnt.liw" "skinCluster1.lw[2]";
+connectAttr "l_arm_02_RK_jnt.liw" "skinCluster1.lw[3]";
+connectAttr "l_arm_03_RK_jnt.liw" "skinCluster1.lw[4]";
+connectAttr "l_finger_01_knuckle_01_FK_jnt.liw" "skinCluster1.lw[5]";
+connectAttr "l_finger_01_knuckle_02_FK_jnt.liw" "skinCluster1.lw[6]";
+connectAttr "l_finger_01_knuckle_03_FK_jnt.liw" "skinCluster1.lw[7]";
+connectAttr "l_finger_02_knuckle_01_FK_jnt.liw" "skinCluster1.lw[8]";
+connectAttr "l_finger_02_knuckle_02_FK_jnt.liw" "skinCluster1.lw[9]";
+connectAttr "l_finger_02_knuckle_03_FK_jnt.liw" "skinCluster1.lw[10]";
+connectAttr "l_finger_03_knuckle_01_FK_jnt.liw" "skinCluster1.lw[11]";
+connectAttr "l_finger_03_knuckle_02_FK_jnt.liw" "skinCluster1.lw[12]";
+connectAttr "l_finger_03_knuckle_03_FK_jnt.liw" "skinCluster1.lw[13]";
+connectAttr "l_finger_04_knuckle_01_FK_jnt.liw" "skinCluster1.lw[14]";
+connectAttr "l_finger_04_knuckle_02_FK_jnt.liw" "skinCluster1.lw[15]";
+connectAttr "l_finger_04_knuckle_03_FK_jnt.liw" "skinCluster1.lw[16]";
+connectAttr "l_finger_05_knuckle_01_FK_jnt.liw" "skinCluster1.lw[17]";
+connectAttr "l_finger_05_knuckle_02_FK_jnt.liw" "skinCluster1.lw[18]";
+connectAttr "l_finger_05_knuckle_03_FK_jnt.liw" "skinCluster1.lw[19]";
+connectAttr "r_arm_01_RK_jnt.liw" "skinCluster1.lw[20]";
+connectAttr "r_arm_02_RK_jnt.liw" "skinCluster1.lw[21]";
+connectAttr "r_arm_03_RK_jnt.liw" "skinCluster1.lw[22]";
+connectAttr "r_finger_01_knuckle_01_FK_jnt.liw" "skinCluster1.lw[23]";
+connectAttr "r_finger_01_knuckle_02_FK_jnt.liw" "skinCluster1.lw[24]";
+connectAttr "r_finger_01_knuckle_03_FK_jnt.liw" "skinCluster1.lw[25]";
+connectAttr "r_finger_02_knuckle_01_FK_jnt.liw" "skinCluster1.lw[26]";
+connectAttr "r_finger_02_knuckle_02_FK_jnt.liw" "skinCluster1.lw[27]";
+connectAttr "r_finger_02_knuckle_03_FK_jnt.liw" "skinCluster1.lw[28]";
+connectAttr "r_finger_03_knuckle_01_FK_jnt.liw" "skinCluster1.lw[29]";
+connectAttr "r_finger_03_knuckle_02_FK_jnt.liw" "skinCluster1.lw[30]";
+connectAttr "r_finger_03_knuckle_03_FK_jnt.liw" "skinCluster1.lw[31]";
+connectAttr "r_finger_04_knuckle_01_FK_jnt.liw" "skinCluster1.lw[32]";
+connectAttr "r_finger_04_knuckle_02_FK_jnt.liw" "skinCluster1.lw[33]";
+connectAttr "r_finger_04_knuckle_03_FK_jnt.liw" "skinCluster1.lw[34]";
+connectAttr "r_finger_05_knuckle_01_FK_jnt.liw" "skinCluster1.lw[35]";
+connectAttr "r_finger_05_knuckle_02_FK_jnt.liw" "skinCluster1.lw[36]";
+connectAttr "r_finger_05_knuckle_03_FK_jnt.liw" "skinCluster1.lw[37]";
+connectAttr "pelvis_01_jnt.liw" "skinCluster1.lw[38]";
+connectAttr "l_leg_01_RK_jnt.liw" "skinCluster1.lw[39]";
+connectAttr "l_leg_02_RK_jnt.liw" "skinCluster1.lw[40]";
+connectAttr "l_leg_03_RK_jnt.liw" "skinCluster1.lw[41]";
+connectAttr "l_foot_01_FK_jnt.liw" "skinCluster1.lw[42]";
+connectAttr "r_leg_02_RK_jnt.liw" "skinCluster1.lw[43]";
+connectAttr "r_leg_03_RK_jnt.liw" "skinCluster1.lw[44]";
+connectAttr "r_foot_01_FK_jnt.liw" "skinCluster1.lw[45]";
+connectAttr "r_leg_01_RK_jnt.liw" "skinCluster1.lw[46]";
+connectAttr "Spine_02_FK_jnt.liw" "skinCluster1.lw[47]";
+connectAttr "Spine_01_FK_jnt.obcc" "skinCluster1.ifcl[0]";
+connectAttr "neck_01_FK_jnt.obcc" "skinCluster1.ifcl[1]";
+connectAttr "l_arm_01_RK_jnt.obcc" "skinCluster1.ifcl[2]";
+connectAttr "l_arm_02_RK_jnt.obcc" "skinCluster1.ifcl[3]";
+connectAttr "l_arm_03_RK_jnt.obcc" "skinCluster1.ifcl[4]";
+connectAttr "l_finger_01_knuckle_01_FK_jnt.obcc" "skinCluster1.ifcl[5]";
+connectAttr "l_finger_01_knuckle_02_FK_jnt.obcc" "skinCluster1.ifcl[6]";
+connectAttr "l_finger_01_knuckle_03_FK_jnt.obcc" "skinCluster1.ifcl[7]";
+connectAttr "l_finger_02_knuckle_01_FK_jnt.obcc" "skinCluster1.ifcl[8]";
+connectAttr "l_finger_02_knuckle_02_FK_jnt.obcc" "skinCluster1.ifcl[9]";
+connectAttr "l_finger_02_knuckle_03_FK_jnt.obcc" "skinCluster1.ifcl[10]";
+connectAttr "l_finger_03_knuckle_01_FK_jnt.obcc" "skinCluster1.ifcl[11]";
+connectAttr "l_finger_03_knuckle_02_FK_jnt.obcc" "skinCluster1.ifcl[12]";
+connectAttr "l_finger_03_knuckle_03_FK_jnt.obcc" "skinCluster1.ifcl[13]";
+connectAttr "l_finger_04_knuckle_01_FK_jnt.obcc" "skinCluster1.ifcl[14]";
+connectAttr "l_finger_04_knuckle_02_FK_jnt.obcc" "skinCluster1.ifcl[15]";
+connectAttr "l_finger_04_knuckle_03_FK_jnt.obcc" "skinCluster1.ifcl[16]";
+connectAttr "l_finger_05_knuckle_01_FK_jnt.obcc" "skinCluster1.ifcl[17]";
+connectAttr "l_finger_05_knuckle_02_FK_jnt.obcc" "skinCluster1.ifcl[18]";
+connectAttr "l_finger_05_knuckle_03_FK_jnt.obcc" "skinCluster1.ifcl[19]";
+connectAttr "r_arm_01_RK_jnt.obcc" "skinCluster1.ifcl[20]";
+connectAttr "r_arm_02_RK_jnt.obcc" "skinCluster1.ifcl[21]";
+connectAttr "r_arm_03_RK_jnt.obcc" "skinCluster1.ifcl[22]";
+connectAttr "r_finger_01_knuckle_01_FK_jnt.obcc" "skinCluster1.ifcl[23]";
+connectAttr "r_finger_01_knuckle_02_FK_jnt.obcc" "skinCluster1.ifcl[24]";
+connectAttr "r_finger_01_knuckle_03_FK_jnt.obcc" "skinCluster1.ifcl[25]";
+connectAttr "r_finger_02_knuckle_01_FK_jnt.obcc" "skinCluster1.ifcl[26]";
+connectAttr "r_finger_02_knuckle_02_FK_jnt.obcc" "skinCluster1.ifcl[27]";
+connectAttr "r_finger_02_knuckle_03_FK_jnt.obcc" "skinCluster1.ifcl[28]";
+connectAttr "r_finger_03_knuckle_01_FK_jnt.obcc" "skinCluster1.ifcl[29]";
+connectAttr "r_finger_03_knuckle_02_FK_jnt.obcc" "skinCluster1.ifcl[30]";
+connectAttr "r_finger_03_knuckle_03_FK_jnt.obcc" "skinCluster1.ifcl[31]";
+connectAttr "r_finger_04_knuckle_01_FK_jnt.obcc" "skinCluster1.ifcl[32]";
+connectAttr "r_finger_04_knuckle_02_FK_jnt.obcc" "skinCluster1.ifcl[33]";
+connectAttr "r_finger_04_knuckle_03_FK_jnt.obcc" "skinCluster1.ifcl[34]";
+connectAttr "r_finger_05_knuckle_01_FK_jnt.obcc" "skinCluster1.ifcl[35]";
+connectAttr "r_finger_05_knuckle_02_FK_jnt.obcc" "skinCluster1.ifcl[36]";
+connectAttr "r_finger_05_knuckle_03_FK_jnt.obcc" "skinCluster1.ifcl[37]";
+connectAttr "pelvis_01_jnt.obcc" "skinCluster1.ifcl[38]";
+connectAttr "l_leg_01_RK_jnt.obcc" "skinCluster1.ifcl[39]";
+connectAttr "l_leg_02_RK_jnt.obcc" "skinCluster1.ifcl[40]";
+connectAttr "l_leg_03_RK_jnt.obcc" "skinCluster1.ifcl[41]";
+connectAttr "l_foot_01_FK_jnt.obcc" "skinCluster1.ifcl[42]";
+connectAttr "r_leg_02_RK_jnt.obcc" "skinCluster1.ifcl[43]";
+connectAttr "r_leg_03_RK_jnt.obcc" "skinCluster1.ifcl[44]";
+connectAttr "r_foot_01_FK_jnt.obcc" "skinCluster1.ifcl[45]";
+connectAttr "r_leg_01_RK_jnt.obcc" "skinCluster1.ifcl[46]";
+connectAttr "Spine_02_FK_jnt.obcc" "skinCluster1.ifcl[47]";
+connectAttr "geomBind1.scs" "skinCluster1.gb";
+connectAttr "Spine_02_FK_jnt.msg" "skinCluster1.ptt";
+connectAttr "Eli.msg" "bindPose1.m[0]";
+connectAttr "Skeleton.msg" "bindPose1.m[1]";
+connectAttr "ROOT_jnt.msg" "bindPose1.m[2]";
+connectAttr "COG_jnt.msg" "bindPose1.m[3]";
+connectAttr "Spine_01_FK_jnt.msg" "bindPose1.m[4]";
+connectAttr "Spine_02_FK_jnt.msg" "bindPose1.m[5]";
+connectAttr "neck_01_FK_jnt.msg" "bindPose1.m[6]";
+connectAttr "l_arm_01_RK_jnt.msg" "bindPose1.m[7]";
+connectAttr "l_arm_02_RK_jnt.msg" "bindPose1.m[8]";
+connectAttr "l_arm_03_RK_jnt.msg" "bindPose1.m[9]";
+connectAttr "l_finger_01_knuckle_01_FK_jnt.msg" "bindPose1.m[10]";
+connectAttr "l_finger_01_knuckle_02_FK_jnt.msg" "bindPose1.m[11]";
+connectAttr "l_finger_01_knuckle_03_FK_jnt.msg" "bindPose1.m[12]";
+connectAttr "l_finger_02_knuckle_01_FK_jnt.msg" "bindPose1.m[13]";
+connectAttr "l_finger_02_knuckle_02_FK_jnt.msg" "bindPose1.m[14]";
+connectAttr "l_finger_02_knuckle_03_FK_jnt.msg" "bindPose1.m[15]";
+connectAttr "l_finger_03_knuckle_01_FK_jnt.msg" "bindPose1.m[16]";
+connectAttr "l_finger_03_knuckle_02_FK_jnt.msg" "bindPose1.m[17]";
+connectAttr "l_finger_03_knuckle_03_FK_jnt.msg" "bindPose1.m[18]";
+connectAttr "l_finger_04_knuckle_01_FK_jnt.msg" "bindPose1.m[19]";
+connectAttr "l_finger_04_knuckle_02_FK_jnt.msg" "bindPose1.m[20]";
+connectAttr "l_finger_04_knuckle_03_FK_jnt.msg" "bindPose1.m[21]";
+connectAttr "l_finger_05_knuckle_01_FK_jnt.msg" "bindPose1.m[22]";
+connectAttr "l_finger_05_knuckle_02_FK_jnt.msg" "bindPose1.m[23]";
+connectAttr "l_finger_05_knuckle_03_FK_jnt.msg" "bindPose1.m[24]";
+connectAttr "r_arm_01_RK_jnt.msg" "bindPose1.m[25]";
+connectAttr "r_arm_02_RK_jnt.msg" "bindPose1.m[26]";
+connectAttr "r_arm_03_RK_jnt.msg" "bindPose1.m[27]";
+connectAttr "r_finger_01_knuckle_01_FK_jnt.msg" "bindPose1.m[28]";
+connectAttr "r_finger_01_knuckle_02_FK_jnt.msg" "bindPose1.m[29]";
+connectAttr "r_finger_01_knuckle_03_FK_jnt.msg" "bindPose1.m[30]";
+connectAttr "r_finger_02_knuckle_01_FK_jnt.msg" "bindPose1.m[31]";
+connectAttr "r_finger_02_knuckle_02_FK_jnt.msg" "bindPose1.m[32]";
+connectAttr "r_finger_02_knuckle_03_FK_jnt.msg" "bindPose1.m[33]";
+connectAttr "r_finger_03_knuckle_01_FK_jnt.msg" "bindPose1.m[34]";
+connectAttr "r_finger_03_knuckle_02_FK_jnt.msg" "bindPose1.m[35]";
+connectAttr "r_finger_03_knuckle_03_FK_jnt.msg" "bindPose1.m[36]";
+connectAttr "r_finger_04_knuckle_01_FK_jnt.msg" "bindPose1.m[37]";
+connectAttr "r_finger_04_knuckle_02_FK_jnt.msg" "bindPose1.m[38]";
+connectAttr "r_finger_04_knuckle_03_FK_jnt.msg" "bindPose1.m[39]";
+connectAttr "r_finger_05_knuckle_01_FK_jnt.msg" "bindPose1.m[40]";
+connectAttr "r_finger_05_knuckle_02_FK_jnt.msg" "bindPose1.m[41]";
+connectAttr "r_finger_05_knuckle_03_FK_jnt.msg" "bindPose1.m[42]";
+connectAttr "pelvis_01_jnt.msg" "bindPose1.m[43]";
+connectAttr "l_leg_01_RK_jnt.msg" "bindPose1.m[44]";
+connectAttr "l_leg_02_RK_jnt.msg" "bindPose1.m[45]";
+connectAttr "l_leg_03_RK_jnt.msg" "bindPose1.m[46]";
+connectAttr "l_foot_01_FK_jnt.msg" "bindPose1.m[47]";
+connectAttr "r_leg_01_RK_jnt.msg" "bindPose1.m[48]";
+connectAttr "r_leg_02_RK_jnt.msg" "bindPose1.m[49]";
+connectAttr "r_leg_03_RK_jnt.msg" "bindPose1.m[50]";
+connectAttr "r_foot_01_FK_jnt.msg" "bindPose1.m[51]";
+connectAttr "bindPose1.w" "bindPose1.p[0]";
+connectAttr "bindPose1.m[0]" "bindPose1.p[1]";
+connectAttr "bindPose1.m[1]" "bindPose1.p[2]";
+connectAttr "bindPose1.m[2]" "bindPose1.p[3]";
+connectAttr "bindPose1.m[3]" "bindPose1.p[4]";
+connectAttr "bindPose1.m[4]" "bindPose1.p[5]";
+connectAttr "bindPose1.m[5]" "bindPose1.p[6]";
+connectAttr "bindPose1.m[5]" "bindPose1.p[7]";
+connectAttr "bindPose1.m[7]" "bindPose1.p[8]";
+connectAttr "bindPose1.m[8]" "bindPose1.p[9]";
+connectAttr "bindPose1.m[9]" "bindPose1.p[10]";
+connectAttr "bindPose1.m[10]" "bindPose1.p[11]";
+connectAttr "bindPose1.m[11]" "bindPose1.p[12]";
+connectAttr "bindPose1.m[9]" "bindPose1.p[13]";
+connectAttr "bindPose1.m[13]" "bindPose1.p[14]";
+connectAttr "bindPose1.m[14]" "bindPose1.p[15]";
+connectAttr "bindPose1.m[9]" "bindPose1.p[16]";
+connectAttr "bindPose1.m[16]" "bindPose1.p[17]";
+connectAttr "bindPose1.m[17]" "bindPose1.p[18]";
+connectAttr "bindPose1.m[9]" "bindPose1.p[19]";
+connectAttr "bindPose1.m[19]" "bindPose1.p[20]";
+connectAttr "bindPose1.m[20]" "bindPose1.p[21]";
+connectAttr "bindPose1.m[9]" "bindPose1.p[22]";
+connectAttr "bindPose1.m[22]" "bindPose1.p[23]";
+connectAttr "bindPose1.m[23]" "bindPose1.p[24]";
+connectAttr "bindPose1.m[5]" "bindPose1.p[25]";
+connectAttr "bindPose1.m[25]" "bindPose1.p[26]";
+connectAttr "bindPose1.m[26]" "bindPose1.p[27]";
+connectAttr "bindPose1.m[27]" "bindPose1.p[28]";
+connectAttr "bindPose1.m[28]" "bindPose1.p[29]";
+connectAttr "bindPose1.m[29]" "bindPose1.p[30]";
+connectAttr "bindPose1.m[27]" "bindPose1.p[31]";
+connectAttr "bindPose1.m[31]" "bindPose1.p[32]";
+connectAttr "bindPose1.m[32]" "bindPose1.p[33]";
+connectAttr "bindPose1.m[27]" "bindPose1.p[34]";
+connectAttr "bindPose1.m[34]" "bindPose1.p[35]";
+connectAttr "bindPose1.m[35]" "bindPose1.p[36]";
+connectAttr "bindPose1.m[27]" "bindPose1.p[37]";
+connectAttr "bindPose1.m[37]" "bindPose1.p[38]";
+connectAttr "bindPose1.m[38]" "bindPose1.p[39]";
+connectAttr "bindPose1.m[27]" "bindPose1.p[40]";
+connectAttr "bindPose1.m[40]" "bindPose1.p[41]";
+connectAttr "bindPose1.m[41]" "bindPose1.p[42]";
+connectAttr "bindPose1.m[3]" "bindPose1.p[43]";
+connectAttr "bindPose1.m[43]" "bindPose1.p[44]";
+connectAttr "bindPose1.m[44]" "bindPose1.p[45]";
+connectAttr "bindPose1.m[45]" "bindPose1.p[46]";
+connectAttr "bindPose1.m[46]" "bindPose1.p[47]";
+connectAttr "bindPose1.m[43]" "bindPose1.p[48]";
+connectAttr "bindPose1.m[48]" "bindPose1.p[49]";
+connectAttr "bindPose1.m[49]" "bindPose1.p[50]";
+connectAttr "bindPose1.m[50]" "bindPose1.p[51]";
+connectAttr "ROOT_jnt.bps" "bindPose1.wm[2]";
+connectAttr "COG_jnt.bps" "bindPose1.wm[3]";
+connectAttr "Spine_01_FK_jnt.bps" "bindPose1.wm[4]";
+connectAttr "Spine_02_FK_jnt.bps" "bindPose1.wm[5]";
+connectAttr "neck_01_FK_jnt.bps" "bindPose1.wm[6]";
+connectAttr "l_arm_01_RK_jnt.bps" "bindPose1.wm[7]";
+connectAttr "l_arm_02_RK_jnt.bps" "bindPose1.wm[8]";
+connectAttr "l_arm_03_RK_jnt.bps" "bindPose1.wm[9]";
+connectAttr "l_finger_01_knuckle_01_FK_jnt.bps" "bindPose1.wm[10]";
+connectAttr "l_finger_01_knuckle_02_FK_jnt.bps" "bindPose1.wm[11]";
+connectAttr "l_finger_01_knuckle_03_FK_jnt.bps" "bindPose1.wm[12]";
+connectAttr "l_finger_02_knuckle_01_FK_jnt.bps" "bindPose1.wm[13]";
+connectAttr "l_finger_02_knuckle_02_FK_jnt.bps" "bindPose1.wm[14]";
+connectAttr "l_finger_02_knuckle_03_FK_jnt.bps" "bindPose1.wm[15]";
+connectAttr "l_finger_03_knuckle_01_FK_jnt.bps" "bindPose1.wm[16]";
+connectAttr "l_finger_03_knuckle_02_FK_jnt.bps" "bindPose1.wm[17]";
+connectAttr "l_finger_03_knuckle_03_FK_jnt.bps" "bindPose1.wm[18]";
+connectAttr "l_finger_04_knuckle_01_FK_jnt.bps" "bindPose1.wm[19]";
+connectAttr "l_finger_04_knuckle_02_FK_jnt.bps" "bindPose1.wm[20]";
+connectAttr "l_finger_04_knuckle_03_FK_jnt.bps" "bindPose1.wm[21]";
+connectAttr "l_finger_05_knuckle_01_FK_jnt.bps" "bindPose1.wm[22]";
+connectAttr "l_finger_05_knuckle_02_FK_jnt.bps" "bindPose1.wm[23]";
+connectAttr "l_finger_05_knuckle_03_FK_jnt.bps" "bindPose1.wm[24]";
+connectAttr "r_arm_01_RK_jnt.bps" "bindPose1.wm[25]";
+connectAttr "r_arm_02_RK_jnt.bps" "bindPose1.wm[26]";
+connectAttr "r_arm_03_RK_jnt.bps" "bindPose1.wm[27]";
+connectAttr "r_finger_01_knuckle_01_FK_jnt.bps" "bindPose1.wm[28]";
+connectAttr "r_finger_01_knuckle_02_FK_jnt.bps" "bindPose1.wm[29]";
+connectAttr "r_finger_01_knuckle_03_FK_jnt.bps" "bindPose1.wm[30]";
+connectAttr "r_finger_02_knuckle_01_FK_jnt.bps" "bindPose1.wm[31]";
+connectAttr "r_finger_02_knuckle_02_FK_jnt.bps" "bindPose1.wm[32]";
+connectAttr "r_finger_02_knuckle_03_FK_jnt.bps" "bindPose1.wm[33]";
+connectAttr "r_finger_03_knuckle_01_FK_jnt.bps" "bindPose1.wm[34]";
+connectAttr "r_finger_03_knuckle_02_FK_jnt.bps" "bindPose1.wm[35]";
+connectAttr "r_finger_03_knuckle_03_FK_jnt.bps" "bindPose1.wm[36]";
+connectAttr "r_finger_04_knuckle_01_FK_jnt.bps" "bindPose1.wm[37]";
+connectAttr "r_finger_04_knuckle_02_FK_jnt.bps" "bindPose1.wm[38]";
+connectAttr "r_finger_04_knuckle_03_FK_jnt.bps" "bindPose1.wm[39]";
+connectAttr "r_finger_05_knuckle_01_FK_jnt.bps" "bindPose1.wm[40]";
+connectAttr "r_finger_05_knuckle_02_FK_jnt.bps" "bindPose1.wm[41]";
+connectAttr "r_finger_05_knuckle_03_FK_jnt.bps" "bindPose1.wm[42]";
+connectAttr "pelvis_01_jnt.bps" "bindPose1.wm[43]";
+connectAttr "l_leg_01_RK_jnt.bps" "bindPose1.wm[44]";
+connectAttr "l_leg_02_RK_jnt.bps" "bindPose1.wm[45]";
+connectAttr "l_leg_03_RK_jnt.bps" "bindPose1.wm[46]";
+connectAttr "l_foot_01_FK_jnt.bps" "bindPose1.wm[47]";
+connectAttr "r_leg_01_RK_jnt.bps" "bindPose1.wm[48]";
+connectAttr "r_leg_02_RK_jnt.bps" "bindPose1.wm[49]";
+connectAttr "r_leg_03_RK_jnt.bps" "bindPose1.wm[50]";
+connectAttr "r_foot_01_FK_jnt.bps" "bindPose1.wm[51]";
+connectAttr "groupParts6.og" "skinCluster2.ip[0].ig";
+connectAttr "EliBaseShapeOrig.o" "skinCluster2.orggeom[0]";
+connectAttr "Spine_01_FK_jnt.wm" "skinCluster2.ma[0]";
+connectAttr "neck_01_FK_jnt.wm" "skinCluster2.ma[1]";
+connectAttr "l_arm_01_RK_jnt.wm" "skinCluster2.ma[2]";
+connectAttr "l_arm_02_RK_jnt.wm" "skinCluster2.ma[3]";
+connectAttr "l_arm_03_RK_jnt.wm" "skinCluster2.ma[4]";
+connectAttr "l_finger_01_knuckle_01_FK_jnt.wm" "skinCluster2.ma[5]";
+connectAttr "l_finger_01_knuckle_02_FK_jnt.wm" "skinCluster2.ma[6]";
+connectAttr "l_finger_01_knuckle_03_FK_jnt.wm" "skinCluster2.ma[7]";
+connectAttr "l_finger_02_knuckle_01_FK_jnt.wm" "skinCluster2.ma[8]";
+connectAttr "l_finger_02_knuckle_02_FK_jnt.wm" "skinCluster2.ma[9]";
+connectAttr "l_finger_02_knuckle_03_FK_jnt.wm" "skinCluster2.ma[10]";
+connectAttr "l_finger_03_knuckle_01_FK_jnt.wm" "skinCluster2.ma[11]";
+connectAttr "l_finger_03_knuckle_02_FK_jnt.wm" "skinCluster2.ma[12]";
+connectAttr "l_finger_03_knuckle_03_FK_jnt.wm" "skinCluster2.ma[13]";
+connectAttr "l_finger_04_knuckle_01_FK_jnt.wm" "skinCluster2.ma[14]";
+connectAttr "l_finger_04_knuckle_02_FK_jnt.wm" "skinCluster2.ma[15]";
+connectAttr "l_finger_04_knuckle_03_FK_jnt.wm" "skinCluster2.ma[16]";
+connectAttr "l_finger_05_knuckle_01_FK_jnt.wm" "skinCluster2.ma[17]";
+connectAttr "l_finger_05_knuckle_02_FK_jnt.wm" "skinCluster2.ma[18]";
+connectAttr "l_finger_05_knuckle_03_FK_jnt.wm" "skinCluster2.ma[19]";
+connectAttr "r_arm_01_RK_jnt.wm" "skinCluster2.ma[20]";
+connectAttr "r_arm_02_RK_jnt.wm" "skinCluster2.ma[21]";
+connectAttr "r_arm_03_RK_jnt.wm" "skinCluster2.ma[22]";
+connectAttr "r_finger_01_knuckle_01_FK_jnt.wm" "skinCluster2.ma[23]";
+connectAttr "r_finger_01_knuckle_02_FK_jnt.wm" "skinCluster2.ma[24]";
+connectAttr "r_finger_01_knuckle_03_FK_jnt.wm" "skinCluster2.ma[25]";
+connectAttr "r_finger_02_knuckle_01_FK_jnt.wm" "skinCluster2.ma[26]";
+connectAttr "r_finger_02_knuckle_02_FK_jnt.wm" "skinCluster2.ma[27]";
+connectAttr "r_finger_02_knuckle_03_FK_jnt.wm" "skinCluster2.ma[28]";
+connectAttr "r_finger_03_knuckle_01_FK_jnt.wm" "skinCluster2.ma[29]";
+connectAttr "r_finger_03_knuckle_02_FK_jnt.wm" "skinCluster2.ma[30]";
+connectAttr "r_finger_03_knuckle_03_FK_jnt.wm" "skinCluster2.ma[31]";
+connectAttr "r_finger_04_knuckle_01_FK_jnt.wm" "skinCluster2.ma[32]";
+connectAttr "r_finger_04_knuckle_02_FK_jnt.wm" "skinCluster2.ma[33]";
+connectAttr "r_finger_04_knuckle_03_FK_jnt.wm" "skinCluster2.ma[34]";
+connectAttr "r_finger_05_knuckle_01_FK_jnt.wm" "skinCluster2.ma[35]";
+connectAttr "r_finger_05_knuckle_02_FK_jnt.wm" "skinCluster2.ma[36]";
+connectAttr "r_finger_05_knuckle_03_FK_jnt.wm" "skinCluster2.ma[37]";
+connectAttr "pelvis_01_jnt.wm" "skinCluster2.ma[38]";
+connectAttr "l_leg_01_RK_jnt.wm" "skinCluster2.ma[39]";
+connectAttr "l_leg_02_RK_jnt.wm" "skinCluster2.ma[40]";
+connectAttr "l_leg_03_RK_jnt.wm" "skinCluster2.ma[41]";
+connectAttr "l_foot_01_FK_jnt.wm" "skinCluster2.ma[42]";
+connectAttr "r_leg_02_RK_jnt.wm" "skinCluster2.ma[43]";
+connectAttr "r_leg_03_RK_jnt.wm" "skinCluster2.ma[44]";
+connectAttr "r_foot_01_FK_jnt.wm" "skinCluster2.ma[45]";
+connectAttr "r_leg_01_RK_jnt.wm" "skinCluster2.ma[46]";
+connectAttr "Spine_02_FK_jnt.wm" "skinCluster2.ma[47]";
+connectAttr "Spine_01_FK_jnt.liw" "skinCluster2.lw[0]";
+connectAttr "neck_01_FK_jnt.liw" "skinCluster2.lw[1]";
+connectAttr "l_arm_01_RK_jnt.liw" "skinCluster2.lw[2]";
+connectAttr "l_arm_02_RK_jnt.liw" "skinCluster2.lw[3]";
+connectAttr "l_arm_03_RK_jnt.liw" "skinCluster2.lw[4]";
+connectAttr "l_finger_01_knuckle_01_FK_jnt.liw" "skinCluster2.lw[5]";
+connectAttr "l_finger_01_knuckle_02_FK_jnt.liw" "skinCluster2.lw[6]";
+connectAttr "l_finger_01_knuckle_03_FK_jnt.liw" "skinCluster2.lw[7]";
+connectAttr "l_finger_02_knuckle_01_FK_jnt.liw" "skinCluster2.lw[8]";
+connectAttr "l_finger_02_knuckle_02_FK_jnt.liw" "skinCluster2.lw[9]";
+connectAttr "l_finger_02_knuckle_03_FK_jnt.liw" "skinCluster2.lw[10]";
+connectAttr "l_finger_03_knuckle_01_FK_jnt.liw" "skinCluster2.lw[11]";
+connectAttr "l_finger_03_knuckle_02_FK_jnt.liw" "skinCluster2.lw[12]";
+connectAttr "l_finger_03_knuckle_03_FK_jnt.liw" "skinCluster2.lw[13]";
+connectAttr "l_finger_04_knuckle_01_FK_jnt.liw" "skinCluster2.lw[14]";
+connectAttr "l_finger_04_knuckle_02_FK_jnt.liw" "skinCluster2.lw[15]";
+connectAttr "l_finger_04_knuckle_03_FK_jnt.liw" "skinCluster2.lw[16]";
+connectAttr "l_finger_05_knuckle_01_FK_jnt.liw" "skinCluster2.lw[17]";
+connectAttr "l_finger_05_knuckle_02_FK_jnt.liw" "skinCluster2.lw[18]";
+connectAttr "l_finger_05_knuckle_03_FK_jnt.liw" "skinCluster2.lw[19]";
+connectAttr "r_arm_01_RK_jnt.liw" "skinCluster2.lw[20]";
+connectAttr "r_arm_02_RK_jnt.liw" "skinCluster2.lw[21]";
+connectAttr "r_arm_03_RK_jnt.liw" "skinCluster2.lw[22]";
+connectAttr "r_finger_01_knuckle_01_FK_jnt.liw" "skinCluster2.lw[23]";
+connectAttr "r_finger_01_knuckle_02_FK_jnt.liw" "skinCluster2.lw[24]";
+connectAttr "r_finger_01_knuckle_03_FK_jnt.liw" "skinCluster2.lw[25]";
+connectAttr "r_finger_02_knuckle_01_FK_jnt.liw" "skinCluster2.lw[26]";
+connectAttr "r_finger_02_knuckle_02_FK_jnt.liw" "skinCluster2.lw[27]";
+connectAttr "r_finger_02_knuckle_03_FK_jnt.liw" "skinCluster2.lw[28]";
+connectAttr "r_finger_03_knuckle_01_FK_jnt.liw" "skinCluster2.lw[29]";
+connectAttr "r_finger_03_knuckle_02_FK_jnt.liw" "skinCluster2.lw[30]";
+connectAttr "r_finger_03_knuckle_03_FK_jnt.liw" "skinCluster2.lw[31]";
+connectAttr "r_finger_04_knuckle_01_FK_jnt.liw" "skinCluster2.lw[32]";
+connectAttr "r_finger_04_knuckle_02_FK_jnt.liw" "skinCluster2.lw[33]";
+connectAttr "r_finger_04_knuckle_03_FK_jnt.liw" "skinCluster2.lw[34]";
+connectAttr "r_finger_05_knuckle_01_FK_jnt.liw" "skinCluster2.lw[35]";
+connectAttr "r_finger_05_knuckle_02_FK_jnt.liw" "skinCluster2.lw[36]";
+connectAttr "r_finger_05_knuckle_03_FK_jnt.liw" "skinCluster2.lw[37]";
+connectAttr "pelvis_01_jnt.liw" "skinCluster2.lw[38]";
+connectAttr "l_leg_01_RK_jnt.liw" "skinCluster2.lw[39]";
+connectAttr "l_leg_02_RK_jnt.liw" "skinCluster2.lw[40]";
+connectAttr "l_leg_03_RK_jnt.liw" "skinCluster2.lw[41]";
+connectAttr "l_foot_01_FK_jnt.liw" "skinCluster2.lw[42]";
+connectAttr "r_leg_02_RK_jnt.liw" "skinCluster2.lw[43]";
+connectAttr "r_leg_03_RK_jnt.liw" "skinCluster2.lw[44]";
+connectAttr "r_foot_01_FK_jnt.liw" "skinCluster2.lw[45]";
+connectAttr "r_leg_01_RK_jnt.liw" "skinCluster2.lw[46]";
+connectAttr "Spine_02_FK_jnt.liw" "skinCluster2.lw[47]";
+connectAttr "Spine_01_FK_jnt.obcc" "skinCluster2.ifcl[0]";
+connectAttr "neck_01_FK_jnt.obcc" "skinCluster2.ifcl[1]";
+connectAttr "l_arm_01_RK_jnt.obcc" "skinCluster2.ifcl[2]";
+connectAttr "l_arm_02_RK_jnt.obcc" "skinCluster2.ifcl[3]";
+connectAttr "l_arm_03_RK_jnt.obcc" "skinCluster2.ifcl[4]";
+connectAttr "l_finger_01_knuckle_01_FK_jnt.obcc" "skinCluster2.ifcl[5]";
+connectAttr "l_finger_01_knuckle_02_FK_jnt.obcc" "skinCluster2.ifcl[6]";
+connectAttr "l_finger_01_knuckle_03_FK_jnt.obcc" "skinCluster2.ifcl[7]";
+connectAttr "l_finger_02_knuckle_01_FK_jnt.obcc" "skinCluster2.ifcl[8]";
+connectAttr "l_finger_02_knuckle_02_FK_jnt.obcc" "skinCluster2.ifcl[9]";
+connectAttr "l_finger_02_knuckle_03_FK_jnt.obcc" "skinCluster2.ifcl[10]";
+connectAttr "l_finger_03_knuckle_01_FK_jnt.obcc" "skinCluster2.ifcl[11]";
+connectAttr "l_finger_03_knuckle_02_FK_jnt.obcc" "skinCluster2.ifcl[12]";
+connectAttr "l_finger_03_knuckle_03_FK_jnt.obcc" "skinCluster2.ifcl[13]";
+connectAttr "l_finger_04_knuckle_01_FK_jnt.obcc" "skinCluster2.ifcl[14]";
+connectAttr "l_finger_04_knuckle_02_FK_jnt.obcc" "skinCluster2.ifcl[15]";
+connectAttr "l_finger_04_knuckle_03_FK_jnt.obcc" "skinCluster2.ifcl[16]";
+connectAttr "l_finger_05_knuckle_01_FK_jnt.obcc" "skinCluster2.ifcl[17]";
+connectAttr "l_finger_05_knuckle_02_FK_jnt.obcc" "skinCluster2.ifcl[18]";
+connectAttr "l_finger_05_knuckle_03_FK_jnt.obcc" "skinCluster2.ifcl[19]";
+connectAttr "r_arm_01_RK_jnt.obcc" "skinCluster2.ifcl[20]";
+connectAttr "r_arm_02_RK_jnt.obcc" "skinCluster2.ifcl[21]";
+connectAttr "r_arm_03_RK_jnt.obcc" "skinCluster2.ifcl[22]";
+connectAttr "r_finger_01_knuckle_01_FK_jnt.obcc" "skinCluster2.ifcl[23]";
+connectAttr "r_finger_01_knuckle_02_FK_jnt.obcc" "skinCluster2.ifcl[24]";
+connectAttr "r_finger_01_knuckle_03_FK_jnt.obcc" "skinCluster2.ifcl[25]";
+connectAttr "r_finger_02_knuckle_01_FK_jnt.obcc" "skinCluster2.ifcl[26]";
+connectAttr "r_finger_02_knuckle_02_FK_jnt.obcc" "skinCluster2.ifcl[27]";
+connectAttr "r_finger_02_knuckle_03_FK_jnt.obcc" "skinCluster2.ifcl[28]";
+connectAttr "r_finger_03_knuckle_01_FK_jnt.obcc" "skinCluster2.ifcl[29]";
+connectAttr "r_finger_03_knuckle_02_FK_jnt.obcc" "skinCluster2.ifcl[30]";
+connectAttr "r_finger_03_knuckle_03_FK_jnt.obcc" "skinCluster2.ifcl[31]";
+connectAttr "r_finger_04_knuckle_01_FK_jnt.obcc" "skinCluster2.ifcl[32]";
+connectAttr "r_finger_04_knuckle_02_FK_jnt.obcc" "skinCluster2.ifcl[33]";
+connectAttr "r_finger_04_knuckle_03_FK_jnt.obcc" "skinCluster2.ifcl[34]";
+connectAttr "r_finger_05_knuckle_01_FK_jnt.obcc" "skinCluster2.ifcl[35]";
+connectAttr "r_finger_05_knuckle_02_FK_jnt.obcc" "skinCluster2.ifcl[36]";
+connectAttr "r_finger_05_knuckle_03_FK_jnt.obcc" "skinCluster2.ifcl[37]";
+connectAttr "pelvis_01_jnt.obcc" "skinCluster2.ifcl[38]";
+connectAttr "l_leg_01_RK_jnt.obcc" "skinCluster2.ifcl[39]";
+connectAttr "l_leg_02_RK_jnt.obcc" "skinCluster2.ifcl[40]";
+connectAttr "l_leg_03_RK_jnt.obcc" "skinCluster2.ifcl[41]";
+connectAttr "l_foot_01_FK_jnt.obcc" "skinCluster2.ifcl[42]";
+connectAttr "r_leg_02_RK_jnt.obcc" "skinCluster2.ifcl[43]";
+connectAttr "r_leg_03_RK_jnt.obcc" "skinCluster2.ifcl[44]";
+connectAttr "r_foot_01_FK_jnt.obcc" "skinCluster2.ifcl[45]";
+connectAttr "r_leg_01_RK_jnt.obcc" "skinCluster2.ifcl[46]";
+connectAttr "Spine_02_FK_jnt.obcc" "skinCluster2.ifcl[47]";
+connectAttr "bindPose1.msg" "skinCluster2.bp";
+connectAttr "geomBind1.scs" "skinCluster2.gb";
+connectAttr "neck_01_FK_jnt.msg" "skinCluster2.ptt";
+connectAttr "EyesShapeOrig.w" "skinCluster3.ip[0].ig";
+connectAttr "EyesShapeOrig.o" "skinCluster3.orggeom[0]";
+connectAttr "Spine_01_FK_jnt.wm" "skinCluster3.ma[0]";
+connectAttr "neck_01_FK_jnt.wm" "skinCluster3.ma[1]";
+connectAttr "l_arm_01_RK_jnt.wm" "skinCluster3.ma[2]";
+connectAttr "l_arm_02_RK_jnt.wm" "skinCluster3.ma[3]";
+connectAttr "l_arm_03_RK_jnt.wm" "skinCluster3.ma[4]";
+connectAttr "l_finger_01_knuckle_01_FK_jnt.wm" "skinCluster3.ma[5]";
+connectAttr "l_finger_01_knuckle_02_FK_jnt.wm" "skinCluster3.ma[6]";
+connectAttr "l_finger_01_knuckle_03_FK_jnt.wm" "skinCluster3.ma[7]";
+connectAttr "l_finger_02_knuckle_01_FK_jnt.wm" "skinCluster3.ma[8]";
+connectAttr "l_finger_02_knuckle_02_FK_jnt.wm" "skinCluster3.ma[9]";
+connectAttr "l_finger_02_knuckle_03_FK_jnt.wm" "skinCluster3.ma[10]";
+connectAttr "l_finger_03_knuckle_01_FK_jnt.wm" "skinCluster3.ma[11]";
+connectAttr "l_finger_03_knuckle_02_FK_jnt.wm" "skinCluster3.ma[12]";
+connectAttr "l_finger_03_knuckle_03_FK_jnt.wm" "skinCluster3.ma[13]";
+connectAttr "l_finger_04_knuckle_01_FK_jnt.wm" "skinCluster3.ma[14]";
+connectAttr "l_finger_04_knuckle_02_FK_jnt.wm" "skinCluster3.ma[15]";
+connectAttr "l_finger_04_knuckle_03_FK_jnt.wm" "skinCluster3.ma[16]";
+connectAttr "l_finger_05_knuckle_01_FK_jnt.wm" "skinCluster3.ma[17]";
+connectAttr "l_finger_05_knuckle_02_FK_jnt.wm" "skinCluster3.ma[18]";
+connectAttr "l_finger_05_knuckle_03_FK_jnt.wm" "skinCluster3.ma[19]";
+connectAttr "r_arm_01_RK_jnt.wm" "skinCluster3.ma[20]";
+connectAttr "r_arm_02_RK_jnt.wm" "skinCluster3.ma[21]";
+connectAttr "r_arm_03_RK_jnt.wm" "skinCluster3.ma[22]";
+connectAttr "r_finger_01_knuckle_01_FK_jnt.wm" "skinCluster3.ma[23]";
+connectAttr "r_finger_01_knuckle_02_FK_jnt.wm" "skinCluster3.ma[24]";
+connectAttr "r_finger_01_knuckle_03_FK_jnt.wm" "skinCluster3.ma[25]";
+connectAttr "r_finger_02_knuckle_01_FK_jnt.wm" "skinCluster3.ma[26]";
+connectAttr "r_finger_02_knuckle_02_FK_jnt.wm" "skinCluster3.ma[27]";
+connectAttr "r_finger_02_knuckle_03_FK_jnt.wm" "skinCluster3.ma[28]";
+connectAttr "r_finger_03_knuckle_01_FK_jnt.wm" "skinCluster3.ma[29]";
+connectAttr "r_finger_03_knuckle_02_FK_jnt.wm" "skinCluster3.ma[30]";
+connectAttr "r_finger_03_knuckle_03_FK_jnt.wm" "skinCluster3.ma[31]";
+connectAttr "r_finger_04_knuckle_01_FK_jnt.wm" "skinCluster3.ma[32]";
+connectAttr "r_finger_04_knuckle_02_FK_jnt.wm" "skinCluster3.ma[33]";
+connectAttr "r_finger_04_knuckle_03_FK_jnt.wm" "skinCluster3.ma[34]";
+connectAttr "r_finger_05_knuckle_01_FK_jnt.wm" "skinCluster3.ma[35]";
+connectAttr "r_finger_05_knuckle_02_FK_jnt.wm" "skinCluster3.ma[36]";
+connectAttr "r_finger_05_knuckle_03_FK_jnt.wm" "skinCluster3.ma[37]";
+connectAttr "pelvis_01_jnt.wm" "skinCluster3.ma[38]";
+connectAttr "l_leg_01_RK_jnt.wm" "skinCluster3.ma[39]";
+connectAttr "l_leg_02_RK_jnt.wm" "skinCluster3.ma[40]";
+connectAttr "l_leg_03_RK_jnt.wm" "skinCluster3.ma[41]";
+connectAttr "l_foot_01_FK_jnt.wm" "skinCluster3.ma[42]";
+connectAttr "r_leg_02_RK_jnt.wm" "skinCluster3.ma[43]";
+connectAttr "r_leg_03_RK_jnt.wm" "skinCluster3.ma[44]";
+connectAttr "r_foot_01_FK_jnt.wm" "skinCluster3.ma[45]";
+connectAttr "r_leg_01_RK_jnt.wm" "skinCluster3.ma[46]";
+connectAttr "Spine_02_FK_jnt.wm" "skinCluster3.ma[47]";
+connectAttr "Spine_01_FK_jnt.liw" "skinCluster3.lw[0]";
+connectAttr "neck_01_FK_jnt.liw" "skinCluster3.lw[1]";
+connectAttr "l_arm_01_RK_jnt.liw" "skinCluster3.lw[2]";
+connectAttr "l_arm_02_RK_jnt.liw" "skinCluster3.lw[3]";
+connectAttr "l_arm_03_RK_jnt.liw" "skinCluster3.lw[4]";
+connectAttr "l_finger_01_knuckle_01_FK_jnt.liw" "skinCluster3.lw[5]";
+connectAttr "l_finger_01_knuckle_02_FK_jnt.liw" "skinCluster3.lw[6]";
+connectAttr "l_finger_01_knuckle_03_FK_jnt.liw" "skinCluster3.lw[7]";
+connectAttr "l_finger_02_knuckle_01_FK_jnt.liw" "skinCluster3.lw[8]";
+connectAttr "l_finger_02_knuckle_02_FK_jnt.liw" "skinCluster3.lw[9]";
+connectAttr "l_finger_02_knuckle_03_FK_jnt.liw" "skinCluster3.lw[10]";
+connectAttr "l_finger_03_knuckle_01_FK_jnt.liw" "skinCluster3.lw[11]";
+connectAttr "l_finger_03_knuckle_02_FK_jnt.liw" "skinCluster3.lw[12]";
+connectAttr "l_finger_03_knuckle_03_FK_jnt.liw" "skinCluster3.lw[13]";
+connectAttr "l_finger_04_knuckle_01_FK_jnt.liw" "skinCluster3.lw[14]";
+connectAttr "l_finger_04_knuckle_02_FK_jnt.liw" "skinCluster3.lw[15]";
+connectAttr "l_finger_04_knuckle_03_FK_jnt.liw" "skinCluster3.lw[16]";
+connectAttr "l_finger_05_knuckle_01_FK_jnt.liw" "skinCluster3.lw[17]";
+connectAttr "l_finger_05_knuckle_02_FK_jnt.liw" "skinCluster3.lw[18]";
+connectAttr "l_finger_05_knuckle_03_FK_jnt.liw" "skinCluster3.lw[19]";
+connectAttr "r_arm_01_RK_jnt.liw" "skinCluster3.lw[20]";
+connectAttr "r_arm_02_RK_jnt.liw" "skinCluster3.lw[21]";
+connectAttr "r_arm_03_RK_jnt.liw" "skinCluster3.lw[22]";
+connectAttr "r_finger_01_knuckle_01_FK_jnt.liw" "skinCluster3.lw[23]";
+connectAttr "r_finger_01_knuckle_02_FK_jnt.liw" "skinCluster3.lw[24]";
+connectAttr "r_finger_01_knuckle_03_FK_jnt.liw" "skinCluster3.lw[25]";
+connectAttr "r_finger_02_knuckle_01_FK_jnt.liw" "skinCluster3.lw[26]";
+connectAttr "r_finger_02_knuckle_02_FK_jnt.liw" "skinCluster3.lw[27]";
+connectAttr "r_finger_02_knuckle_03_FK_jnt.liw" "skinCluster3.lw[28]";
+connectAttr "r_finger_03_knuckle_01_FK_jnt.liw" "skinCluster3.lw[29]";
+connectAttr "r_finger_03_knuckle_02_FK_jnt.liw" "skinCluster3.lw[30]";
+connectAttr "r_finger_03_knuckle_03_FK_jnt.liw" "skinCluster3.lw[31]";
+connectAttr "r_finger_04_knuckle_01_FK_jnt.liw" "skinCluster3.lw[32]";
+connectAttr "r_finger_04_knuckle_02_FK_jnt.liw" "skinCluster3.lw[33]";
+connectAttr "r_finger_04_knuckle_03_FK_jnt.liw" "skinCluster3.lw[34]";
+connectAttr "r_finger_05_knuckle_01_FK_jnt.liw" "skinCluster3.lw[35]";
+connectAttr "r_finger_05_knuckle_02_FK_jnt.liw" "skinCluster3.lw[36]";
+connectAttr "r_finger_05_knuckle_03_FK_jnt.liw" "skinCluster3.lw[37]";
+connectAttr "pelvis_01_jnt.liw" "skinCluster3.lw[38]";
+connectAttr "l_leg_01_RK_jnt.liw" "skinCluster3.lw[39]";
+connectAttr "l_leg_02_RK_jnt.liw" "skinCluster3.lw[40]";
+connectAttr "l_leg_03_RK_jnt.liw" "skinCluster3.lw[41]";
+connectAttr "l_foot_01_FK_jnt.liw" "skinCluster3.lw[42]";
+connectAttr "r_leg_02_RK_jnt.liw" "skinCluster3.lw[43]";
+connectAttr "r_leg_03_RK_jnt.liw" "skinCluster3.lw[44]";
+connectAttr "r_foot_01_FK_jnt.liw" "skinCluster3.lw[45]";
+connectAttr "r_leg_01_RK_jnt.liw" "skinCluster3.lw[46]";
+connectAttr "Spine_02_FK_jnt.liw" "skinCluster3.lw[47]";
+connectAttr "Spine_01_FK_jnt.obcc" "skinCluster3.ifcl[0]";
+connectAttr "neck_01_FK_jnt.obcc" "skinCluster3.ifcl[1]";
+connectAttr "l_arm_01_RK_jnt.obcc" "skinCluster3.ifcl[2]";
+connectAttr "l_arm_02_RK_jnt.obcc" "skinCluster3.ifcl[3]";
+connectAttr "l_arm_03_RK_jnt.obcc" "skinCluster3.ifcl[4]";
+connectAttr "l_finger_01_knuckle_01_FK_jnt.obcc" "skinCluster3.ifcl[5]";
+connectAttr "l_finger_01_knuckle_02_FK_jnt.obcc" "skinCluster3.ifcl[6]";
+connectAttr "l_finger_01_knuckle_03_FK_jnt.obcc" "skinCluster3.ifcl[7]";
+connectAttr "l_finger_02_knuckle_01_FK_jnt.obcc" "skinCluster3.ifcl[8]";
+connectAttr "l_finger_02_knuckle_02_FK_jnt.obcc" "skinCluster3.ifcl[9]";
+connectAttr "l_finger_02_knuckle_03_FK_jnt.obcc" "skinCluster3.ifcl[10]";
+connectAttr "l_finger_03_knuckle_01_FK_jnt.obcc" "skinCluster3.ifcl[11]";
+connectAttr "l_finger_03_knuckle_02_FK_jnt.obcc" "skinCluster3.ifcl[12]";
+connectAttr "l_finger_03_knuckle_03_FK_jnt.obcc" "skinCluster3.ifcl[13]";
+connectAttr "l_finger_04_knuckle_01_FK_jnt.obcc" "skinCluster3.ifcl[14]";
+connectAttr "l_finger_04_knuckle_02_FK_jnt.obcc" "skinCluster3.ifcl[15]";
+connectAttr "l_finger_04_knuckle_03_FK_jnt.obcc" "skinCluster3.ifcl[16]";
+connectAttr "l_finger_05_knuckle_01_FK_jnt.obcc" "skinCluster3.ifcl[17]";
+connectAttr "l_finger_05_knuckle_02_FK_jnt.obcc" "skinCluster3.ifcl[18]";
+connectAttr "l_finger_05_knuckle_03_FK_jnt.obcc" "skinCluster3.ifcl[19]";
+connectAttr "r_arm_01_RK_jnt.obcc" "skinCluster3.ifcl[20]";
+connectAttr "r_arm_02_RK_jnt.obcc" "skinCluster3.ifcl[21]";
+connectAttr "r_arm_03_RK_jnt.obcc" "skinCluster3.ifcl[22]";
+connectAttr "r_finger_01_knuckle_01_FK_jnt.obcc" "skinCluster3.ifcl[23]";
+connectAttr "r_finger_01_knuckle_02_FK_jnt.obcc" "skinCluster3.ifcl[24]";
+connectAttr "r_finger_01_knuckle_03_FK_jnt.obcc" "skinCluster3.ifcl[25]";
+connectAttr "r_finger_02_knuckle_01_FK_jnt.obcc" "skinCluster3.ifcl[26]";
+connectAttr "r_finger_02_knuckle_02_FK_jnt.obcc" "skinCluster3.ifcl[27]";
+connectAttr "r_finger_02_knuckle_03_FK_jnt.obcc" "skinCluster3.ifcl[28]";
+connectAttr "r_finger_03_knuckle_01_FK_jnt.obcc" "skinCluster3.ifcl[29]";
+connectAttr "r_finger_03_knuckle_02_FK_jnt.obcc" "skinCluster3.ifcl[30]";
+connectAttr "r_finger_03_knuckle_03_FK_jnt.obcc" "skinCluster3.ifcl[31]";
+connectAttr "r_finger_04_knuckle_01_FK_jnt.obcc" "skinCluster3.ifcl[32]";
+connectAttr "r_finger_04_knuckle_02_FK_jnt.obcc" "skinCluster3.ifcl[33]";
+connectAttr "r_finger_04_knuckle_03_FK_jnt.obcc" "skinCluster3.ifcl[34]";
+connectAttr "r_finger_05_knuckle_01_FK_jnt.obcc" "skinCluster3.ifcl[35]";
+connectAttr "r_finger_05_knuckle_02_FK_jnt.obcc" "skinCluster3.ifcl[36]";
+connectAttr "r_finger_05_knuckle_03_FK_jnt.obcc" "skinCluster3.ifcl[37]";
+connectAttr "pelvis_01_jnt.obcc" "skinCluster3.ifcl[38]";
+connectAttr "l_leg_01_RK_jnt.obcc" "skinCluster3.ifcl[39]";
+connectAttr "l_leg_02_RK_jnt.obcc" "skinCluster3.ifcl[40]";
+connectAttr "l_leg_03_RK_jnt.obcc" "skinCluster3.ifcl[41]";
+connectAttr "l_foot_01_FK_jnt.obcc" "skinCluster3.ifcl[42]";
+connectAttr "r_leg_02_RK_jnt.obcc" "skinCluster3.ifcl[43]";
+connectAttr "r_leg_03_RK_jnt.obcc" "skinCluster3.ifcl[44]";
+connectAttr "r_foot_01_FK_jnt.obcc" "skinCluster3.ifcl[45]";
+connectAttr "r_leg_01_RK_jnt.obcc" "skinCluster3.ifcl[46]";
+connectAttr "Spine_02_FK_jnt.obcc" "skinCluster3.ifcl[47]";
+connectAttr "bindPose1.msg" "skinCluster3.bp";
+connectAttr "geomBind1.scs" "skinCluster3.gb";
+connectAttr "Spine_02_FK_jnt.msg" "skinCluster3.ptt";
+connectAttr "bindPose1.msg" "geomBind1.bp";
+connectAttr "skinCluster2.og[0]" "groupParts10.ig";
+connectAttr "groupId24.id" "groupParts10.gi";
+connectAttr "groupParts10.og" "deleteComponent4.ig";
+connectAttr "deleteComponent4.og" "deleteComponent5.ig";
+connectAttr "deleteComponent5.og" "deleteComponent6.ig";
+connectAttr "deleteComponent6.og" "deleteComponent7.ig";
+connectAttr "deleteComponent7.og" "deleteComponent8.ig";
+connectAttr "deleteComponent8.og" "deleteComponent9.ig";
+connectAttr "deleteComponent9.og" "groupParts11.ig";
+connectAttr "groupId24.id" "groupParts11.gi";
+connectAttr "groupId25.msg" "EliBaseShapeHiddenFacesSet.gn" -na;
+connectAttr "EliBaseShape.iog.og[9]" "EliBaseShapeHiddenFacesSet.dsm" -na;
+connectAttr "groupParts11.og" "groupParts12.ig";
+connectAttr "groupId25.id" "groupParts12.gi";
 connectAttr "OpenPBR_Surface1SG.pa" ":renderPartition.st" -na;
 connectAttr "standardSurface2SG.pa" ":renderPartition.st" -na;
 connectAttr "OpenPBR_Surface2SG.pa" ":renderPartition.st" -na;
@@ -42370,7 +53443,8 @@ connectAttr "EliBaseShape.iog.og[0]" ":initialShadingGroup.dsm" -na;
 connectAttr "groupId19.msg" ":initialShadingGroup.gn" -na;
 connectAttr "HoodUpShapeHiddenFacesSet.msg" ":defaultHideFaceDataSet.dnsm" -na;
 connectAttr "HoodUpShapeHiddenFacesSet1.msg" ":defaultHideFaceDataSet.dnsm" -na;
-connectAttr "groupId21.msg" ":defaultLastHiddenSet.gn" -na;
-connectAttr "HoodUpShape.iog.og[0]" ":defaultLastHiddenSet.dsm" -na;
+connectAttr "EliBaseShapeHiddenFacesSet.msg" ":defaultHideFaceDataSet.dnsm" -na;
+connectAttr "groupId24.msg" ":defaultLastHiddenSet.gn" -na;
+connectAttr "EliBaseShape.iog.og[4]" ":defaultLastHiddenSet.dsm" -na;
 connectAttr "ikRPsolver.msg" ":ikSystem.sol" -na;
 // End of Eli.ma

@@ -28,6 +28,7 @@ public class FirstPersonCamera : MonoBehaviour
         float inputY = Input.GetAxis("Mouse Y") * mouseSensitivity;
         
         //Rotate camera around local x axis
+
         cameraVerticalRotation -= inputY;
         cameraVerticalRotation = Mathf.Clamp(cameraVerticalRotation, -90f, 90f);
         transform.localEulerAngles = Vector3.right * cameraVerticalRotation;
